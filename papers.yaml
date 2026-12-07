@@ -1570,7 +1570,7 @@
   - Renmin University of China
   - Huawei Technologies
   date: '2026-11-02'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Web
   keywords:
@@ -1584,11 +1584,13 @@
   arxiv_id: '2611.03116'
   sources:
     arxiv: https://arxiv.org/abs/2611.03116
+    openreview: https://openreview.net/forum?id=e3N4nXBwUe
   bibtex: |-
-    @misc{feng2026from,
+    @inproceedings{feng2026from,
       title = {From Local Skills to Long-Horizon Web Tasks: Progressive Skill Exploration for LLM Web Agents},
       author = {Xueyang Feng and Xiaohe Bo and Xu Chen and Quanyu Dai and Feng Wen},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2611.03116},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.03116}
@@ -3010,14 +3012,13 @@
 - title: 'SkillShift-Bench: Benchmarking Skill Learning under Environment Evolution for Web Agents'
   link: https://arxiv.org/abs/2610.33528
   authors:
-  - Guanqi Yang
-  - Zihan Wang
-  - Shengcheng Yu
-  - Zhenyu Chen
+  - Bo-Yu Chen
+  - Zhi Zhou
+  - Yu-Feng Li
   institutions:
   - NJU
   date: '2026-10-24'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Web
   keywords:
@@ -3032,11 +3033,13 @@
   sources:
     arxiv: https://arxiv.org/abs/2610.33528
     code: https://github.com/SkillShift-Bench/SkillShift-Bench
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1952/
   bibtex: |-
-    @misc{yang2026skillshiftbench,
+    @inproceedings{chen2026skillshiftbench,
       title = {SkillShift-Bench: Benchmarking Skill Learning under Environment Evolution for Web Agents},
-      author = {Guanqi Yang and Zihan Wang and Shengcheng Yu and Zhenyu Chen},
+      author = {Bo-Yu Chen and Zhi Zhou and Yu-Feng Li},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2610.33528},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.33528}
@@ -3089,7 +3092,7 @@
   - KAIST
   - POSTECH
   date: '2026-10-23'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - General GUI
   keywords:
@@ -3103,11 +3106,13 @@
   arxiv_id: '2610.32536'
   sources:
     arxiv: https://arxiv.org/abs/2610.32536
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2703/
   bibtex: |-
-    @misc{kim2026igg,
+    @inproceedings{kim2026igg,
       title = {IGG: A Benchmark for Interactive GUI Grounding under Visibility Constraints},
       author = {Kyeongseon Kim and Jiyeon Son and Tae-Hyun Oh},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2610.32536},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.32536}
@@ -4164,7 +4169,7 @@
   - Mila
   - McMaster University
   date: '2026-10-15'
-  publisher: arXiv
+  publisher: Findings of AACL 2026
   envs:
   - Mobile
   keywords:
@@ -4179,12 +4184,13 @@
   sources:
     arxiv: https://arxiv.org/abs/2610.22672
     homepage: https://tag-nav-authors.github.io/tag_nav/
-  bibtex_confirmed: false
+    publisher_page: https://aclanthology.org/2026.findings-aacl.190/
   bibtex: |-
-    @misc{orsini2026not,
+    @inproceedings{orsini2026not,
       title = {Not All Graphs Are Maps: A Task-Agnostic Exploration Framework for Mobile GUI Navigation},
       author = {Adamo Orsini and Seyed Mehdi Ayyoubzadeh and Sadman Rakib Pinon and Hannuo Zhang and Koosha Gholipour Baradari and Yuanhao Yu and Xinxin Zuo and Yang Wang},
       year = {2026},
+      booktitle = {Findings of AACL 2026},
       eprint = {2610.22672},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.22672}
@@ -4415,7 +4421,7 @@
   - Zhejiang Gongshang University
   - Jinshengyuliang AI
   date: '2026-10-14'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - General GUI
   keywords:
@@ -4429,12 +4435,13 @@
   arxiv_id: '2610.19384'
   sources:
     arxiv: https://arxiv.org/abs/2610.19384
-  bibtex_confirmed: false
+    openreview: https://openreview.net/forum?id=VrSlzRgv4r
   bibtex: |-
-    @misc{wang2026mmasafetybench,
+    @inproceedings{wang2026mmasafetybench,
       title = {MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation},
       author = {Yuke Wang and Benlei Cui and Shen Pang and Xuemei Dong and Longtao Huang and Hui Xue and Yuwen Zhai and Junjie Li and Jingqun Tang and Haiwen Hong},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2610.19384},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.19384}
@@ -5898,7 +5905,7 @@
   institutions:
   - Salesforce AI Research
   date: '2026-10-05'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Web
   keywords:
@@ -5913,12 +5920,13 @@
   arxiv_id: '2610.06829'
   sources:
     arxiv: https://arxiv.org/abs/2610.06829
-  bibtex_confirmed: false
+    openreview: https://openreview.net/forum?id=igVA4JNEyQ
   bibtex: |-
-    @misc{zhang2026clift,
+    @inproceedings{zhang2026clift,
       title = {CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling},
       author = {Yifan Zhang and Yutong Dai and Viraj Prabhu and Zhiyuan Hu and Ran Xu and Zeyuan Chen},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2610.06829},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.06829}
@@ -7282,7 +7290,7 @@
   - Pengcheng Laboratory
   - SJTU
   date: '2026-09-28'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Mobile
   - Web
@@ -7299,12 +7307,13 @@
   sources:
     arxiv: https://arxiv.org/abs/2609.34113
     code: https://github.com/sqzhang-lazy/GUITAR
-  bibtex_confirmed: false
+    openreview: https://openreview.net/forum?id=3bg3fAhQJU
   bibtex: |-
-    @misc{zhang2026guitar,
+    @inproceedings{zhang2026guitar,
       title = {GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions},
       author = {Shaoqing Zhang and Kehai Chen and Xuefeng Bai and Zhuosheng Zhang and Pengfei Zhang and Yang Xiang and Min Zhang},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2609.34113},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.34113}
@@ -8451,7 +8460,7 @@
   - Duke University
   - Amazon
   date: '2026-09-20'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Web
   keywords:
@@ -8466,12 +8475,13 @@
   sources:
     arxiv: https://arxiv.org/abs/2609.35814
     homepage: https://www.breakingweb.app
-  bibtex_confirmed: false
+    openreview: https://openreview.net/forum?id=O8gCSB4In6
   bibtex: |-
-    @misc{yin2026constructing,
+    @inproceedings{yin2026constructing,
       title = {Constructing Challenging Browser-Use Tasks by Controlled Environment Interventions},
       author = {Xunjian Yin and Tianchen Guan and Jinao Wang and Weili Cao and Daisy Xinlei Lin and Royce Cheng-Yue and Keagan Long and Kyle Wong and Bhuwan Dhingra and Xiangjun Wang and Shuyan Zhou},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2609.35814},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.35814}
@@ -9424,7 +9434,7 @@
   - Beijing Institute of Technology
   - Baidu Inc.
   date: '2026-09-09'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   - Desktop
@@ -9438,16 +9448,17 @@
   arxiv_id: '2609.10451'
   sources:
     arxiv: https://arxiv.org/abs/2609.10451
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1346/
   bibtex: |-
-    @misc{chen2026jarvisgui,
+    @inproceedings{chen2026jarvisgui,
       title = {JarvisGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition},
       author = {Zixiang Chen and Yuheng Lu and Zihao Cheng and Zeming Liu and Jizeng Bai and Ziye Huang and Zhiyin Lin and Zihan Li and Yuhang Guo and Yunhong Wang and Haifeng Wang},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2609.10451},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.10451}
     }
-  bibtex_confirmed: false
 - title: 'LLaDA-UI: Bringing Block-wise Diffusion to Vision-Language GUI Agents'
   link: https://arxiv.org/abs/2609.13287
   authors:
@@ -9556,7 +9567,7 @@
   - Central China Normal University
   - Agentic Labs, Acrab AI
   date: '2026-09-07'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -9569,16 +9580,17 @@
   arxiv_id: '2609.07712'
   sources:
     arxiv: https://arxiv.org/abs/2609.07712
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1620/
   bibtex: |-
-    @misc{feng2026appsimbench,
+    @inproceedings{feng2026appsimbench,
       title = {APPSim-Bench: Bridging Real-world Apps and Reproducible Evaluation for Mobile GUI Agents},
       author = {Jintian Feng and Long Chen and Xiao Yu and Jiayi Dai and Chenglong Liu and Haoru Wang and Zizhen Xue and Yuxuan Shi and Ziyang Wang and Yichen Gong},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2609.07712},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.07712}
     }
-  bibtex_confirmed: false
 - title: 'FinCUABuild: Can Agents Build Reliable Benchmarks for Dynamic Financial Computer Use?'
   link: https://arxiv.org/abs/2609.07603
   authors:
@@ -9861,7 +9873,7 @@
   - SJTU
   - Ant Group
   date: '2026-09-03'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - General GUI
   keywords:
@@ -9874,16 +9886,17 @@
   arxiv_id: '2609.03438'
   sources:
     arxiv: https://arxiv.org/abs/2609.03438
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1028/
   bibtex: |-
-    @misc{huang2026conflictgui,
+    @inproceedings{huang2026do,
       title = {Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents},
       author = {Zhaoyuan Huang and Tianjie Ju and Pengzhou Cheng and Zheng Wu and Yansi Li and Chuanbiao Song and Jun Lan and Huijia Zhu and Weiqiang Wang and Zhuosheng Zhang},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2609.03438},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.03438}
     }
-  bibtex_confirmed: false
 - title: 'Beyond the Verdict: Evidence-Aligned Evaluation of Visual Prompt-Injection Guardrails'
   link: https://arxiv.org/abs/2609.05535
   authors:
@@ -10054,7 +10067,7 @@
   - Baidu Inc.
   - Ningxia Electric Power Engineering Co., Ltd.
   date: '2026-09-02'
-  publisher: arXiv
+  publisher: EMNLP 2026 (System Demonstrations)
   envs:
   - Desktop
   keywords:
@@ -10067,16 +10080,17 @@
   arxiv_id: '2609.02149'
   sources:
     arxiv: https://arxiv.org/abs/2609.02149
+    publisher_page: https://aclanthology.org/2026.emnlp-demos.21/
   bibtex: |-
-    @misc{xiao2026omegausesop,
+    @inproceedings{xiao2026omegausesop,
       title = {OmegaUse-SOP: SOP Engineering for Professional Computer Use from Human Demonstrations},
       author = {Yixiong Xiao and Lang An and Hucheng Yang and Pinxue Ma and Yongquan Chen and Jingjia Cao and Yusai Zhao and Ting Wang and Ting Liu and Siqi Bao and Jingbo Zhou and Hua Wu},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2609.02149},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.02149}
     }
-  bibtex_confirmed: false
 - title: 'WiP: Characterizing and Defending Against Mobile-Agent-Driven MFA Automation'
   link: https://arxiv.org/abs/2609.02154
   authors:
@@ -10121,7 +10135,7 @@
   - Stony Brook University
   - Old Dominion University
   date: '2026-09-01'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Desktop
   keywords:
@@ -10134,16 +10148,17 @@
   arxiv_id: '2609.00524'
   sources:
     arxiv: https://arxiv.org/abs/2609.00524
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1763/
   bibtex: |-
-    @misc{kodandaram2026blindusers,
+    @inproceedings{kodandaram2026are,
       title = {Are We There Yet? Assessing Computer-Use Agents for Blind Users' Accessible Interaction with Desktop Applications},
       author = {Satwik Ram Kodandaram and Monalika Padma Reddy and Xiaojun Bi and Jiawei Zhou and I. V. Ramakrishnan and Vikas Ashok},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2609.00524},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.00524}
     }
-  bibtex_confirmed: false
 - title: 'SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction'
   link: https://arxiv.org/abs/2609.05511
   authors:
@@ -10663,7 +10678,7 @@
   - University of Chinese Academy of Sciences
   - Tongji University
   date: '2026-08-25'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -10681,16 +10696,17 @@
     arxiv: https://arxiv.org/abs/2608.24099
     code: https://github.com/gguogan/AnTrap
     dataset: https://github.com/gguogan/AnTrap
+    publisher_page: https://aclanthology.org/2026.emnlp-main.266/
   bibtex: |-
-    @misc{gan2026antrap,
+    @inproceedings{gan2026are,
       title = {Are Android GUI Agents Robust Against Runtime Anomalies? AnTrap: Evaluating Agents in Dynamic Adversarial Environments},
       author = {Guo Gan and Yilun Zhao and Cong Chen and Jinbiao Wei and Tingyu Song and Zheyuan Yang and Lin Fu and Hong Zhou},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2608.24099},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.24099}
     }
-  bibtex_confirmed: false
 - title: 'BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes'
   link: https://arxiv.org/abs/2608.24848
   authors:
@@ -10740,7 +10756,7 @@
   institutions:
   - SJTU
   date: '2026-08-25'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Desktop
   keywords:
@@ -10752,16 +10768,17 @@
   arxiv_id: '2608.24015'
   sources:
     arxiv: https://arxiv.org/abs/2608.24015
+    openreview: https://openreview.net/forum?id=DCT0OXlKnj
   bibtex: |-
-    @misc{ma2026reflectionvisualdiff,
+    @inproceedings{ma2026reflection,
       title = {Reflection with Action-Induced Visual Differences for Desktop GUI Agents},
       author = {Yijie Ma and Chaoyue Niu and Fan Wu and Guihai Chen},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2608.24015},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.24015}
     }
-  bibtex_confirmed: false
 - title: Task-Adaptive Rubrics for GUI Reward Modeling
   link: https://arxiv.org/abs/2608.24174
   authors:
@@ -10853,7 +10870,7 @@
   - Wuhan University
   - Xiaomi
   date: '2026-08-24'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -10867,16 +10884,17 @@
   arxiv_id: '2608.22847'
   sources:
     arxiv: https://arxiv.org/abs/2608.22847
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2095/
   bibtex: |-
-    @misc{zhang2026gsar,
+    @inproceedings{zhang2026gsar,
       title = {GSAR: Goal-State-Anchor Rewards for Mobile GUI Agents with Self-Evolving Data Synthesis},
       author = {Long Zhang and Yuhan Chen and Chaoran Zhang and Wanxia Cao and Kun Huang and Pengzhi Gao and Wei Liu and Jian Luan and Chenliang Li and Lixin Zou},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2608.22847},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.22847}
     }
-  bibtex_confirmed: false
 - title: 'CONTRAMEM: Learning Self-Evolving Procedural Memory from Contrasting Multi-Model Trajectories'
   link: https://arxiv.org/abs/2608.22533
   authors:
@@ -11010,7 +11028,7 @@
   - USC
   - Qatar Computing Research Institute
   date: '2026-08-22'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - General GUI
   keywords:
@@ -11023,16 +11041,17 @@
   arxiv_id: '2608.21832'
   sources:
     arxiv: https://arxiv.org/abs/2608.21832
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2620/
   bibtex: |-
-    @misc{jahin2026guiprimitives,
+    @inproceedings{jahin2026guiprimitives,
       title = {GUI-Primitives: Diagnosing Spatial Reasoning Failures in Vision-Language GUI Grounding},
       author = {Md Abrar Jahin and Md Rizwan Parvez},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2608.21832},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.21832}
     }
-  bibtex_confirmed: false
 - title: 'Lexical Coupling in GUI Element Grounding: Sentence Embeddings Track Labels across Mobile and Web'
   link: https://arxiv.org/abs/2608.21794
   authors:
@@ -11220,7 +11239,7 @@
   - Stanford
   - CMU
   date: '2026-08-20'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Desktop
   keywords:
@@ -11232,16 +11251,17 @@
   arxiv_id: '2608.20319'
   sources:
     arxiv: https://arxiv.org/abs/2608.20319
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1858/
   bibtex: |-
-    @misc{jiang2026inducingtaskmodels,
+    @inproceedings{jiang2026inducing,
       title = {Inducing Task Models from Computer-Use Traces},
       author = {Yucheng Jiang and Zora Zhiruo Wang and Ruishi Chen and Diyi Yang},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2608.20319},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.20319}
     }
-  bibtex_confirmed: false
 - title: 'ComponentBench: Diagnosing Component-Level Failures in Computer-Use Agents'
   link: https://arxiv.org/abs/2608.18307
   authors:
@@ -12314,7 +12334,7 @@
   - Tsinghua
   - Zhipu
   date: '2026-07-13'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Desktop
   - Web
@@ -12329,16 +12349,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2607.11185
     code: https://github.com/THUDM/SCALE-CUA
+    openreview: https://openreview.net/forum?id=euINf9lQ7V
   bibtex: |-
-    @misc{arxiv260711185,
+    @inproceedings{lv2026scalecua,
       title = {SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL},
       author = {Bowen Lv and Xiao Liu and Yanyu Ren and Hanyu Lai and Bohao Jing and Hanchen Zhang and Yanxiao Zhao and Shuntian Yao and Jie Tang and Yuxiao Dong},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2607.11185},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.11185}
     }
-  bibtex_confirmed: false
 - title: 'StructAgent: Harness Long-horizon Digital Agents with Unified Causal Structure'
   link: https://arxiv.org/abs/2607.11388
   authors:
@@ -12770,7 +12791,7 @@
   - NUS
   - PKU
   date: '2026-06-03'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Mobile
   keywords:
@@ -12784,12 +12805,13 @@
   arxiv_id: '2606.04627'
   sources:
     arxiv: https://arxiv.org/abs/2606.04627
-  bibtex_confirmed: false
+    openreview: https://openreview.net/forum?id=0M1aZJgLap
   bibtex: |-
-    @misc{yang2026mirage,
+    @inproceedings{yang2026mirage,
       title = {MIRAGE: Mobile Agents with Implicit Reasoning and Generative World Models},
       author = {Zhichao Yang and Yuanze Hu and Haojie Hao and Longkun Hao and Dongshuo Huang and Hongyu Lin and Gen Li and Lanqing Hong and Yihang Lou and Yan Bai},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2606.04627},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2606.04627}
@@ -13179,7 +13201,7 @@
   - PKU
   - CUHK
   date: '2026-05-25'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -13196,16 +13218,17 @@
     arxiv: https://arxiv.org/abs/2605.26114
     homepage: https://mobilegym.dev
     code: https://github.com/Purewhiter/mobilegym
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1009/
   bibtex: |-
-    @misc{wu2026mobilegym,
+    @inproceedings{wu2026mobilegym,
       title = {MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research},
       author = {Dingbang Wu and Rui Hao and Haiyang Wang and Shuzhe Wu and Han Xiao and Zhenghong Li and Bojiang Zhou and Zheng Ju and Zichen Liu and Lue Fan and Zhaoxiang Zhang},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2605.26114},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2605.26114}
     }
-  bibtex_confirmed: false
 - title: 'ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis'
   link: https://scalewob.github.io
   authors:
@@ -13339,7 +13362,7 @@
   - Renmin University of China
   - HKU
   date: '2026-05-14'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -13353,16 +13376,17 @@
   arxiv_id: '2605.14747'
   sources:
     arxiv: https://arxiv.org/abs/2605.14747
+    openreview: https://openreview.net/forum?id=kYVjfc56RT
   bibtex: |-
-    @misc{xiong2026video2gui,
+    @inproceedings{xiong2026video2gui,
       title = {Video2GUI: Synthesizing Large-Scale Interaction Trajectories for Generalized GUI Agent Pretraining},
       author = {Weimin Xiong and Shuhao Gu and Bowen Ye and Zihao Yue and Lei Li and Feifan Song and Sujian Li and Hao Tian},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2605.14747},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2605.14747}
     }
-  bibtex_confirmed: false
 - title: Executable Agentic Memory for GUI Agent
   link: https://arxiv.org/abs/2605.12294
   authors:
@@ -13375,7 +13399,7 @@
   - Tsinghua
   - Sun Yat-sen University
   date: '2026-05-12'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -13388,16 +13412,17 @@
   arxiv_id: '2605.12294'
   sources:
     arxiv: https://arxiv.org/abs/2605.12294
+    openreview: https://openreview.net/forum?id=8metOwZHjD
   bibtex: |-
-    @misc{qin2026executable,
+    @inproceedings{qin2026executable,
       title = {Executable Agentic Memory for GUI Agent},
       author = {Zerui Qin and Sheng Yue and Xingyuan Hua and Yongjian Fu and Ju Ren},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2605.12294},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2605.12294}
     }
-  bibtex_confirmed: false
 - title: How Mobile World Model Guides GUI Agents?
   link: https://arxiv.org/abs/2605.10347
   authors:
@@ -13530,7 +13555,7 @@
   institutions:
   - Hosei University
   date: '2026-05-01'
-  publisher: arXiv
+  publisher: ACL 2026 (Student Research Workshop)
   envs:
   - Desktop
   keywords:
@@ -13544,16 +13569,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2605.00551
     homepage: https://iyatomilab.github.io/a11y-compressor/
+    publisher_page: https://aclanthology.org/2026.acl-srw.50/
   bibtex: |-
-    @misc{takeshita2026a11ycompressor,
+    @inproceedings{takeshita2026a11ycompressor,
       title = {A11y-Compressor: A Framework for Enhancing the Efficiency of GUI Agent Observations through Visual Context Reconstruction and Redundancy Reduction},
       author = {Michito Takeshita and Takuro Kawada and Takumi Ohashi and Shunsuke Kitada and Hitoshi Iyatomi},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2605.00551},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2605.00551}
     }
-  bibtex_confirmed: false
 - title: 'Reinforcement Learning in GUI Agents: A Survey Toward Digital Inhabitants'
   link: https://arxiv.org/abs/2604.27955
   authors:
@@ -14623,7 +14649,7 @@
   - ZJU
   - Qualcomm AI Research
   date: '2026-04-08'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Mobile
   keywords:
@@ -14638,16 +14664,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2604.07277
     code: https://github.com/SweetGUOguo/Android_Coach
+    publisher_page: https://aclanthology.org/2026.acl-long.613/
   bibtex: |-
-    @misc{gan2026android,
+    @inproceedings{gan2026android,
       title = {Android Coach: Improve Online Agentic Training Efficiency with Single State Multiple Actions},
       author = {Guo Gan and Yuxuan Ding and Cong Chen and Yuwei Ren and Yin Huang and Hong Zhou},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2604.07277},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2604.07277}
     }
-  bibtex_confirmed: false
 - title: 'GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents'
   link: https://arxiv.org/abs/2604.07429
   authors:
@@ -14777,7 +14804,7 @@
   institutions:
   - CMU
   date: '2026-04-07'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Desktop
   keywords:
@@ -14792,16 +14819,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2604.06126
     homepage: https://cmu-l3.github.io/gym-anything
+    openreview: https://openreview.net/forum?id=glWjgtbFmq
   bibtex: |-
-    @misc{aggarwal2026gymanything,
+    @inproceedings{aggarwal2026gymanything,
       title = {Gym-Anything: Turn any Software into an Agent Environment},
       author = {Pranjal Aggarwal and Graham Neubig and Sean Welleck},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2604.06126},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2604.06126}
     }
-  bibtex_confirmed: false
 - title: 'MAESTRO: Adapting GUIs and Guiding Navigation with User Preferences in Conversational Agents with GUIs'
   link: https://arxiv.org/abs/2604.06134
   authors:
@@ -15481,7 +15509,7 @@
   - Tsinghua
   - Zhipu
   date: '2026-03-27'
-  publisher: arXiv
+  publisher: ICML 2026 (Spotlight)
   envs:
   - Web
   keywords:
@@ -15497,16 +15525,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2603.26648
     homepage: https://vision2web-bench.github.io/
+    openreview: https://openreview.net/forum?id=lJpXXwhRRF
   bibtex: |-
-    @misc{he2026vision2web,
+    @inproceedings{he2026vision2web,
       title = {Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification},
       author = {Zehai He and Wenyi Hong and Zhen Yang and Ziyang Pan and Mingdao Liu and Xiaotao Gu and Jie Tang},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2603.26648},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.26648}
     }
-  bibtex_confirmed: false
 - title: 'GUIDE: A Benchmark for Understanding and Assisting Users in Open-Ended GUI Tasks'
   link: https://arxiv.org/abs/2603.25864
   authors:
@@ -15788,7 +15817,7 @@
   institutions:
   - UIUC
   date: '2026-03-23'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -15802,16 +15831,17 @@
   arxiv_id: '2603.23559'
   sources:
     arxiv: https://arxiv.org/abs/2603.23559
+    openreview: https://openreview.net/forum?id=HWTRHS26ZF
   bibtex: |-
-    @misc{chen2026captcha,
+    @inproceedings{chen2026captcha,
       title = {CAPTCHA Solving for Native GUI Agents: Automated Reasoning-Action Data Generation and Self-Corrective Training},
       author = {Yuxi Chen and Haoyu Zhai and Chenkai Wang and Rui Yang and Lingming Zhang and Gang Wang and Huan Zhang},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2603.23559},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.23559}
     }
-  bibtex_confirmed: false
 - title: 'Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos'
   link: https://arxiv.org/abs/2603.22529
   authors:
@@ -16077,7 +16107,7 @@
   - CUHK
   - University of Texas at Dallas
   date: '2026-03-18'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - General GUI
   keywords:
@@ -16093,16 +16123,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2603.17826
     code: https://github.com/Ruize-Ma/FailureMem
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2305/
   bibtex: |-
-    @misc{ma2026failuremem,
+    @inproceedings{ma2026failuremem,
       title = {FailureMem: A Failure-Aware Multimodal Framework for Autonomous Software Repair},
       author = {Ruize Ma and Yilei Jiang and Shilin Zhang and Zheng Ma and Yi Feng and Vincent Ng and Zhi Wang and Xiangyu Yue and Chuanyi Li and Lewei Lu},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2603.17826},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.17826}
     }
-  bibtex_confirmed: false
 - title: 'WebPII: Benchmarking Visual PII Detection for Computer-Use Agents'
   link: https://arxiv.org/abs/2603.17357
   authors:
@@ -16230,7 +16261,7 @@
   institutions:
   - George Mason University
   date: '2026-03-15'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Web
   keywords:
@@ -16244,16 +16275,17 @@
   arxiv_id: '2603.14248'
   sources:
     arxiv: https://arxiv.org/abs/2603.14248
+    publisher_page: https://aclanthology.org/2026.acl-long.1483/
   bibtex: |-
-    @misc{aghzal2026llmbased,
+    @inproceedings{aghzal2026why,
       title = {Why Do LLM-based Web Agents Fail? A Hierarchical Planning Perspective},
       author = {Mohamed Aghzal and Gregory J. Stein and Ziyu Yao},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2603.14248},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.14248}
     }
-  bibtex_confirmed: false
 - title: 'Zoom to Essence: Trainless GUI Grounding by Inferring upon Interface Elements'
   link: https://arxiv.org/abs/2603.14448
   authors:
@@ -16501,7 +16533,7 @@
   institutions:
   - Georgia Tech
   date: '2026-03-11'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Web
   keywords:
@@ -16516,16 +16548,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2603.10505
     code: https://github.com/kyle8581/VeriEnv
+    openreview: https://openreview.net/forum?id=x1OLusJLNe
   bibtex: |-
-    @misc{chae2026safe,
+    @inproceedings{chae2026safe,
       title = {Safe and Scalable Web Agent Learning via Recreated Websites},
       author = {Hyungjoo Chae and Jungsoo Park and Alan Ritter},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2603.10505},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.10505}
     }
-  bibtex_confirmed: false
 - title: 'SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments'
   link: https://arxiv.org/abs/2603.10268
   authors:
@@ -16750,7 +16783,7 @@
   institutions:
   - Taobao & Tmall Group of Alibaba
   date: '2026-03-09'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -16767,16 +16800,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2603.08533
     dataset: https://huggingface.co/datasets/alibabagroup/CMGUI
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1141/
   bibtex: |-
-    @misc{xie2026secagent,
+    @inproceedings{xie2026secagent,
       title = {SecAgent: Efficient Mobile GUI Agent with Semantic Context},
       author = {Yiping Xie and Song Chen and Jingxuan Xing and Wei Jiang and Zekun Zhu and Yingyao Wang and Pi Bu and Jun Song and Yuning Jiang and Bo Zheng},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2603.08533},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.08533}
     }
-  bibtex_confirmed: false
 - title: 'SlowBA: An efficiency backdoor attack towards VLM-based GUI agents'
   link: https://arxiv.org/abs/2603.08316
   authors:
@@ -16901,7 +16935,7 @@
   institutions:
   - University of Utah
   date: '2026-03-05'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Web
   keywords:
@@ -16916,16 +16950,17 @@
   arxiv_id: '2603.04949'
   sources:
     arxiv: https://arxiv.org/abs/2603.04949
+    openreview: https://openreview.net/forum?id=hfun6NLTvi
   bibtex: |-
-    @misc{ishmam2026timewarp,
+    @inproceedings{ishmam2026timewarp,
       title = {TimeWarp: Evaluating Web Agents by Revisiting the Past},
       author = {Md Farhan Ishmam and Kenneth Marino},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2603.04949},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.04949}
     }
-  bibtex_confirmed: false
 - title: 'WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces'
   link: https://arxiv.org/abs/2603.05295
   authors:
@@ -16940,7 +16975,7 @@
   - Fudan
   - iMean AI
   date: '2026-03-05'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - Web
   keywords:
@@ -16955,16 +16990,17 @@
   arxiv_id: '2603.05295'
   sources:
     arxiv: https://arxiv.org/abs/2603.05295
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Fan_WebChain_A_Large-Scale_Human-Annotated_Dataset_of_Real-World_Web_Interaction_Traces_CVPR_2026_paper.html
   bibtex: |-
-    @misc{fan2026webchain,
+    @inproceedings{fan2026webchain,
       title = {WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces},
       author = {Sicheng Fan and Rui Wan and Yifei Leng and Gaoning Liang and Li Ling and Yanyi Shang and Dehan Kong},
       year = {2026},
+      booktitle = {CVPR 2026},
       eprint = {2603.05295},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.05295}
     }
-  bibtex_confirmed: false
 - title: 'WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents'
   link: https://arxiv.org/abs/2603.05044
   authors:
@@ -16982,7 +17018,7 @@
   - CUHK
   - Tsinghua
   date: '2026-03-05'
-  publisher: arXiv
+  publisher: ICLR 2026 (Poster)
   envs:
   - Web
   keywords:
@@ -16997,16 +17033,17 @@
   arxiv_id: '2603.05044'
   sources:
     arxiv: https://arxiv.org/abs/2603.05044
+    openreview: https://openreview.net/forum?id=HaIEP2PD4S
   bibtex: |-
-    @misc{fan2026webfactory,
+    @inproceedings{fan2026webfactory,
       title = {WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents},
       author = {Sicheng Fan and Qingyun Shi and Shengze Xu and Shengbo Cai and Tieyong Zeng and Li Ling and Yanyi Shang and Dehan Kong},
       year = {2026},
+      booktitle = {ICLR 2026},
       eprint = {2603.05044},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.05044}
     }
-  bibtex_confirmed: false
 - title: 'Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks'
   link: https://arxiv.org/abs/2603.04364
   authors:
@@ -17020,7 +17057,7 @@
   - Google
   - Google DeepMind
   date: '2026-03-04'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Web
   keywords:
@@ -17037,16 +17074,17 @@
   arxiv_id: '2603.04364'
   sources:
     arxiv: https://arxiv.org/abs/2603.04364
+    publisher_page: https://aclanthology.org/2026.emnlp-main.12/
   bibtex: |-
-    @misc{liu2026dualmodality,
+    @inproceedings{liu2026dualmodality,
       title = {Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks},
       author = {Haoyu Liu and Dingcheng Li and Lukas Rutishauser and Zeyu Zheng},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2603.04364},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.04364}
     }
-  bibtex_confirmed: false
 - title: 'CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning'
   link: https://arxiv.org/abs/2603.02951
   authors:
@@ -17064,7 +17102,7 @@
   - University College Dublin
   - PKU
   date: '2026-03-03'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - General GUI
   keywords:
@@ -17080,16 +17118,17 @@
   arxiv_id: '2603.02951'
   sources:
     arxiv: https://arxiv.org/abs/2603.02951
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.html
   bibtex: |-
-    @misc{yao2026cgl,
+    @inproceedings{yao2026cgl,
       title = {CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning},
       author = {Zhenquan Yao and Zitong Huang and Yihan Zeng and Jianhua Han and Hang Xu and Chun-Mei Feng and Jianwei Ma and Wangmeng Zuo},
       year = {2026},
+      booktitle = {CVPR 2026},
       eprint = {2603.02951},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.02951}
     }
-  bibtex_confirmed: false
 - title: 'K²-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control'
   link: https://arxiv.org/abs/2603.00676
   authors:
@@ -17521,7 +17560,7 @@
   institutions:
   - Yonsei University
   date: '2026-02-19'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Web
   keywords:
@@ -17536,16 +17575,17 @@
   arxiv_id: '2602.17003'
   sources:
     arxiv: https://arxiv.org/abs/2602.17003
+    openreview: https://openreview.net/forum?id=qvvD9hgHoX
   bibtex: |-
-    @misc{kim2026persona2web,
+    @inproceedings{kim2026persona2web,
       title = {Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History},
       author = {Serin Kim and Sangam Lee and Dongha Lee},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.17003},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.17003}
     }
-  bibtex_confirmed: false
 - title: 'Web Verbs: Typed Abstractions for Reliable Task Composition on the Agentic Web'
   link: https://arxiv.org/abs/2602.17245
   authors:
@@ -17679,7 +17719,7 @@
   - Alibaba Group
   - ZJU
   date: '2026-02-16'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Web
   keywords:
@@ -17695,16 +17735,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.14721
     dataset: https://huggingface.co/datasets/LangAGI-Lab/world_model_for_wa_desc_with_tao_formatted_w_cot
+    openreview: https://openreview.net/forum?id=ES7Vy9rvRl
   bibtex: |-
-    @misc{xiao2026webworld,
+    @inproceedings{xiao2026webworld,
       title = {WebWorld: A Large-Scale World Model for Web Agent Training},
       author = {Zikai Xiao and Jianhong Tu and Chuhang Zou and Yuxin Zuo and Zhi Li and Peng Wang and Bowen Yu and Fei Huang and Junyang Lin and Zuozhu Liu},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.14721},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.14721}
     }
-  bibtex_confirmed: false
 - title: 'AutoWebWorld: Synthesizing Infinite Verifiable Web Environments via Finite State Machines'
   link: https://arxiv.org/abs/2602.14296
   authors:
@@ -17730,7 +17771,7 @@
   - Université de Montréal
   - Mila
   date: '2026-02-15'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Web
   keywords:
@@ -17746,16 +17787,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.14296
     homepage: https://evanwu1125.github.io/AWW_homepage/
+    openreview: https://openreview.net/forum?id=jBPFdqmOck
   bibtex: |-
-    @misc{wu2026autowebworld,
+    @inproceedings{wu2026autowebworld,
       title = {AutoWebWorld: Synthesizing Infinite Verifiable Web Environments via Finite State Machines},
       author = {Yifan Wu and Yiran Peng and Yiyu Chen and Jianhao Ruan and Zijie Zhuang and Cheng Yang and Jiayi Zhang and Man Chen and Yenchi Tseng and Zhaoyang Yu and Liang Chen and Yuyao Zhai and Bang Liu and Chenglin Wu and Yuyu Luo},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.14296},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.14296}
     }
-  bibtex_confirmed: false
 - title: 'GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training'
   link: https://arxiv.org/abs/2602.14093
   authors:
@@ -18043,7 +18085,7 @@
   - Ant Group
   - ZJU
   date: '2026-02-13'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Web
   keywords:
@@ -18058,16 +18100,17 @@
   arxiv_id: '2602.12852'
   sources:
     arxiv: https://arxiv.org/abs/2602.12852
+    publisher_page: https://aclanthology.org/2026.acl-long.988/
   bibtex: |-
-    @misc{wang2026webclipper,
+    @inproceedings{wang2026webclipper,
       title = {WebClipper: Efficient Evolution of Web Agents with Graph-based Trajectory Pruning},
       author = {Junjie Wang and Zequn Xie and Dan Yang and Jie Feng and Yue Shen and Duolin Sun and Meixiu Long and Yihan Jiao and Zhehao Tan and Jian Wang and Peng Wei and Jinjie Gu},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2602.12852},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.12852}
     }
-  bibtex_confirmed: false
 - title: Adaptive Milestone Reward for GUI Agents
   link: https://arxiv.org/abs/2602.11524
   authors:
@@ -18294,7 +18337,7 @@
   - Zhongguancun Academy
   - Shanghai Innovation Institute
   date: '2026-02-12'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -18310,16 +18353,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.11858
     code: https://github.com/inclusionAI/Zooming-without-Zooming
+    openreview: https://openreview.net/forum?id=bVXx0K0j4c
   bibtex: |-
-    @misc{wei2026zooming,
+    @inproceedings{wei2026zooming,
       title = {Zooming without Zooming: Region-to-Image Distillation for Fine-Grained Multimodal Perception},
       author = {Lai Wei and Liangbo He and Jun Lan and Lingzhong Dong and Yutong Cai and Siyuan Li and Huijia Zhu and Weiqiang Wang and Linghe Kong and Yue Wang and Zhuosheng Zhang and Weiran Huang},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.11858},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.11858}
     }
-  bibtex_confirmed: false
 - title: 'Blind Gods and Broken Screens: Architecting a Secure, Intent-Centric Mobile Agent Operating System'
   link: https://arxiv.org/abs/2602.10915
   authors:
@@ -18506,7 +18550,7 @@
   - Sun Yat-sen University
   - Oxford
   date: '2026-02-10'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Mobile
   keywords:
@@ -18523,16 +18567,17 @@
     arxiv: https://arxiv.org/abs/2602.09856
     code: https://github.com/AMAP-ML/Code2World
     homepage: https://amap-ml.github.io/Code2World/
+    openreview: https://openreview.net/forum?id=aG2jCapnlk
   bibtex: |-
-    @misc{zheng2026code2world,
+    @inproceedings{zheng2026code2world,
       title = {Code2World: A GUI World Model via Renderable Code Generation},
       author = {Yuhao Zheng and Li'an Zhong and Yi Wang and Rui Dai and Kaikui Liu and Xiangxiang Chu and Linyuan Lv and Philip Torr and Kevin Qinghong Lin},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2602.09856},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.09856}
     }
-  bibtex_confirmed: false
 - title: 'TreeCUA: Efficiently Scaling GUI Automation with Tree-Structured Verifiable Evolution'
   link: https://arxiv.org/abs/2602.09662
   authors:
@@ -18548,7 +18593,7 @@
   institutions:
   - Meituan
   date: '2026-02-10'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -18564,16 +18609,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.09662
     code: https://github.com/UITron-hub/TreeCUA
+    openreview: https://openreview.net/forum?id=KBCWS6OBnD
   bibtex: |-
-    @misc{jiang2026treecua,
+    @inproceedings{jiang2026treecua,
       title = {TreeCUA: Efficiently Scaling GUI Automation with Tree-Structured Verifiable Evolution},
       author = {Deyang Jiang and Jing Huang and Xuanle Zhao and Lei Chen and Liming Zheng and Fanfan Liu and Haibo Qiu and Peng Shi and Zhixiong Zeng},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.09662},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.09662}
     }
-  bibtex_confirmed: false
 - title: 'Next-Gen CAPTCHAs: Leveraging the Cognitive Gap for Scalable and Diverse GUI-Agent Defense'
   link: https://arxiv.org/abs/2602.09012
   authors:
@@ -18634,7 +18680,7 @@
   - OSU
   - Amazon AGI
   date: '2026-02-09'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Desktop
   keywords:
@@ -18651,16 +18697,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.08995
     homepage: https://osu-nlp-group.github.io/Misaligned-Action-Detection/
+    openreview: https://openreview.net/forum?id=Q3UQSz4Giw
   bibtex: |-
-    @misc{ning2026when,
+    @inproceedings{ning2026when,
       title = {When Actions Go Off-Task: Detecting and Correcting Misaligned Actions in Computer-Use Agents},
       author = {Yuting Ning and Jaylen Jones and Zhehao Zhang and Chentao Ye and Weitong Ruan and Junyi Li and Rahul Gupta and Huan Sun},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.08995},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.08995}
     }
-  bibtex_confirmed: false
 - title: 'When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents'
   link: https://arxiv.org/abs/2602.08235
   authors:
@@ -18680,7 +18727,7 @@
   - UdeM
   - UC Berkeley
   date: '2026-02-09'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Desktop
   keywords:
@@ -18695,16 +18742,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.08235
     homepage: https://osu-nlp-group.github.io/AutoElicit/
+    openreview: https://openreview.net/forum?id=PbXNvEE0jA
   bibtex: |-
-    @misc{jones2026when,
+    @inproceedings{jones2026when,
       title = {When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents},
       author = {Jaylen Jones and Zhehao Zhang and Yuting Ning and Eric Fosler-Lussier and Pierre-Luc St-Charles and Yoshua Bengio and Dawn Song and Yu Su and Huan Sun},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.08235},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.08235}
     }
-  bibtex_confirmed: false
 - title: Mapping the Design Space of User Experience for Computer Use Agents
   link: https://arxiv.org/abs/2602.07283
   authors:
@@ -18752,7 +18800,7 @@
   - Yale University
   - UNC
   date: '2026-02-06'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Desktop
   keywords:
@@ -18767,16 +18815,17 @@
   arxiv_id: '2602.07153'
   sources:
     arxiv: https://arxiv.org/abs/2602.07153
+    publisher_page: https://aclanthology.org/2026.acl-long.774/
   bibtex: |-
-    @misc{wei2026anchor,
+    @inproceedings{wei2026anchor,
       title = {ANCHOR: Branch-Point Data Generation for GUI Agents},
       author = {Jinbiao Wei and Yilun Zhao and Kangqi Ni and Arman Cohan},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2602.07153},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.07153}
     }
-  bibtex_confirmed: false
 - title: 'POINTS-GUI-G: GUI-Grounding Journey'
   link: https://arxiv.org/abs/2602.06391
   authors:
@@ -18831,7 +18880,7 @@
   - National University of Defense Technology
   - Academy of Military Sciences
   date: '2026-02-06'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -18846,16 +18895,17 @@
   arxiv_id: '2602.06351'
   sources:
     arxiv: https://arxiv.org/abs/2602.06351
+    openreview: https://openreview.net/forum?id=XNU0huW1vU
   bibtex: |-
-    @misc{ma2026trifuse,
+    @inproceedings{ma2026trifuse,
       title = {Trifuse: Enhancing Attention-Based GUI Grounding via Multimodal Fusion},
       author = {Longhui Ma and Di Zhao and Siwei Wang and Zhao Lv and Miao Wang},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2602.06351},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.06351}
     }
-  bibtex_confirmed: false
 - title: 'VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics'
   link: https://arxiv.org/abs/2604.06182
   authors:
@@ -18870,7 +18920,7 @@
   - Ant Group
   - RUC
   date: '2026-02-06'
-  publisher: arXiv
+  publisher: ICML 2026 (Spotlight)
   envs:
   - Mobile
   keywords:
@@ -18886,16 +18936,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2604.06182
     code: https://github.com/inclusionAI/UI-Venus/tree/VenusBench-Mobile
+    openreview: https://openreview.net/forum?id=coHiGZOFtS
   bibtex: |-
-    @misc{gong2026venusbenchmobile,
+    @inproceedings{gong2026venusbenchmobile,
       title = {VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics},
       author = {Yichen Gong and Zhuohan Cai and Sunhao Dai and Yuqi Zhou and Zhangxuan Gu and Changhua Meng and Shuheng Shen},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2604.06182},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2604.06182}
     }
-  bibtex_confirmed: false
 - title: 'M$^2$-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining'
   link: https://arxiv.org/abs/2602.05429
   authors:
@@ -19116,7 +19167,7 @@
   - Shanghai AI Laboratory
   - Rice University
   date: '2026-02-03'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - General GUI
   keywords:
@@ -19131,16 +19182,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2602.03255
     code: https://github.com/tychenn/LPS-Bench
+    openreview: https://openreview.net/forum?id=vbY7BcSB0Z
   bibtex: |-
-    @misc{chen2026lpsbench,
+    @inproceedings{chen2026lpsbench,
       title = {LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios},
       author = {Tianyu Chen and Chujia Hu and Ge Gao and Ruofeng Yu and Yao Lu},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2602.03255},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.03255}
     }
-  bibtex_confirmed: false
 - title: 'MemGUI-Bench: Benchmarking Memory of Mobile GUI Agents in Dynamic Environments'
   link: https://arxiv.org/abs/2602.06075
   authors:
@@ -19370,7 +19422,7 @@
   - Sun Yat-sen University
   - Fudan
   date: '2026-01-30'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -19385,16 +19437,17 @@
   arxiv_id: '2601.22528'
   sources:
     arxiv: https://arxiv.org/abs/2601.22528
+    openreview: https://openreview.net/forum?id=tNn9bikyXZ
   bibtex: |-
-    @misc{mi2026darwinian,
+    @inproceedings{mi2026darwinian,
       title = {Darwinian Memory: A Training-Free Self-Regulating Memory System for GUI Agent Evolution},
       author = {Hongze Mi and Yibo Feng and WenJie Lu and Song Cao and Jinyuan Li and Yanming Li and Xuelin Zhang and Haotian Luo and Songyang Peng and He Cui and Tengfei Tian and Jun Fang and Hua Chai and Naiqiang Tan},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2601.22528},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.22528}
     }
-  bibtex_confirmed: false
 - title: 'Learning with Challenges: Adaptive Difficulty-Aware Data Generation for Mobile GUI Agent Training'
   link: https://arxiv.org/abs/2601.22781
   authors:
@@ -19637,7 +19690,7 @@
   - University of Toronto
   - Mila
   date: '2026-01-29'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Web
   keywords:
@@ -19652,16 +19705,17 @@
   arxiv_id: '2601.22149'
   sources:
     arxiv: https://arxiv.org/abs/2601.22149
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2404/
   bibtex: |-
-    @misc{ding2026dynaweb,
+    @inproceedings{ding2026dynaweb,
       title = {DynaWeb: Model-Based Reinforcement Learning of Web Agents},
       author = {Hang Ding and Peidong Liu and Junqiao Wang and Ziwei Ji and Meng Cao and Rongzhao Zhang and Lynn Ai and Eric Yang and Tianyu Shi and Lei Yu},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2601.22149},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.22149}
     }
-  bibtex_confirmed: false
 - title: How do Visual Attributes Influence Web Agents? A Comprehensive Evaluation of User Interface Design Factors
   link: https://arxiv.org/abs/2601.21961
   authors:
@@ -19802,7 +19856,7 @@
   - ETH
   - Beijing University of Posts and Telecommunications
   date: '2026-01-28'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -19817,16 +19871,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2601.20732
     code: https://github.com/xavierliu34/GUI-AiF
+    openreview: https://openreview.net/forum?id=7WeA5TAjHK
   bibtex: |-
-    @misc{liu2026continual,
+    @inproceedings{liu2026continual,
       title = {Continual GUI Agents},
       author = {Ziwei Liu and Borui Kang and Hangjie Yuan and Zixiang Zhao and Wei Li and Yifan Zhu and Tao Feng},
       year = {2026},
+      booktitle = {ICML 2026},
       eprint = {2601.20732},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.20732}
     }
-  bibtex_confirmed: false
 - title: 'MobileBench-OL: A Comprehensive Chinese Benchmark for Evaluating Mobile GUI Agents in Real-World Environment'
   link: https://arxiv.org/abs/2601.20335
   authors:
@@ -19890,7 +19945,7 @@
   - Microsoft
   - Georgia Tech
   date: '2026-01-28'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Desktop
   keywords:
@@ -19905,16 +19960,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2601.20650
     homepage: https://os-marathon.github.io/
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2493/
   bibtex: |-
-    @misc{wu2026osmarathon,
+    @inproceedings{wu2026osmarathon,
       title = {OS-Marathon: Benchmarking Computer-Use Agents on Long-Horizon Repetitive Tasks},
       author = {Jing Wu and Daphne Barretto and Yiye Chen and Nicholas Gydé and Yanan Jian and Yuhang He and Vibhav Vineet},
       year = {2026},
+      booktitle = {EMNLP 2026},
       eprint = {2601.20650},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.20650}
     }
-  bibtex_confirmed: false
 - title: 'OmegaUse: Building a General-Purpose GUI Agent for Autonomous Task Execution'
   link: https://arxiv.org/abs/2601.20380
   authors:
@@ -19976,7 +20032,7 @@
   - USC
   - Shanghai Innovation Institute
   date: '2026-01-27'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Mobile
   keywords:
@@ -19991,16 +20047,17 @@
   arxiv_id: '2601.19199'
   sources:
     arxiv: https://arxiv.org/abs/2601.19199
+    publisher_page: https://aclanthology.org/2026.acl-long.1299/
   bibtex: |-
-    @misc{sun2026magnet,
+    @inproceedings{sun2026magnet,
       title = {MAGNET: Towards Adaptive GUI Agents with Memory-Driven Knowledge Evolution},
       author = {Libo Sun and Jiwen Zhang and Siyuan Wang and Zhongyu Wei},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2601.19199},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.19199}
     }
-  bibtex_confirmed: false
 - title: 'GAIA: A Data Flywheel System for Training GUI Test-Time Scaling Critic Models'
   link: https://arxiv.org/abs/2601.18197
   authors:
@@ -20266,7 +20323,7 @@
   - Tongji University
   - HKUST
   date: '2026-01-22'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Desktop
   keywords:
@@ -20281,16 +20338,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2601.15876
     code: https://github.com/meituan/EvoCUA
+    openreview: https://openreview.net/forum?id=MpUzZIp5jZ
   bibtex: |-
-    @misc{xue2026evocua,
+    @inproceedings{xue2026evocua,
       title = {EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience},
       author = {Taofeng Xue and Chong Peng and Mianqiu Huang and Linsen Guo and Tiancheng Han and Haozhe Wang and Jianing Wang and Xiaocheng Zhang and Xin Yang and Dengchang Zhao and Jinrui Ding and Xiandi Ma and Yuchen Xie and Peng Pei and Xunliang Cai and Xipeng Qiu},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2601.15876},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.15876}
     }
-  bibtex_confirmed: false
 - title: 'The Behavioral Fabric of LLM-Powered GUI Agents: Human Values and Interaction Outcomes'
   link: https://arxiv.org/abs/2601.16356
   authors:
@@ -20486,7 +20544,7 @@
   - ETH
   - AI Sequrity Company
   date: '2026-01-14'
-  publisher: arXiv
+  publisher: NeurIPS 2026 (Poster)
   envs:
   - Desktop
   keywords:
@@ -20502,16 +20560,17 @@
   arxiv_id: '2601.09923'
   sources:
     arxiv: https://arxiv.org/abs/2601.09923
+    openreview: https://openreview.net/forum?id=86w8zzGKec
   bibtex: |-
-    @misc{foerster2026camels,
+    @inproceedings{foerster2026camels,
       title = {CaMeLs Can Use Computers Too: System-level Security for Computer Use Agents},
       author = {Hanna Foerster and Tom Blanchard and Kristina Nikolić and Ilia Shumailov and Cheng Zhang and Robert Mullins and Nicolas Papernot and Florian Tramèr and Yiren Zhao},
       year = {2026},
+      booktitle = {NeurIPS 2026},
       eprint = {2601.09923},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.09923}
     }
-  bibtex_confirmed: false
 - title: 'Compress to Focus: Efficient Coordinate Compression for Policy Optimization in Multi-Turn GUI Agents'
   link: https://arxiv.org/abs/2601.11631
   authors:
@@ -20601,7 +20660,7 @@
   institutions:
   - HIT-Shenzhen
   date: '2026-01-14'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Mobile
   keywords:
@@ -20617,16 +20676,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2601.09636
     code: https://github.com/JiuTian-VL/PersonalAlign
+    publisher_page: https://aclanthology.org/2026.acl-long.1669/
   bibtex: |-
-    @misc{lyu2026personalalign,
+    @inproceedings{lyu2026personalalign,
       title = {PersonalAlign: Hierarchical Implicit Intent Alignment for Personalized GUI Agent with Long-Term User-Centric Records},
       author = {Yibo Lyu and Gongwei Chen and Rui Shao and Weili Guan and Liqiang Nie},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2601.09636},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.09636}
     }
-  bibtex_confirmed: false
 - title: 'ExpSeek: Self-Triggered Experience Seeking for Web Agents'
   link: https://arxiv.org/abs/2601.08605
   authors:
@@ -20723,7 +20783,7 @@
   - OPPO Research Institute
   - SJTU
   date: '2026-01-12'
-  publisher: arXiv
+  publisher: ACL 2026 Industry Track
   envs:
   - Web
   keywords:
@@ -20739,16 +20799,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2601.07262
     code: https://github.com/MadeAgents/browser-agent
+    publisher_page: https://aclanthology.org/2026.acl-industry.46/
   bibtex: |-
-    @misc{wang2026colorbrowseragent,
+    @inproceedings{wang2026colorbrowseragent,
       title = {ColorBrowserAgent: Complex Long-Horizon Browser Agent with Adaptive Knowledge Evolution},
       author = {Jihong Wang and Jiamu Zhou and Weiming Zhang and Weiwen Liu and Zhuosheng Zhang and Xingyu Lou and Weinan Zhang and Huarong Deng and Jun Wang},
       year = {2026},
+      booktitle = {ACL 2026 Industry Track},
       eprint = {2601.07262},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.07262}
     }
-  bibtex_confirmed: false
 - title: 'ShowUI-Aloha: Human-Taught GUI Agent'
   link: https://arxiv.org/abs/2601.07181
   authors:
@@ -20882,7 +20943,7 @@
   - PKU
   - MSR Asia
   date: '2026-01-09'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - General GUI
   keywords:
@@ -20897,16 +20958,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2601.05787
     code: https://github.com/LEON-gittech/Verl_GUI.git
+    publisher_page: https://aclanthology.org/2026.acl-long.1082/
   bibtex: |-
-    @misc{wang2026from,
+    @inproceedings{wang2026from,
       title = {From Off-Policy to On-Policy: Enhancing GUI Agents via Bi-level Expert-to-Policy Assimilation},
       author = {Zezhou Wang and Ziyun Zhang and Xiaoyi Zhang and Zhuzhong Qian and Yan Lu},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2601.05787},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.05787}
     }
-  bibtex_confirmed: false
 - title: 'GUITester: Enabling GUI Agents for Exploratory Defect Discovery'
   link: https://arxiv.org/abs/2601.04500
   authors:
@@ -21004,7 +21066,7 @@
   - NJU
   - MSR Asia
   date: '2026-01-07'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Web
   keywords:
@@ -21017,16 +21079,17 @@
   arxiv_id: '2601.04126'
   sources:
     arxiv: https://arxiv.org/abs/2601.04126
+    publisher_page: https://aclanthology.org/2026.acl-long.1313/
   bibtex: |-
-    @misc{zhang2026infiniteweb,
+    @inproceedings{zhang2026infiniteweb,
       title = {InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training},
       author = {Ziyun Zhang and Zezhou Wang and Xiaoyi Zhang and Zongyu Guo and Jiahao Li and Bin Li and Yan Lu},
       year = {2026},
+      booktitle = {ACL 2026},
       eprint = {2601.04126},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.04126}
     }
-  bibtex_confirmed: false
 - title: 'MobileDreamer: Generative Sketch World Model for GUI Agent'
   link: https://arxiv.org/abs/2601.04035
   authors:
@@ -21116,7 +21179,7 @@
   - Show Lab
   - NUS
   date: '2025-12-31'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - Desktop
   keywords:
@@ -21135,16 +21198,17 @@
     arxiv: https://arxiv.org/abs/2512.24965
     code: https://github.com/showlab/showui-pi
     homepage: https://showlab.github.io/showui-pi
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_ShowUI-p_Flow-based_Generative_Models_as_GUI_Dexterous_Hands_CVPR_2026_paper.html
   bibtex: |-
-    @misc{hu2025showui,
+    @inproceedings{hu2025showuiπ,
       title = {ShowUI-π: Flow-based Generative Models as GUI Dexterous Hands},
       author = {Siyuan Hu and Kevin Qinghong Lin and Mike Zheng Shou},
       year = {2025},
+      booktitle = {CVPR 2026},
       eprint = {2512.24965},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.24965}
     }
-  bibtex_confirmed: false
 - title: It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents
   link: https://arxiv.org/abs/2512.23128
   authors:
@@ -21164,7 +21228,7 @@
   - Independent
   - Johannes Kepler University Linz
   date: '2025-12-29'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Web
   keywords:
@@ -21178,16 +21242,17 @@
   arxiv_id: '2512.23128'
   sources:
     arxiv: https://arxiv.org/abs/2512.23128
+    openreview: https://openreview.net/forum?id=Smk4fl6Q9E
   bibtex: |-
-    @misc{korgul2025its,
+    @inproceedings{korgul2025its,
       title = {It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents},
       author = {Karolina Korgul and Yushi Yang and Arkadiusz Drohomirecki and Piotr Błaszczyk and Will Howard and Lukas Aichberger and Chris Russell and Philip H.S. Torr and Adam Mahdi and Adel Bibi},
       year = {2025},
+      booktitle = {ICML 2026},
       eprint = {2512.23128},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.23128}
     }
-  bibtex_confirmed: false
 - title: 'DECEPTICON: How Dark Patterns Manipulate Web Agents'
   link: https://arxiv.org/abs/2512.22894
   authors:
@@ -21327,7 +21392,7 @@
   - Indian Institute of Technology
   - Hyderabad
   date: '2025-12-26'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - General GUI
   keywords:
@@ -21341,16 +21406,17 @@
   arxiv_id: '2512.22009'
   sources:
     arxiv: https://arxiv.org/abs/2512.22009
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Mehrotra_iSHIFT_Lightweight_Slow-Fast_GUI_Agent_with_Adaptive_Perception_CVPR_2026_paper.html
   bibtex: |-
-    @misc{mehrotra2025ishift,
+    @inproceedings{mehrotra2025ishift,
       title = {iSHIFT: Lightweight Slow-Fast GUI Agent with Adaptive Perception},
       author = {Sarthak Mehrotra and Sairam V C Rebbapragada and Mani Hemanth Reddy Bonthu and Vineeth N Balasubramanian},
       year = {2025},
+      booktitle = {CVPR 2026},
       eprint = {2512.22009},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.22009}
     }
-  bibtex_confirmed: false
 - title: 'AndroidLens: Long-latency Evaluation with Nested Sub-targets for Android GUI Agents'
   link: https://arxiv.org/abs/2512.21302
   authors:
@@ -21460,7 +21526,7 @@
   - HKUST(GZ)
   - University of Florida
   date: '2025-12-22'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Mobile
   keywords:
@@ -21476,16 +21542,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2512.19432
     homepage: https://tongyi-mai.github.io/MobileWorld/
+    publisher_page: https://aclanthology.org/2026.acl-long.278/
   bibtex: |-
-    @misc{kong2025mobileworld,
+    @inproceedings{kong2025mobileworld,
       title = {MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments},
       author = {Quyu Kong and Xu Zhang and Zhenyu Yang and Nolan Gao and Chen Liu and Panrong Tong and Chenglin Cai and Hanzhang Zhou and Jianan Zhang and Liangyu Chen and Zhidan Liu and Steven Hoi and Yue Wang},
       year = {2025},
+      booktitle = {ACL 2026},
       eprint = {2512.19432},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.19432}
     }
-  bibtex_confirmed: false
 - title: 'DAVE: A VLM Vision Encoder for Document Understanding and Web Agents'
   link: https://arxiv.org/abs/2512.17221
   authors:
@@ -21500,7 +21567,7 @@
   - UC Berkeley
   - University of Wisconsin-Madison
   date: '2025-12-19'
-  publisher: arXiv
+  publisher: ICLR 2026 (Poster)
   envs:
   - Web
   keywords:
@@ -21514,16 +21581,17 @@
   arxiv_id: '2512.17221'
   sources:
     arxiv: https://arxiv.org/abs/2512.17221
+    openreview: https://openreview.net/forum?id=kgk0NqjsoW
   bibtex: |-
-    @misc{huang2025dave,
+    @inproceedings{huang2025dave,
       title = {DAVE: A VLM Vision Encoder for Document Understanding and Web Agents},
       author = {Brandon Huang and Hang Hua and Zhuoran Yu and Trevor Darrell and Rogerio Feris and Roei Herzig},
       year = {2025},
+      booktitle = {ICLR 2026},
       eprint = {2512.17221},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.17221}
     }
-  bibtex_confirmed: false
 - title: 'OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models'
   link: https://arxiv.org/abs/2512.16295
   authors:
@@ -21545,7 +21613,7 @@
   - HKU
   - HKUST
   date: '2025-12-18'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - Desktop
   - Mobile
@@ -21563,16 +21631,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2512.16295
     code: https://github.com/numbmelon/OS-Oracle
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OS-Oracle_A_Comprehensive_Framework_for_Cross-Platform_GUI_Critic_Models_CVPR_2026_paper.html
   bibtex: |-
-    @misc{wu2025osoracle,
+    @inproceedings{wu2025osoracle,
       title = {OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models},
       author = {Zhenyu Wu and Jingjing Xie and Zehao Li and Bowen Yang and Qiushi Sun and Zhaoyang Liu and Zhoumianze Liu and Yu Qiao and Xiangyu Yue and Zun Wang and Zichen Ding},
       year = {2025},
+      booktitle = {CVPR 2026},
       eprint = {2512.16295},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.16295}
     }
-  bibtex_confirmed: false
 - title: 'VenusBench-GD: A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks'
   link: https://arxiv.org/abs/2512.16501
   authors:
@@ -21768,7 +21837,7 @@
   - Panasonic AI Research
   - Salesforce AI Research
   date: '2025-12-16'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -21784,16 +21853,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2512.14014
     code: https://github.com/jacklishufan/MobileWorld
+    publisher_page: https://aclanthology.org/2026.emnlp-main.2401/
   bibtex: |-
-    @misc{li2025mobileworldbench,
+    @inproceedings{li2025mobileworldbench,
       title = {MobileWorldBench: Towards Semantic World Modeling For Mobile Agents},
       author = {Shufan Li and Konstantinos Kallidromitis and Akash Gokul and Yusuke Kato and Kazuki Kozuka and Aditya Grover},
       year = {2025},
+      booktitle = {EMNLP 2026},
       eprint = {2512.14014},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.14014}
     }
-  bibtex_confirmed: false
 - title: Modular and Multi-Path-Aware Offline Benchmarking for Mobile GUI Agents
   link: https://arxiv.org/abs/2512.12634
   authors:
@@ -22010,7 +22080,7 @@
   - Hangzhou Dianzi University
   - Ant Group
   date: '2025-12-09'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - General GUI
   keywords:
@@ -22026,16 +22096,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2512.08529
     code: https://github.com/ZJUSCL/MVP
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MVP_Multiple_View_Prediction_Improves_GUI_Grounding_CVPR_2026_paper.html
   bibtex: |-
-    @misc{zhang2025mvp,
+    @inproceedings{zhang2025mvp,
       title = {MVP: Multiple View Prediction Improves GUI Grounding},
       author = {Yunzhu Zhang and Zeyu Pan and Zhengwen Zeng and Shuheng Shen and Changhua Meng and Linchao Zhu},
       year = {2025},
+      booktitle = {CVPR 2026},
       eprint = {2512.08529},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.08529}
     }
-  bibtex_confirmed: false
 - title: Privacy Practices of Browser Agents
   link: https://arxiv.org/abs/2512.07725
   authors:
@@ -22275,7 +22346,7 @@
   - HIT-Shenzhen
   - Huawei Noah's Ark Lab
   date: '2025-12-01'
-  publisher: arXiv
+  publisher: CVPR 2026
   envs:
   - General GUI
   keywords:
@@ -22290,16 +22361,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2512.01763
     code: https://github.com/JiuTian-VL/HiconAgent
+    publisher_page: https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.html
   bibtex: |-
-    @misc{zhou2025hiconagent,
+    @inproceedings{zhou2025hiconagent,
       title = {HiconAgent: History Context-aware Policy Optimization for GUI Agents},
       author = {Xurui Zhou and Gongwei Chen and Yuquan Xie and Zaijing Li and Kaiwen Zhou and Shuai Wang and Shuo Yang and Zhuotao Tian and Rui Shao},
       year = {2025},
+      booktitle = {CVPR 2026},
       eprint = {2512.01763},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.01763}
     }
-  bibtex_confirmed: false
 - title: 'AFRAgent : An Adaptive Feature Renormalization Based High Resolution Aware GUI agent'
   link: https://arxiv.org/abs/2512.00846
   authors:
@@ -22353,7 +22425,7 @@
   - Harbin Institute of Technology
   - Pengcheng Laboratory
   date: '2025-11-30'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - General GUI
   keywords:
@@ -22368,16 +22440,17 @@
   arxiv_id: '2512.00756'
   sources:
     arxiv: https://arxiv.org/abs/2512.00756
+    publisher_page: https://aclanthology.org/2026.acl-long.1375/
   bibtex: |-
-    @misc{chen2025mprgui,
+    @inproceedings{chen2025mprgui,
       title = {MPR-GUI: Benchmarking and Enhancing Multilingual Perception and Reasoning in GUI Agents},
       author = {Ruihan Chen and Qiming Li and Xiaocheng Feng and Xiaoliang Yang and Weihong Zhong and Yuxuan Gu and Zekun Zhou and Bing Qin},
       year = {2025},
+      booktitle = {ACL 2026},
       eprint = {2512.00756},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.00756}
     }
-  bibtex_confirmed: false
 - title: 'LegalWebAgent: Empowering Access to Justice via LLM-Based Web Agents'
   link: https://arxiv.org/abs/2512.04105
   authors:
@@ -22919,7 +22992,7 @@
   - Google Cloud AI Research
   - OSU
   date: '2025-10-22'
-  publisher: arXiv
+  publisher: ICLR 2026 (Poster)
   envs:
   - General GUI
   keywords:
@@ -22934,16 +23007,17 @@
   arxiv_id: '2510.19488'
   sources:
     arxiv: https://arxiv.org/abs/2510.19488
+    openreview: https://openreview.net/forum?id=xxYPqm1qWz
   bibtex: |-
-    @misc{lu2025videoagenttrek,
+    @inproceedings{lu2025videoagenttrek,
       title = {VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos},
       author = {Dunjie Lu and Yiheng Xu and Junli Wang and Haoyuan Wu and Xinyuan Wang and Zekun Wang and Junlin Yang and Hongjin Su and Jixuan Chen and Junda Chen and Yuchen Mao and Jingren Zhou and Junyang Lin and Binyuan Hui and Tao Yu},
       year = {2025},
+      booktitle = {ICLR 2026},
       eprint = {2510.19488},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2510.19488}
     }
-  bibtex_confirmed: false
 - title: 'WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation'
   link: https://arxiv.org/abs/2510.19205
   authors:
@@ -23017,7 +23091,7 @@
   - PKU
   - NJU
   date: '2025-10-21'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Desktop
   keywords:
@@ -23033,16 +23107,17 @@
   arxiv_id: '2510.18596'
   sources:
     arxiv: https://arxiv.org/abs/2510.18596
+    openreview: https://openreview.net/forum?id=Xj7V0wKlE5
   bibtex: |-
-    @misc{lin2025cuarewardbench,
+    @inproceedings{lin2025cuarewardbench,
       title = {CUARewardBench: A Benchmark for Evaluating Reward Models on Computer-using Agent},
       author = {Haojia Lin and Xiaoyu Tan and Yulei Qin and Zihan Xu and Yuchen Shi and Zongyi Li and Gang Li and Shaofei Cai and Siqi Cai and Chaoyou Fu and Ke Li and Xing Sun},
       year = {2025},
+      booktitle = {ICML 2026},
       eprint = {2510.18596},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2510.18596}
     }
-  bibtex_confirmed: false
 - title: 'Genesis: Evolving Attack Strategies for LLM Web Agent Red-Teaming'
   link: https://arxiv.org/abs/2510.18314
   authors:
@@ -23777,7 +23852,7 @@
   - Cisco Research
   - Lawrence Livermore National Labs
   date: '2025-10-05'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - General GUI
   keywords:
@@ -23792,16 +23867,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2510.04039
     code: https://github.com/bin123apple/GUI_Spotlight
+    openreview: https://openreview.net/forum?id=ViMgQW9fyt
   bibtex: |-
-    @misc{lei2025guispotlight,
+    @inproceedings{lei2025guispotlight,
       title = {GUI-Spotlight: Adaptive Iterative Focus Refinement for Enhanced GUI Visual Grounding},
       author = {Bin Lei and Nuo Xu and Ali Payani and Mingyi Hong and Chunhua Liao and Yu Cao and Caiwen Ding},
       year = {2025},
+      booktitle = {ICML 2026},
       eprint = {2510.04039},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2510.04039}
     }
-  bibtex_confirmed: false
 - title: 'JEF-Hinter: Leveraging Offline Knowledge for Improving Web Agents Adaptation'
   link: https://arxiv.org/abs/2510.04373
   authors:
@@ -24141,7 +24217,7 @@
   - NUS
   - Alibaba Group
   date: '2025-10-01'
-  publisher: arXiv
+  publisher: Findings of AACL 2026
   envs:
   - Mobile
   - Web
@@ -24156,16 +24232,17 @@
   arxiv_id: '2510.00413'
   sources:
     arxiv: https://arxiv.org/abs/2510.00413
+    publisher_page: https://aclanthology.org/2026.findings-aacl.13/
   bibtex: |-
-    @misc{liu2025palui,
+    @inproceedings{liu2025palui,
       title = {PAL-UI: Planning with Active Look-back for Vision-Based GUI Agents},
       author = {Zikang Liu and Junyi Li and Wayne Xin Zhao and Dawei Gao and Yaliang Li and Ji-rong Wen},
       year = {2025},
+      booktitle = {Findings of AACL 2026},
       eprint = {2510.00413},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2510.00413}
     }
-  bibtex_confirmed: false
 - title: 'WAInjectBench: Benchmarking Prompt Injection Detections for Web Agents'
   link: https://arxiv.org/abs/2510.01354
   authors:
@@ -24445,7 +24522,7 @@
   - MiLM Plus
   - Xiaomi
   date: '2025-09-27'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Mobile
   keywords:
@@ -24460,16 +24537,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2509.23263
     code: https://github.com/YuanDaoze/GUI-PRA
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1304/
   bibtex: |-
-    @misc{xiong2025guipra,
+    @inproceedings{xiong2025guipra,
       title = {GUI-PRA: Process Reward Agent for GUI Tasks},
       author = {Tao Xiong and Xavier Hu and Yurun Chen and Yuhang Liu and Changqiao Wu and Pengzhi Gao and Wei Liu and Jian Luan and Shengyu Zhang},
       year = {2025},
+      booktitle = {EMNLP 2026},
       eprint = {2509.23263},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2509.23263}
     }
-  bibtex_confirmed: false
 - title: 'ProRe: A Proactive Reward System for GUI Agents via Reasoner-Actor Collaboration'
   link: https://arxiv.org/abs/2509.21823
   authors:
@@ -24864,7 +24942,7 @@
   - vivo AI Lab
   - Huzhou Institute of Zhejiang University
   date: '2025-09-08'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Mobile
   keywords:
@@ -24880,16 +24958,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2509.06477
     homepage: https://pengxiang-zhao.github.io/MAS-Bench
+    publisher_page: https://aclanthology.org/2026.acl-long.316/
   bibtex: |-
-    @misc{zhao2025masbench,
+    @inproceedings{zhao2025masbench,
       title = {MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents},
       author = {Pengxiang Zhao and Guangyi Liu and Yaozhen Liang and Weiqing He and Zhengxi Lu and Yuehao Huang and Yaxuan Guo and Kexin Zhang and Hao Wang and Liang Liu and Yong Liu},
       year = {2025},
+      booktitle = {ACL 2026},
       eprint = {2509.06477},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2509.06477}
     }
-  bibtex_confirmed: false
 - title: Are LLM Agents the New RPA? A Comparative Study with RPA Across Enterprise Workflows
   link: https://arxiv.org/abs/2509.04198
   authors:
@@ -25536,7 +25615,7 @@
   - CASIA
   - ZJU
   date: '2025-08-14'
-  publisher: arXiv
+  publisher: EMNLP 2026
   envs:
   - Web
   keywords:
@@ -25553,16 +25632,17 @@
     homepage: https://github.com/MMBrowseComp/MM-BrowseComp
     code: https://github.com/MMBrowseComp/MM-BrowseComp
     dataset: https://github.com/MMBrowseComp/MM-BrowseComp/tree/main/data
+    publisher_page: https://aclanthology.org/2026.emnlp-main.1169/
   bibtex: |-
-    @misc{li2025mmbrowsecomp,
+    @inproceedings{li2025mmbrowsecomp,
       title = {MM-BrowseComp: A Comprehensive Benchmark for Multimodal Browsing Agents},
       author = {Shilong Li and Xingyuan Bu and Wenjie Wang and Jiaheng Liu and Jun Dong and Haoyang He and Hao Lu and Haozhe Zhang and Chenchen Jing and Zhen Li and Chuanhao Li and Jiayi Tian and Chenchen Zhang and Tianhao Peng and Yancheng He and Jihao Gu and Yuanxing Zhang and Jian Yang and Ge Zhang and Wenhao Huang and Wangchunshu Zhou and Zhaoxiang Zhang and Ruizhe Ding and Shilei Wen},
       year = {2025},
+      booktitle = {EMNLP 2026},
       eprint = {2508.13186},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2508.13186}
     }
-  bibtex_confirmed: false
 - title: 'UI-Venus Technical Report: Building High-performance UI Agents with RFT'
   link: https://arxiv.org/abs/2508.10833
   authors:
@@ -25849,7 +25929,7 @@
   - Shanghai AI Laboratory
   - CUHK
   date: '2025-08-06'
-  publisher: arXiv
+  publisher: ICML 2026
   envs:
   - Desktop
   keywords:
@@ -25864,16 +25944,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2508.04700
     code: https://github.com/SunzeY/SEAgent
+    openreview: https://openreview.net/forum?id=AvBgmOGsdQ
   bibtex: |-
-    @misc{sun2025seagent,
+    @inproceedings{sun2025seagent,
       title = {SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience},
       author = {Zeyi Sun and Ziyu Liu and Yuhang Zang and Yuhang Cao and Xiaoyi Dong and Tong Wu and Dahua Lin and Jiaqi Wang},
       year = {2025},
+      booktitle = {ICML 2026},
       eprint = {2508.04700},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2508.04700}
     }
-  bibtex_confirmed: false
 - title: 'VeriWeb: Verifiable Long-Chain Web Benchmark for Agentic Information-Seeking'
   link: https://arxiv.org/abs/2508.04026
   authors:
@@ -26008,7 +26089,7 @@
   - Shanghai AI Laboratory
   - SenseTime Research
   date: '2025-08-04'
-  publisher: arXiv
+  publisher: ACL 2026
   envs:
   - Desktop
   - Mobile
@@ -26025,16 +26106,17 @@
   sources:
     arxiv: https://arxiv.org/abs/2508.02046
     homepage: https://iron-boyy.github.io/navimaster-page/
+    publisher_page: https://aclanthology.org/2026.acl-long.1788/
   bibtex: |-
-    @misc{luo2025navimaster,
+    @inproceedings{luo2025navimaster,
       title = {NaviMaster: Learning a Unified Policy for GUI and Embodied Navigation Tasks},
       author = {Zhihao Luo and Wentao Yan and Jingyu Gong and Min Wang and Zhizhong Zhang and Xuhong Wang and Yuan Xie and Xin Tan},
       year = {2025},
+      booktitle = {ACL 2026},
       eprint = {2508.02046},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2508.02046}
     }
-  bibtex_confirmed: false
 - title: 'Web-CogReasoner: Towards Knowledge-Induced Cognitive Reasoning for Web Agents'
   link: https://arxiv.org/abs/2508.01858
   authors:
