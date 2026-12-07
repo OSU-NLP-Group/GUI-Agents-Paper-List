@@ -1,5 +1,5 @@
 /** @jsxImportSource solid-js */
-import { onMount, onCleanup, createSignal, For, Show } from 'solid-js';
+import { onMount, onCleanup, createMemo, createSignal, For, Show } from 'solid-js';
 import * as echarts from 'echarts';
 import type { BrowserPaper } from './PaperBrowser';
 import { ENV_ORDER } from '../lib/site';
@@ -38,7 +38,6 @@ function paperColors() {
           'General GUI': '#745d7d',
         } as Record<string, string>,
         donut: ['#6b8cf0', '#7fb39a', '#d49363', '#c79bd0'],
-        treemapTones: ['#3a4878', '#43547e', '#4d5f84', '#576b8b', '#617791', '#6c8298', '#778d9e', '#8198a4'],
         cardBorder: 'rgba(233,230,223,0.08)',
         tooltipBg: '#1a1f29',
         tooltipBorder: 'rgba(255,255,255,0.08)',
@@ -64,13 +63,14 @@ function paperColors() {
           'General GUI': '#ab819b',
         } as Record<string, string>,
         donut: ['#3057c4', '#3f7a55', '#a6622b', '#8a527e'],
-        // single-hue earthy treemap progression (dark → light terracotta)
-        treemapTones: ['#5e3a2a', '#6e4530', '#7e5037', '#8e5b3e', '#9e6745', '#ad734d', '#bb8056', '#c98e62'],
         cardBorder: 'rgba(35,33,28,0.08)',
         tooltipBg: '#fbf6ec',
         tooltipBorder: 'rgba(35,33,28,0.12)',
       };
 }
+
+const KEYWORD_BAR_COUNT = 12;
+const KEYWORD_CHIP_COUNT = 40;
 
 const SHARED_TEXT = {
   fontFamily: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, sans-serif',
@@ -120,7 +120,6 @@ function buildQuarterly(papers: BrowserPaper[]) {
 
 export default function StatsCharts(props: Props) {
   let trendEl!: HTMLDivElement;
-  let kwEl!: HTMLDivElement;
   let envEl!: HTMLDivElement;
   let instEl!: HTMLDivElement;
   let authorEl!: HTMLDivElement;
@@ -128,7 +127,19 @@ export default function StatsCharts(props: Props) {
   const charts: echarts.ECharts[] = [];
 
   const [, setTick] = createSignal(0);
-  const [longTail, setLongTail] = createSignal<Array<{ k: string; v: number }>>([]);
+
+  // Keywords are ranked once from props and drawn as HTML, not canvas:
+  // the first KEYWORD_BAR_COUNT get one bar row each, the next
+  // KEYWORD_CHIP_COUNT are listed as chips.
+  const rankedKeywords = createMemo(() => {
+    const counter = new Map<string, number>();
+    for (const p of props.papers) for (const k of p.keywords) counter.set(k, (counter.get(k) ?? 0) + 1);
+    return Array.from(counter.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([k, v]) => ({ k, v }));
+  });
+  const barKeywords = () => rankedKeywords().slice(0, KEYWORD_BAR_COUNT);
+  const chipKeywords = () => rankedKeywords().slice(KEYWORD_BAR_COUNT, KEYWORD_BAR_COUNT + KEYWORD_CHIP_COUNT);
 
   function build() {
     for (const c of charts) c.dispose();
@@ -183,69 +194,6 @@ export default function StatsCharts(props: Props) {
       })),
     });
     charts.push(trend);
-
-    // === 2. Keyword bar — top 12 horizontal stacked, every segment
-    //        always labeled. Avoids the treemap "empty tile" problem.
-    //        The long tail (next 40) lives below the chart as a chip
-    //        cloud rendered in JSX (see render block at the bottom).
-    const kwCounter = new Map<string, number>();
-    for (const p of props.papers) for (const k of p.keywords) kwCounter.set(k, (kwCounter.get(k) ?? 0) + 1);
-    const sortedKw = Array.from(kwCounter.entries()).sort((a, b) => b[1] - a[1]);
-    // Top 6 carry ~90% of all keyword mass — wider segments, every
-    // segment labelable with name + count.
-    const topBarKw = sortedKw.slice(0, 6);
-    const maxKw = topBarKw[0]?.[1] ?? 1;
-    const totalBar = topBarKw.reduce((s, [, v]) => s + v, 0);
-    const kwChart = echarts.init(kwEl, null, { renderer: 'canvas' });
-    kwChart.setOption({
-      backgroundColor: c.bg,
-      textStyle: SHARED_TEXT,
-      tooltip: {
-        ...tooltipBase(c),
-        trigger: 'item',
-        formatter: (info: any) => {
-          const pct = totalBar ? ((info.value / totalBar) * 100).toFixed(1) : '0';
-          return `<span style="font-weight:600">${info.name}</span><br/><span style="color:${c.muted}">${info.value} papers · ${pct}%</span>`;
-        },
-      },
-      grid: { left: 4, right: 4, top: 26, bottom: 8, containLabel: false },
-      xAxis: { type: 'value', show: false, max: totalBar },
-      yAxis: { type: 'category', show: false, data: ['Keywords'] },
-      series: topBarKw.map(([k, v], i) => ({
-        name: k,
-        type: 'bar',
-        stack: 'kw',
-        data: [v],
-        barWidth: 36,
-        itemStyle: {
-          color: c.treemapTones[Math.min(c.treemapTones.length - 1, Math.floor((1 - v / maxKw) * (c.treemapTones.length - 1)))],
-          borderColor: isDark() ? '#0f1217' : '#f7efdf',
-          borderWidth: 2,
-        },
-        label: {
-          show: true, position: 'inside', align: 'left',
-          formatter: (info: any) => {
-            const pct = info.value / totalBar;
-            const name = info.seriesName.length > 18 ? info.seriesName.slice(0, 17) + '…' : info.seriesName;
-            // With 6 segments each is ≥ ~8% by construction.
-            return pct >= 0.07 ? `{n|${name}}  {v|${info.value}}` : `{n|${name}}`;
-          },
-          rich: {
-            n: { color: '#fbf6ec', fontSize: 11, fontWeight: 600, ...SHARED_TEXT },
-            v: { color: 'rgba(251,246,236,0.78)', fontSize: 10, ...SHARED_TEXT },
-          },
-          padding: [0, 6],
-        },
-        emphasis: { focus: 'self', itemStyle: { opacity: 0.92 } },
-      })),
-    });
-    kwChart.on('click', (params: any) => {
-      if (!params || !params.seriesName) return;
-      window.location.href = `${props.basePath}/papers?key=${encodeURIComponent(params.seriesName)}`;
-    });
-    charts.push(kwChart);
-    // Stash the long-tail list for the chip cloud rendered below.
-    setLongTail(sortedKw.slice(6, 56).map(([k, v]) => ({ k, v })));
 
     // === 3. Environment donut — minimal, no inline labels, no legend marker noise ===
     const envCounter = new Map<string, number>();
@@ -441,7 +389,7 @@ export default function StatsCharts(props: Props) {
   onMount(() => {
     build();
     const ro = new ResizeObserver(() => resizeAll());
-    [trendEl, kwEl, envEl, instEl, authorEl, pubEl].forEach((el) => ro.observe(el));
+    [trendEl, envEl, instEl, authorEl, pubEl].forEach((el) => ro.observe(el));
     const mo = new MutationObserver(() => { build(); setTick((x) => x + 1); });
     mo.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
     onCleanup(() => { ro.disconnect(); mo.disconnect(); for (const c of charts) c.dispose(); });
@@ -458,23 +406,29 @@ export default function StatsCharts(props: Props) {
         <div ref={(el) => (trendEl = el)} class="w-full min-w-0 h-[340px]"></div>
       </section>
 
-      <section class="grid min-w-0 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-12">
-        <div class="min-w-0">
-          <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Environment split</h2>
-          <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Click a slice to filter the browse.</p>
-          <div ref={(el) => (envEl = el)} class="w-full min-w-0 h-[360px]"></div>
+      <section class="min-w-0">
+        <div class="grid min-w-0 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-12">
+          <div class="min-w-0">
+            <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Environment split</h2>
+            <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Click a slice to filter the browse.</p>
+            <div ref={(el) => (envEl = el)} class="w-full min-w-0 h-[360px]"></div>
+          </div>
+          <div class="min-w-0">
+            <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Top keywords</h2>
+            <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">
+              Papers tagged with each keyword; a paper can carry several. Click a row to filter.
+            </p>
+            <KeywordBars items={barKeywords()} paperCount={props.papers.length} basePath={props.basePath} />
+          </div>
         </div>
-        <div class="min-w-0">
-          <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Top keywords</h2>
-          <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Width is paper count, darker is more frequent. Click any segment or chip to filter.</p>
-          <div ref={(el) => (kwEl = el)} class="w-full min-w-0 h-[60px]"></div>
-          <Show when={longTail().length > 0}>
-            <div class="mt-5">
-              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-400 dark:text-ink-300 mb-3">Long tail</div>
-              <KeywordCloud items={longTail()} basePath={props.basePath} />
-            </div>
-          </Show>
-        </div>
+        <Show when={chipKeywords().length > 0}>
+          <div class="mt-10">
+            <h3 class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-400 dark:text-ink-300 mb-3">
+              Next {chipKeywords().length} keywords
+            </h3>
+            <KeywordChips items={chipKeywords()} basePath={props.basePath} />
+          </div>
+        </Show>
       </section>
 
       <section class="grid min-w-0 lg:grid-cols-2 gap-12">
@@ -500,34 +454,56 @@ export default function StatsCharts(props: Props) {
 }
 
 // ─────────────────────────────────────────────────────────────────
-// KeywordCloud — sized chips for the long-tail keywords below the
-// horizontal-bar visualization. Font scales sublinearly with count
-// so popular tags read large but rare tags still get a visible chip.
+// KeywordBars — one row per keyword: name, bar, count. Bar length is
+// relative to the most frequent keyword. Each row is a link to the
+// papers page filtered by that keyword.
 // ─────────────────────────────────────────────────────────────────
-function KeywordCloud(props: { items: Array<{ k: string; v: number }>; basePath: string }) {
-  const max = Math.max(1, ...props.items.map((x) => x.v));
-  const min = Math.max(1, Math.min(...props.items.map((x) => x.v)));
-  const range = Math.max(1, max - min);
-  // Map count → font size 12px–18px and color weight.
-  const size = (v: number) => {
-    const t = (v - min) / range; // 0..1
-    return 12 + t * 6;            // 12..18
-  };
-  const opacity = (v: number) => 0.65 + ((v - min) / range) * 0.35;
+function KeywordBars(props: { items: Array<{ k: string; v: number }>; paperCount: number; basePath: string }) {
+  const max = () => Math.max(1, ...props.items.map((x) => x.v));
+  const share = (v: number) => (props.paperCount ? Math.round((v / props.paperCount) * 100) : 0);
   return (
-    <div class="flex flex-wrap items-baseline gap-x-2 gap-y-2">
+    <ol class="space-y-0.5">
+      <For each={props.items}>
+        {(item) => (
+          <li>
+            <a
+              class="group grid grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)_2.25rem] sm:grid-cols-[minmax(0,11rem)_minmax(0,1fr)_2.25rem] items-center gap-3 -mx-2 px-2 py-[5px] rounded-md hover:bg-paper-200/60 dark:hover:bg-ink-700/40 transition-colors"
+              href={`${props.basePath}/papers?key=${encodeURIComponent(item.k)}`}
+              title={`${item.k}: ${item.v} of ${props.paperCount} papers (${share(item.v)}%)`}
+            >
+              <span class="truncate text-[13px] text-ink-700 dark:text-ink-50 group-hover:text-accent dark:group-hover:text-accent-dark">
+                {item.k}
+              </span>
+              <span class="block h-2.5 rounded-sm bg-paper-200/70 dark:bg-ink-700/40" aria-hidden="true">
+                <span
+                  class="block h-full rounded-sm bg-accent/85 dark:bg-accent-dark/85 group-hover:bg-accent dark:group-hover:bg-accent-dark"
+                  style={{ width: `${Math.max(1.5, (item.v / max()) * 100)}%` }}
+                ></span>
+              </span>
+              <span class="text-right text-xs tabular-nums text-ink-400 dark:text-ink-300">{item.v}</span>
+            </a>
+          </li>
+        )}
+      </For>
+    </ol>
+  );
+}
+
+// ─────────────────────────────────────────────────────────────────
+// KeywordChips — the keywords ranked just below the bar list, as
+// uniform chips in rank order, each with its paper count.
+// ─────────────────────────────────────────────────────────────────
+function KeywordChips(props: { items: Array<{ k: string; v: number }>; basePath: string }) {
+  return (
+    <div class="flex flex-wrap gap-2">
       <For each={props.items}>
         {(item) => (
           <a
-            class="inline-flex items-baseline gap-1 px-2.5 py-1 rounded-full bg-paper-200/60 dark:bg-ink-700/40 hover:bg-paper-200 dark:hover:bg-ink-700/70 border border-paper-300/60 dark:border-ink-600/60 text-ink-700 dark:text-ink-50 transition-colors"
+            class="inline-flex items-baseline gap-1.5 px-2.5 py-1 rounded-full text-[13px] bg-paper-200/60 dark:bg-ink-700/40 hover:bg-paper-200 dark:hover:bg-ink-700/70 border border-paper-300/60 dark:border-ink-600/60 text-ink-700 dark:text-ink-50 transition-colors"
             href={`${props.basePath}/papers?key=${encodeURIComponent(item.k)}`}
-            style={{
-              'font-size': `${size(item.v)}px`,
-              'opacity': opacity(item.v),
-            }}
           >
             <span>{item.k}</span>
-            <span class="text-[0.78em] text-ink-400 dark:text-ink-300 tabular-nums">{item.v}</span>
+            <span class="text-[11px] text-ink-400 dark:text-ink-300 tabular-nums">{item.v}</span>
           </a>
         )}
       </For>

@@ -2,6 +2,38 @@
 # Edit this file to add or correct papers. `bibtex` is auto-generated;
 # set `bibtex_confirmed: true` after verifying against the official source.
 
+- title: 'Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget'
+  link: https://arxiv.org/abs/2612.00985
+  authors:
+  - Henry Yuan
+  institutions:
+  - Manina AI
+  date: '2026-12-01'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - Manina-4B-HD-1.0
+  - model
+  - GUI grounding
+  - ScreenSpot-v2
+  - efficiency
+  tldr: |-
+    Manina-4B-HD-1.0 is a 4B-parameter mobile GUI grounding model built on Qwen3.5-4B that localizes targets in one forward pass under a cap of 1,280 visual tokens per screen, with no zoom-in cropping or test-time ensembles. It reports 96.81% on ScreenSpot-v2 mobile and 36.4% fewer mobile icon localization errors than the base model at the same token budget.
+  arxiv_id: '2612.00985'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.00985
+    homepage: https://huggingface.co/manina-ai/Manina-4B-HD-1.0
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{yuan2026manina4bhd10,
+      title = {Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget},
+      author = {Henry Yuan},
+      year = {2026},
+      eprint = {2612.00985},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.00985}
+    }
 - title: Are Web Agents Still Detectable? Stress-Testing Bot Defenses with Coordinated Evasion
   link: https://arxiv.org/abs/2611.31962
   authors:
@@ -1863,6 +1895,47 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.01351}
     }
+- title: 'TraceFork: A System for Inspecting GUI-Agent Trajectory Forks'
+  link: https://aclanthology.org/2026.emnlp-demos.15/
+  authors:
+  - Yuzhang Zhong
+  - Stephen Xia
+  institutions:
+  - University of Macau
+  - Northwestern University
+  date: 2026-10
+  publisher: EMNLP 2026 System Demonstrations
+  envs:
+  - Web
+  - General GUI
+  keywords:
+  - TraceFork
+  - trajectory alignment
+  - failure analysis
+  tldr: |-
+    Single-run trajectory viewers hide where two runs of the same GUI or web task start to differ. TraceFork aligns paired same-task trajectories with a multi-modal dynamic-programming engine and shows the shared prefix, the divergence point, and any later rejoin as a fork tree. Across 1,387 aligned pairs its median alignment latency is 45.5 ms, and it reaches 0.910 F1 for divergence localization on a manually annotated pilot subset.
+  sources:
+    publisher_page: https://aclanthology.org/2026.emnlp-demos.15/
+    homepage: https://yuzhang-zhong.github.io/TraceFork/
+    code: https://github.com/yuzhang-zhong/TraceFork
+  bibtex: |-
+    @inproceedings{zhong-xia-2026-tracefork,
+        title = "{T}race{F}ork: A System for Inspecting {GUI}-Agent Trajectory Forks",
+        author = "Zhong, Yuzhang  and
+          Xia, Stephen",
+        editor = "Agrawal, Sweta  and
+          Abad, Alberto",
+        booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations",
+        month = oct,
+        year = "2026",
+        address = "Budapest, Hungary",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/2026.emnlp-demos.15/",
+        doi = "10.18653/2026.emnlp-demos.15",
+        pages = "160--166",
+        ISBN = "979-8-89176-461-3"
+    }
+  bibtex_confirmed: true
 - title: 'ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents'
   link: https://arxiv.org/abs/2610.41272
   authors:
@@ -10819,6 +10892,7 @@
   - Runyu Zhang
   - Yuexing Hao
   - Barnabas Poczos
+  - Guang Lin
   - Xiaomin Li
   institutions:
   - Brown University
@@ -10843,16 +10917,16 @@
   arxiv_id: '2608.22533'
   sources:
     arxiv: https://arxiv.org/abs/2608.22533
+  bibtex_confirmed: false
   bibtex: |-
     @misc{deng2026contramem,
       title = {CONTRAMEM: Learning Self-Evolving Procedural Memory from Contrasting Multi-Model Trajectories},
-      author = {Zheyuan Deng and Binghang Lu and Hanqi Feng and Shirley Huang and Dianzhuo Wang and Yuanda Xu and Zhiwei Zhang and Yige Sun and Changhong Mou and Runyu Zhang and Yuexing Hao and Barnabas Poczos and Xiaomin Li},
+      author = {Zheyuan Deng and Binghang Lu and Hanqi Feng and Shirley Huang and Dianzhuo Wang and Yuanda Xu and Zhiwei Zhang and Yige Sun and Changhong Mou and Runyu Zhang and Yuexing Hao and Barnabas Poczos and Guang Lin and Xiaomin Li},
       year = {2026},
       eprint = {2608.22533},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.22533}
     }
-  bibtex_confirmed: false
 - title: 'CausalCache: Conditional High-Fidelity Restoration for Long-Horizon GUI Agents'
   link: https://arxiv.org/abs/2608.22577
   authors:
@@ -11396,6 +11470,7 @@
   - Maria Perez-Ortiz
   institutions:
   - UCL
+  - Holistic AI
   date: '2026-08-06'
   publisher: arXiv
   envs:
@@ -12010,6 +12085,7 @@
   - Yang Wan
   - Zhenhao Zhang
   - Jierui Wang
+  - Xiangxin Zhou
   - Linchao Zhu
   institutions:
   - ZJU
@@ -12029,16 +12105,16 @@
   arxiv_id: '2607.23263'
   sources:
     arxiv: https://arxiv.org/abs/2607.23263
+  bibtex_confirmed: false
   bibtex: |-
-    @misc{arxiv260723263,
+    @misc{wan2026seekjudge,
       title = {SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents},
-      author = {Yang Wan and Zhenhao Zhang and Jierui Wang and Linchao Zhu},
+      author = {Yang Wan and Zhenhao Zhang and Jierui Wang and Xiangxin Zhou and Linchao Zhu},
       year = {2026},
       eprint = {2607.23263},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.23263}
     }
-  bibtex_confirmed: false
 - title: 'StateAct: Program State, before Pixels, for Long-Horizon Computer-Use Agents'
   link: https://arxiv.org/abs/2607.22798
   authors:
