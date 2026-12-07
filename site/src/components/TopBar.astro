@@ -23,7 +23,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '');
   data-scrolled="false"
 >
   <div class="mx-auto max-w-7xl px-4 sm:px-6 h-14 flex items-center gap-3">
-    <a href={`${base}/`} class="flex items-center gap-2 group">
+    <a href={`${base}/`} class="flex items-center gap-2 group whitespace-nowrap">
       <span aria-hidden="true" class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-accent text-paper-50 dark:bg-accent-dark dark:text-ink-900 font-bold text-sm leading-none">G</span>
       <span class="font-semibold tracking-tight text-ink-700 dark:text-ink-50 group-hover:text-accent dark:group-hover:text-accent-dark transition-colors">{SITE_TITLE}</span>
     </a>
@@ -75,11 +75,13 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '');
       href={REPO_URL}
       target="_blank"
       rel="noopener"
-      class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-accent text-paper-50 dark:bg-accent-dark dark:text-ink-900 hover:opacity-90 transition-opacity"
+      class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-md text-sm font-medium whitespace-nowrap tabular-nums bg-accent text-paper-50 dark:bg-accent-dark dark:text-ink-900 hover:opacity-90 transition-opacity"
       aria-label="Open repo to star on GitHub"
     >
       <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><path d="M12 2l2.96 6.55 7.04.74-5.27 4.84 1.55 6.97L12 17.77 5.72 21.1l1.55-6.97L2 9.29l7.04-.74L12 2z"/></svg>
-      <span>Star{starCount != null ? ` · ${fmt(starCount)}` : ''}</span>
+      <span>{starCount != null
+        ? <><span class="hidden sm:inline">Star · </span>{fmt(starCount)}</>
+        : 'Star'}</span>
     </a>
 
     <ThemeToggle />

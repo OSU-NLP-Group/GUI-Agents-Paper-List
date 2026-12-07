@@ -29,7 +29,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
       <h2 class="text-xl font-semibold text-ink-700 dark:text-ink-50 mt-10">How papers are added</h2>
       <p>
-        Each entry has a fixed nine-field structure: <code>title · link · authors · institutions · date · publisher · envs · keywords · TLDR</code>. The repository's <a class="link" href={`${REPO_RAW_BLOB}/CLAUDE.md`} target="_blank" rel="noopener">contribution guide</a> describes the canonical formatting rules — keyword conventions, environment tags, date format — and a local pipeline regenerates the README, its groupings, and the statistics figures whenever the structured YAML changes.
+        Each entry records the same core fields: <code>title · link · authors · institutions · date · publisher · envs · keywords · TLDR</code>, plus optional source links and BibTeX. The repository's <a class="link" href={`${REPO_RAW_BLOB}/CLAUDE.md`} target="_blank" rel="noopener">contribution guide</a> describes the canonical formatting rules — keyword conventions, environment tags, date format — and a local pipeline regenerates the README, its groupings, and the statistics figures whenever the structured YAML changes.
       </p>
       <p>
         For dates, we always use the <strong>earliest known public release</strong>: arXiv v1 / first preprint over a later venue version, so the date reflects the work's true age rather than the latest revision.
@@ -38,7 +38,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <h2 class="text-xl font-semibold text-ink-700 dark:text-ink-50 mt-10">Contribute</h2>
       <ul class="list-disc pl-5 space-y-1.5">
         <li><strong>Suggest a paper</strong>: <a class="link" href={`${REPO_URL}/issues/new`} target="_blank" rel="noopener">open an issue</a> with the title, link, and any relevant details.</li>
-        <li><strong>Fix metadata</strong>: every paper card has an "Edit on GitHub" link that takes you to the entry's exact line in <code>papers.yaml</code>.</li>
+        <li><strong>Fix metadata</strong>: every paper card has a "Report issue" button that opens a pre-filled GitHub issue pointing at the entry's exact line in <code>papers.yaml</code>.</li>
         <li><strong>Add yourself</strong>: edit <code>papers.yaml</code>, run <code>bash scripts/update_repo.sh</code>, and submit a PR with the regenerated diff. The schema is documented in the repo's <code>CLAUDE.md</code>.</li>
       </ul>
 

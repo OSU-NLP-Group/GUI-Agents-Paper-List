@@ -2,7 +2,7 @@
 import { onMount, onCleanup, createMemo, createSignal, For, Show } from 'solid-js';
 import * as echarts from 'echarts';
 import type { BrowserPaper } from './PaperBrowser';
-import { ENV_ORDER } from '../lib/site';
+import { ENV_ORDER, envIconSvg } from '../lib/site';
 import { normalizePublisher } from '../lib/venues';
 
 interface Props {
@@ -23,21 +23,12 @@ function paperColors() {
         muted: '#a39e92',
         faint: 'rgba(255,255,255,0.04)',
         bar: '#6b8cf0',                 // accent dark
-        barAlt: '#9ab0d4',
-        line: '#8aa5e8',
         envColors: {
           Web: '#6b8cf0',
           Mobile: '#d49363',
           Desktop: '#7fb39a',
           'General GUI': '#c79bd0',
         } as Record<string, string>,
-        trendColors: {
-          Web: '#42558e',
-          Mobile: '#7b5941',
-          Desktop: '#4d6b5f',
-          'General GUI': '#745d7d',
-        } as Record<string, string>,
-        donut: ['#6b8cf0', '#7fb39a', '#d49363', '#c79bd0'],
         cardBorder: 'rgba(233,230,223,0.08)',
         tooltipBg: '#1a1f29',
         tooltipBorder: 'rgba(255,255,255,0.08)',
@@ -48,21 +39,12 @@ function paperColors() {
         muted: '#8a8472',
         faint: 'rgba(0,0,0,0.04)',
         bar: '#3057c4',
-        barAlt: '#7388be',
-        line: '#3057c4',
         envColors: {
           Web: '#3057c4',
           Mobile: '#a6622b',
           Desktop: '#3f7a55',
           'General GUI': '#8a527e',
         } as Record<string, string>,
-        trendColors: {
-          Web: '#6c85cc',
-          Mobile: '#be8c61',
-          Desktop: '#769d7e',
-          'General GUI': '#ab819b',
-        } as Record<string, string>,
-        donut: ['#3057c4', '#3f7a55', '#a6622b', '#8a527e'],
         cardBorder: 'rgba(35,33,28,0.08)',
         tooltipBg: '#fbf6ec',
         tooltipBorder: 'rgba(35,33,28,0.12)',
@@ -114,13 +96,30 @@ function buildQuarterly(papers: BrowserPaper[]) {
       if (e in row) row[e] += 1;
     }
   }
-  const keys = Array.from(buckets.keys()).sort();
+  // Quarters with no papers still get a slot, so the axis is evenly spaced.
+  const present = Array.from(buckets.keys()).sort();
+  const keys: string[] = [];
+  if (present.length > 0) {
+    let [y, q] = present[0].split(' Q').map((x) => parseInt(x, 10));
+    const last = present[present.length - 1];
+    for (;;) {
+      const k = `${y} Q${q}`;
+      keys.push(k);
+      if (!buckets.has(k)) {
+        const empty: Record<string, number> = { Total: 0 };
+        for (const e of envs) empty[e] = 0;
+        buckets.set(k, empty);
+      }
+      if (k === last) break;
+      q += 1;
+      if (q > 4) { q = 1; y += 1; }
+    }
+  }
   return { keys, envs, buckets };
 }
 
 export default function StatsCharts(props: Props) {
   let trendEl!: HTMLDivElement;
-  let envEl!: HTMLDivElement;
   let instEl!: HTMLDivElement;
   let authorEl!: HTMLDivElement;
   let pubEl!: HTMLDivElement;
@@ -138,6 +137,11 @@ export default function StatsCharts(props: Props) {
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
       .map(([k, v]) => ({ k, v }));
   });
+  const envCounts = createMemo(() => {
+    const counter = new Map<string, number>();
+    for (const p of props.papers) for (const e of p.envs) counter.set(e, (counter.get(e) ?? 0) + 1);
+    return ENV_ORDER.map((env) => ({ env, count: counter.get(env) ?? 0 }));
+  });
   const barKeywords = () => rankedKeywords().slice(0, KEYWORD_BAR_COUNT);
   const chipKeywords = () => rankedKeywords().slice(KEYWORD_BAR_COUNT, KEYWORD_BAR_COUNT + KEYWORD_CHIP_COUNT);
 
@@ -146,32 +150,44 @@ export default function StatsCharts(props: Props) {
     charts.length = 0;
     const c = paperColors();
 
-    // === 1. Quarterly trend — clean stacked area, no rainbow ===
+    // === 1. Quarterly trend — one stacked bar per quarter ===
     const { keys, envs, buckets } = buildQuarterly(props.papers);
     const trend = echarts.init(trendEl, null, { renderer: 'canvas' });
     trend.setOption({
       backgroundColor: c.bg,
-      color: envs.map((env) => c.trendColors[env]),
+      color: envs.map((env) => c.envColors[env]),
       textStyle: SHARED_TEXT,
       tooltip: {
         ...tooltipBase(c),
         trigger: 'axis',
-        axisPointer: { type: 'line', lineStyle: { color: c.muted, type: 'dashed' } },
+        axisPointer: { type: 'shadow', shadowStyle: { color: c.faint } },
+        formatter: (items: any[]) => {
+          const k = items[0]?.axisValue as string;
+          const rows = items
+            .filter((it) => it.value > 0)
+            .map((it) => `${it.marker} ${it.seriesName} <span style="float:right;margin-left:16px;font-weight:600">${it.value}</span>`)
+            .join('<br/>');
+          return `<span style="font-weight:600">${k}</span> <span style="color:${c.muted}">· ${buckets.get(k)?.Total ?? 0} papers</span>${rows ? '<br/>' + rows : ''}`;
+        },
       },
       legend: {
         data: envs,
         textStyle: { color: c.muted, fontSize: 11, ...SHARED_TEXT },
-        top: 4,
-        right: 12,
+        top: 0,
+        left: 0,
         icon: 'roundRect',
         itemWidth: 10,
         itemHeight: 10,
         itemGap: 14,
       },
-      grid: { left: 36, right: 16, top: 36, bottom: 48, containLabel: true },
+      grid: { left: 4, right: 8, top: 40, bottom: 4, containLabel: true },
       xAxis: {
-        type: 'category', data: keys, boundaryGap: false,
-        axisLabel: { color: c.muted, fontSize: 10, ...SHARED_TEXT, rotate: 45, margin: 12 },
+        type: 'category', data: keys,
+        // One label per year, placed under that year's first quarter.
+        axisLabel: {
+          color: c.muted, fontSize: 11, ...SHARED_TEXT, margin: 10, interval: 0,
+          formatter: (k: string) => (k.endsWith('Q1') ? k.slice(0, 4) : ''),
+        },
         axisLine: { lineStyle: { color: c.faint } },
         axisTick: { show: false },
       },
@@ -183,64 +199,14 @@ export default function StatsCharts(props: Props) {
         splitLine: { lineStyle: { color: c.faint, type: 'solid' } },
       },
       series: envs.map((name) => ({
-        name, type: 'line' as const, stack: 'env',
-        smooth: 0.5, symbol: 'none' as const,
-        itemStyle: { color: c.trendColors[name] },
-        lineStyle: { width: 0, color: c.trendColors[name] },
-        // Use the final composited color directly so the legend swatch and area match.
-        areaStyle: { color: c.trendColors[name], opacity: 1 },
+        name, type: 'bar' as const, stack: 'env',
+        barCategoryGap: '22%',
+        itemStyle: { color: c.envColors[name] },
         emphasis: { focus: 'series' as const },
         data: keys.map((k) => buckets.get(k)![name]),
       })),
     });
     charts.push(trend);
-
-    // === 3. Environment donut — minimal, no inline labels, no legend marker noise ===
-    const envCounter = new Map<string, number>();
-    for (const p of props.papers) for (const e of p.envs) envCounter.set(e, (envCounter.get(e) ?? 0) + 1);
-    const envChart = echarts.init(envEl, null, { renderer: 'canvas' });
-    const envEntries = ENV_ORDER
-      .map((env) => [env, envCounter.get(env) ?? 0] as const)
-      .filter(([, count]) => count > 0);
-    envChart.setOption({
-      backgroundColor: c.bg,
-      textStyle: SHARED_TEXT,
-      tooltip: {
-        ...tooltipBase(c),
-        formatter: (p: any) => `<span style="font-weight:600">${p.name}</span><br/><span style="color:${c.muted}">${p.value} papers (${p.percent}%)</span>`,
-      },
-      legend: {
-        bottom: 6, left: 'center',
-        textStyle: { color: c.muted, fontSize: 11, ...SHARED_TEXT },
-        icon: 'circle', itemWidth: 8, itemHeight: 8, itemGap: 16,
-      },
-      series: [{
-        type: 'pie', radius: ['54%', '78%'], center: ['50%', '46%'],
-        avoidLabelOverlap: true,
-        itemStyle: {
-          borderColor: isDark() ? '#161a21' : '#fbf6ec',
-          borderWidth: 4,
-        },
-        label: {
-          show: true,
-          formatter: (p: any) => `{n|${p.name}}\n{v|${p.value}}`,
-          rich: {
-            n: { color: c.text, fontSize: 12, fontWeight: 600, ...SHARED_TEXT, lineHeight: 18 },
-            v: { color: c.muted, fontSize: 11, ...SHARED_TEXT },
-          },
-          alignTo: 'edge', edgeDistance: 6,
-        },
-        labelLine: { lineStyle: { color: c.muted, width: 1 }, length: 10, length2: 10 },
-        data: envEntries.map(([k, v], i) => ({
-          name: k, value: v,
-          itemStyle: { color: c.envColors[k] ?? c.donut[i % c.donut.length] },
-        })),
-      }],
-    });
-    envChart.on('click', (params: any) => {
-      window.location.href = `${props.basePath}/papers?env=${encodeURIComponent(params.name)}`;
-    });
-    charts.push(envChart);
 
     // === 4. Top institutions — single accent hue, count labels at end of bars ===
     // "Unknown" is the placeholder for a paper whose affiliation no source
@@ -389,7 +355,7 @@ export default function StatsCharts(props: Props) {
   onMount(() => {
     build();
     const ro = new ResizeObserver(() => resizeAll());
-    [trendEl, envEl, instEl, authorEl, pubEl].forEach((el) => ro.observe(el));
+    [trendEl, instEl, authorEl, pubEl].forEach((el) => ro.observe(el));
     const mo = new MutationObserver(() => { build(); setTick((x) => x + 1); });
     mo.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
     onCleanup(() => { ro.disconnect(); mo.disconnect(); for (const c of charts) c.dispose(); });
@@ -398,34 +364,54 @@ export default function StatsCharts(props: Props) {
   return (
     <div class="space-y-14 min-w-0">
       <section class="min-w-0">
-        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-1">
-          <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50">Quarterly publication trend</h2>
-          <span class="text-xs text-ink-400 dark:text-ink-300">stacked by environment</span>
+        <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Papers by environment</h2>
+        <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">
+          A paper that spans several environments counts in each. Click a tile to filter.
+        </p>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <For each={envCounts()}>
+            {(item) => {
+              const share = () => (props.papers.length ? Math.round((item.count / props.papers.length) * 100) : 0);
+              return (
+                <a
+                  class="card p-4 block hover:border-accent/60 dark:hover:border-accent-dark/60"
+                  href={`${props.basePath}/papers?env=${encodeURIComponent(item.env)}`}
+                >
+                  <div class="flex items-center gap-2 text-sm text-ink-600 dark:text-ink-100">
+                    <span class="inline-flex" innerHTML={envIconSvg(item.env, 16)}></span>
+                    <span class="truncate">{item.env}</span>
+                  </div>
+                  <div class="mt-2 flex items-baseline gap-2">
+                    <span class="text-2xl font-semibold tabular-nums text-ink-700 dark:text-ink-50">{item.count}</span>
+                    <span class="text-xs tabular-nums text-ink-400 dark:text-ink-300">{share()}% of papers</span>
+                  </div>
+                </a>
+              );
+            }}
+          </For>
         </div>
-        <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Number of papers added to the list per calendar quarter, from the earliest preprint date.</p>
-        <div ref={(el) => (trendEl = el)} class="w-full min-w-0 h-[340px]"></div>
       </section>
 
       <section class="min-w-0">
-        <div class="grid min-w-0 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-12">
-          <div class="min-w-0">
-            <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Environment split</h2>
-            <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Click a slice to filter the browse.</p>
-            <div ref={(el) => (envEl = el)} class="w-full min-w-0 h-[360px]"></div>
-          </div>
-          <div class="min-w-0">
-            <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Top keywords</h2>
-            <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">
-              Papers tagged with each keyword; a paper can carry several. Click a row to filter.
-            </p>
-            <KeywordBars items={barKeywords()} paperCount={props.papers.length} basePath={props.basePath} />
-          </div>
+        <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Papers per quarter</h2>
+        <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">
+          By earliest public release date, stacked by environment. A paper that spans several environments adds to each colour, so a bar can be taller than that quarter's paper count; hover for the exact number.
+        </p>
+        <div ref={(el) => (trendEl = el)} class="w-full min-w-0 h-[300px] sm:h-[340px]"></div>
+      </section>
+
+      <section class="grid min-w-0 lg:grid-cols-2 gap-x-12 gap-y-8">
+        <div class="min-w-0">
+          <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Top keywords</h2>
+          <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">
+            Papers tagged with each keyword; a paper can carry several. Click a row to filter.
+          </p>
+          <KeywordBars items={barKeywords()} paperCount={props.papers.length} basePath={props.basePath} />
         </div>
         <Show when={chipKeywords().length > 0}>
-          <div class="mt-10">
-            <h3 class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-400 dark:text-ink-300 mb-3">
-              Next {chipKeywords().length} keywords
-            </h3>
+          <div class="min-w-0">
+            <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Next {chipKeywords().length} keywords</h2>
+            <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">In order of paper count. Click one to filter.</p>
             <KeywordChips items={chipKeywords()} basePath={props.basePath} />
           </div>
         </Show>

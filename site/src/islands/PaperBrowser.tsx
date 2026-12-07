@@ -27,18 +27,15 @@ export interface BrowserPaper {
   sources: Record<string, string | undefined>;
 }
 
+import { envIconSvg } from '../lib/site';
+import { iconSvg } from '../lib/icons';
+
 interface Props {
   papers: BrowserPaper[];
   basePath: string;
   repoBlobUrl: string;
 }
 
-const ENV_ICON: Record<string, string> = {
-  Web: '🌐',
-  Mobile: '📱',
-  Desktop: '🖥️',
-  'General GUI': '🖼️',
-};
 
 type SortKey = 'date-desc' | 'date-asc' | 'title-asc' | 'title-desc' | 'random' | 'relevance';
 
@@ -494,7 +491,7 @@ export default function PaperBrowser(props: Props) {
             <Show when={showSearch && items().length > cap}>
               <input type="search" placeholder="Filter…" class="input text-xs py-1.5" value={facetSearch()} onInput={(e) => setFacetSearch(e.currentTarget.value)} />
             </Show>
-            <ul class="space-y-1 max-h-72 overflow-y-auto pr-1">
+            <ul class={`space-y-1 ${showAll() ? 'max-h-80 overflow-y-auto pr-1' : ''}`}>
               <For each={(showAll() ? filteredItems() : filteredItems().slice(0, cap))}>
                 {([name, count]) => (
                   <li>
@@ -540,7 +537,7 @@ export default function PaperBrowser(props: Props) {
       </button>
 
       {/* Sidebar */}
-      <aside class={`${filtersOpen() ? 'block' : 'hidden lg:block'} lg:sticky lg:top-20 self-start max-h-[calc(100vh-6rem)] overflow-y-auto pr-1`}>
+      <aside class={`${filtersOpen() ? 'block' : 'hidden lg:block'} lg:sticky lg:top-20 self-start lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pr-1`}>
         <div class="flex items-center justify-between pb-2">
           <span class="text-xs font-semibold uppercase tracking-[0.18em] text-ink-400 dark:text-ink-300">Filters</span>
           <Show when={activeFilterCount() > 0 || q()}>
@@ -633,7 +630,7 @@ export default function PaperBrowser(props: Props) {
             </Show>
             <For each={Array.from(envs())}>{(v) => (
               <button class="chip chip-active" onClick={() => toggle(envs, setEnvs, v)}>
-                {ENV_ICON[v] ?? '·'} {v} <span class="ml-1">×</span>
+                {v} <span class="ml-1">×</span>
               </button>
             )}</For>
             <For each={Array.from(keys())}>{(v) => (
@@ -1244,7 +1241,7 @@ function PaperCardClient(props: CardProps) {
         </div>
         <div class="shrink-0 flex items-center gap-2">
           <For each={p.envs}>{(env) => (
-            <span class="text-base" title={env} aria-label={env}>{ENV_ICON[env] ?? '🖼️'}</span>
+            <span class="inline-flex" title={env} role="img" aria-label={env} innerHTML={envIconSvg(env, 18)}></span>
           )}</For>
           <Show when={p.source === 'adjacent'}>
             <span class="text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-paper-200 dark:bg-ink-700 text-ink-500 dark:text-ink-200 border border-paper-300/60 dark:border-ink-600/60">adj</span>
@@ -1312,7 +1309,7 @@ function PaperCardClient(props: CardProps) {
                 target="_blank"
                 rel="noopener"
               >
-                <span aria-hidden="true">{s.glyph}</span>
+                <span class="inline-flex" innerHTML={iconSvg(s.icon, 13)}></span>
                 <span>{s.label}</span>
                 <Show when={i() === 0}><span aria-hidden="true">↗</span></Show>
               </a>

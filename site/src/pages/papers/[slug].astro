@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadAllPapers, type Paper } from '../../lib/parsePapers';
-import { buildBrowseUrl, ENV_EMOJI, REPO_URL } from '../../lib/site';
+import { buildBrowseUrl, envIconSvg, REPO_URL } from '../../lib/site';
+import { iconSvg } from '../../lib/icons';
 import { buildSourceActions } from '../../lib/sourceLinks';
 import { normalizePublisher, bibtexVenueKind } from '../../lib/venues';
 
@@ -32,7 +33,7 @@ export async function getStaticPaths() {
       })
       .filter((x) => x.score >= 1)
       .sort((a, b) => b.score - a.score || (a.p.dateISO < b.p.dateISO ? 1 : -1));
-    const limit = Math.min(24, Math.max(8, Math.ceil(scored.length * 0.2)));
+    const limit = 8;
     const selected = scored.slice(0, limit).map((x) => ({
       slug: x.p.slug,
       title: x.p.title,
@@ -166,6 +167,12 @@ const reportUrl = `${REPO_URL}/issues/new?` + new URLSearchParams({
   template: 'metadata-correction.yml',
 }).toString();
 
+// Label for the primary source button. Named hosts read better than a
+// generic label; everything else is simply the paper.
+function primaryLabel(source: { key: string; label: string }): string {
+  return source.key === 'arxiv' || source.key === 'openreview' ? `Open on ${source.label}` : 'Open paper';
+}
+
 const authorBrowseUrl = (author: string) => buildBrowseUrl(base, { author });
 const instBrowseUrl = (inst: string) => buildBrowseUrl(base, { inst });
 const publisherBrowseUrl = (publisher: string) => buildBrowseUrl(base, { pub: normalizePublisher(publisher) });
@@ -188,44 +195,34 @@ const keywordBrowseUrl = (keyword: string) => buildBrowseUrl(base, { key: keywor
     </h1>
 
     <p class="mt-4 text-ink-500 dark:text-ink-200 leading-relaxed">
-      {paper.authors.map((author, i) => (
-        <>
-          {i > 0 && <span class="text-ink-300/60 dark:text-ink-400/60">, </span>}
-          <a class="link-muted" href={authorBrowseUrl(author)}>{author}</a>
-        </>
-      ))}
+      {paper.authors.map((author, i) => (<>{i > 0 && <span class="text-ink-300/60 dark:text-ink-400/60">, </span>}<a class="link-muted" href={authorBrowseUrl(author)}>{author}</a></>))}
     </p>
 
-    <dl class="mt-6 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
-      <dt class="text-ink-400 dark:text-ink-300">🏛 Institutions</dt>
+    <dl class="mt-6 grid grid-cols-[auto_1fr] gap-x-5 gap-y-2.5 text-sm leading-5 items-start">
+      <dt class="flex items-center gap-1.5 h-5 text-ink-400 dark:text-ink-300"><Fragment set:html={iconSvg('institution', 14)} />Institutions</dt>
       <dd class="text-ink-600 dark:text-ink-100">
-        {paper.institutions.length > 0 ? paper.institutions.map((inst, i) => (
-          <>
-            {i > 0 && <span class="text-ink-300/60 dark:text-ink-400/60">, </span>}
-            <a class="link-muted" href={instBrowseUrl(inst)}>{inst}</a>
-          </>
-        )) : '—'}
+        {paper.institutions.length > 0 ? paper.institutions.map((inst, i) => (<>{i > 0 && <span class="text-ink-300/60 dark:text-ink-400/60">, </span>}<a class="link-muted" href={instBrowseUrl(inst)}>{inst}</a></>)) : '—'}
       </dd>
 
-      <dt class="text-ink-400 dark:text-ink-300">📅 Date</dt>
+      <dt class="flex items-center gap-1.5 h-5 text-ink-400 dark:text-ink-300"><Fragment set:html={iconSvg('calendar', 14)} />Date</dt>
       <dd class="text-ink-600 dark:text-ink-100">{paper.date}</dd>
 
-      <dt class="text-ink-400 dark:text-ink-300">📑 Publisher</dt>
+      <dt class="flex items-center gap-1.5 h-5 text-ink-400 dark:text-ink-300"><Fragment set:html={iconSvg('publisher', 14)} />Venue</dt>
       <dd class="text-ink-600 dark:text-ink-100">
         <a class="link-muted" href={publisherBrowseUrl(paper.publisher)}>{paper.publisher}</a>
       </dd>
 
-      <dt class="text-ink-400 dark:text-ink-300">💻 Env</dt>
+      <dt class="flex items-center gap-1.5 h-5 text-ink-400 dark:text-ink-300"><Fragment set:html={iconSvg('layers', 14)} />Environment</dt>
       <dd class="text-ink-600 dark:text-ink-100 flex flex-wrap gap-3">
         {paper.envs.map((env) => (
           <span class="inline-flex items-center gap-1.5">
-            <span aria-hidden="true">{ENV_EMOJI[env] ?? '🖼️'}</span>
+            <Fragment set:html={envIconSvg(env, 15)} />
             <a class="link-muted" href={envBrowseUrl(env)}>{env}</a>
           </span>
         ))}
       </dd>
 
-      <dt class="text-ink-400 dark:text-ink-300">🔑 Keywords</dt>
+      <dt class="flex items-center gap-1.5 h-5 text-ink-400 dark:text-ink-300"><Fragment set:html={iconSvg('tag', 14)} />Keywords</dt>
       <dd>
         <div class="flex flex-wrap gap-1.5">
           {paper.keywords.map((kw) => (
@@ -250,9 +247,9 @@ const keywordBrowseUrl = (keyword: string) => buildBrowseUrl(base, { key: keywor
           rel="noopener"
           class={index === 0 ? 'btn-primary' : 'btn-ghost border border-paper-300/80 dark:border-ink-600/60'}
         >
-          <span aria-hidden="true">{source.glyph}</span>
-          <span>{index === 0 ? 'Open paper' : source.label}</span>
-          {index === 0 && <span aria-hidden="true">↗</span>}
+          <Fragment set:html={iconSvg(source.icon, 15)} />
+          <span>{index === 0 ? primaryLabel(source) : source.label}</span>
+          {index === 0 && <Fragment set:html={iconSvg('external', 13)} />}
         </a>
       ))}
       <button
@@ -300,7 +297,7 @@ const keywordBrowseUrl = (keyword: string) => buildBrowseUrl(base, { key: keywor
 
     {related.length > 0 && (
       <section class="mt-12">
-        <div class="heading-eyebrow mb-3">Related papers <span class="ml-1 opacity-70">({related.length})</span></div>
+        <h2 class="heading-eyebrow mb-3">Related papers</h2>
         <ul class="grid sm:grid-cols-2 gap-3">
           {related.map((p) => (
             <li>
