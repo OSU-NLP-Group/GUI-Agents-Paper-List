@@ -417,7 +417,7 @@ We welcome contributions from the community!
     - Xueyang Feng, Xiaohe Bo, Xu Chen, Quanyu Dai, Feng Wen
     - 🏛️ Institutions: Renmin University of China, Huawei Technologies
     - 📅 Date: November 02, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Web]
     - 🔑 Key: [web agent], [skill exploration], [reinforcement learning], [long-horizon planning], [WebArena]
     - 📖 TLDR: Proposes a progressive skill exploration framework that bootstraps web agents by acquiring localized atomic navigation skills before composing them into long-horizon trajectories, boosting task completion on WebArena and Mind2Web.
@@ -747,10 +747,10 @@ We welcome contributions from the community!
     - 📖 TLDR: Introduces Iris, an architecture for typed decisions over visual candidates (e.g. element screenshot crops on Multimodal-Mind2Web) that guarantees candidate order-invariance and cuts latency up to 191x via reusable option memory.
 
 - [SkillShift-Bench: Benchmarking Skill Learning under Environment Evolution for Web Agents](https://arxiv.org/abs/2610.33528)
-    - Guanqi Yang, Zihan Wang, Shengcheng Yu, Zhenyu Chen
+    - Bo-Yu Chen, Zhi Zhou, Yu-Feng Li
     - 🏛️ Institutions: NJU
     - 📅 Date: October 24, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Web]
     - 🔑 Key: [benchmark], [skill learning], [environment evolution], [web agent], [SkillShift-Bench]
     - 📖 TLDR: SkillShift-Bench evaluates whether learned web agent skills remain effective as websites undergo interface redesigns, DOM restructuring, and workflow changes over time.
@@ -768,7 +768,7 @@ We welcome contributions from the community!
     - Kyeongseon Kim, Jiyeon Son, Tae-Hyun Oh
     - 🏛️ Institutions: KAIST, POSTECH
     - 📅 Date: October 23, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [benchmark], [GUI grounding], [visibility constraints], [interactive grounding], [IGG]
     - 📖 TLDR: IGG benchmarks interactive GUI grounding under partial visibility, requiring agents to actively explore, scroll, and reveal non-visible controls rather than assuming all elements are on screen.
@@ -1011,7 +1011,7 @@ We welcome contributions from the community!
     - Adamo Orsini, Seyed Mehdi Ayyoubzadeh, Sadman Rakib Pinon, Hannuo Zhang, Koosha Gholipour Baradari, Yuanhao Yu, Xinxin Zuo, Yang Wang
     - 🏛️ Institutions: Concordia University, Mila, McMaster University
     - 📅 Date: October 15, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: Findings of AACL 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [framework], [benchmark], [mobile agent], [TAG-Nav], [DestBench]
     - 📖 TLDR: Presents TAG-Nav, a task-agnostic exploration framework creating persistent graph memory of mobile app destinations, and DestBench, a navigation benchmark isolating destination discovery from task completion.
@@ -1065,7 +1065,7 @@ We welcome contributions from the community!
     - Yuke Wang, Benlei Cui, Shen Pang, Xuemei Dong, Longtao Huang, Hui Xue, Yuwen Zhai, Junjie Li, Jingqun Tang, Haiwen Hong
     - 🏛️ Institutions: Alibaba Group, Zhejiang Gongshang University, Jinshengyuliang AI
     - 📅 Date: October 14, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [General GUI]
     - 🔑 Key: [benchmark], [safety], [security], [prompt injection], [visual semantic hijacking]
     - 📖 TLDR: Presents MMA-SafetyBench, a safety benchmark assessing Visual Semantic Hijacking in multimodal agents through 1,083 adversarial trajectories spanning web automation, desktop GUI, mobile navigation, and document tasks.
@@ -1407,7 +1407,7 @@ We welcome contributions from the community!
     - Yifan Zhang, Yutong Dai, Viraj Prabhu, Zhiyuan Hu, Ran Xu, Zeyuan Chen
     - 🏛️ Institutions: Salesforce AI Research
     - 📅 Date: October 05, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Web]
     - 🔑 Key: [CLIFT], [conformal prediction], [self-verification], [test-time scaling], [WebArena], [Mind2Web]
     - 📖 TLDR: Presents CLIFT, a framework applying conformal prediction to provide calibrated step-level self-verification signals for web agents without relying on costly external LLM judges. Used for RL credit assignment and test-time trajectory search, CLIFT yields consistent success rate gains on WebArena and Mind2Web.
@@ -1713,7 +1713,7 @@ We welcome contributions from the community!
     - Shaoqing Zhang, Kehai Chen, Xuefeng Bai, Zhuosheng Zhang, Pengfei Zhang, Yang Xiang, Min Zhang
     - 🏛️ Institutions: HIT-Shenzhen, Pengcheng Laboratory, SJTU
     - 📅 Date: September 28, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Mobile], [Web]
     - 🔑 Key: [GUITAR], [failure analysis], [state transition graph], [offline evaluation], [AndroidControl], [Mind2Web]
     - 📖 TLDR: GUITAR is a state-centric diagnostic framework that maps visually diverse screens to shared functional states in a State Transition Graph and analyzes GUI-agent failures over states and transitions. On AndroidControl and Mind2Web it finds that 60.4% of failures occur in 20% of states, and bottleneck-targeted guidance improves success rate.
@@ -1983,7 +1983,7 @@ We welcome contributions from the community!
     - Xunjian Yin, Tianchen Guan, Jinao Wang, Weili Cao, Daisy Xinlei Lin, Royce Cheng-Yue, Keagan Long, Kyle Wong, Bhuwan Dhingra, Xiangjun Wang, Shuyan Zhou
     - 🏛️ Institutions: Duke University, Amazon
     - 📅 Date: September 20, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Web]
     - 🔑 Key: [BreakingWeb], [benchmark], [browser-use agent], [robustness], [failure analysis]
     - 📖 TLDR: BreakingWeb builds harder browser-use tasks from tasks that agents already solve, by pairing each base task with a deterministic environment intervention at one web stack layer that keeps the instruction and the backend success criterion unchanged. Its 519 clean/intervention task pairs over seven self-hosted websites lower agent pass rates by 22.9% on average, and 75% of the failures of six browser-use agents end with a declared success although the required change never happened.
@@ -2199,7 +2199,7 @@ We welcome contributions from the community!
     - Zixiang Chen, Yuheng Lu, Zihao Cheng, Zeming Liu, Jizeng Bai, Ziye Huang, Zhiyin Lin, Zihan Li, Yuhang Guo, Yunhong Wang, Haifeng Wang
     - 🏛️ Institutions: Beihang University, Beijing Institute of Technology, Baidu Inc.
     - 📅 Date: September 09, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Mobile], [Desktop]
     - 🔑 Key: [benchmark], [cross-device], [task composition], [JarvisGUI]
     - 📖 TLDR: JarvisGUI is a dynamic benchmark for GUI agents on cross-device workflows spanning Android, Windows, and Ubuntu, formulating tasks as typed input-output transformations so multi-step cross-device workflows can be composed and evaluated automatically.
@@ -2226,7 +2226,7 @@ We welcome contributions from the community!
     - Jintian Feng, Long Chen, Xiao Yu, Jiayi Dai, Chenglong Liu, Haoru Wang, Zizhen Xue, Yuxuan Shi, Ziyang Wang, Yichen Gong
     - 🏛️ Institutions: Central China Normal University, Agentic Labs, Acrab AI
     - 📅 Date: September 07, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [benchmark], [reproducibility], [simulated apps], [APPSim-Bench]
     - 📖 TLDR: APPSim-Bench provides 557 tasks across 17 high-frequency Chinese and English apps, rebuilt as controllable simulated apps that preserve interaction logic while removing stochasticity from ads, recommendations, and accounts, and evaluates 19 GUI agents on them.
@@ -2298,7 +2298,7 @@ We welcome contributions from the community!
     - Zhaoyuan Huang, Tianjie Ju, Pengzhou Cheng, Zheng Wu, Yansi Li, Chuanbiao Song, Jun Lan, Huijia Zhu, Weiqiang Wang, Zhuosheng Zhang
     - 🏛️ Institutions: SJTU, Ant Group
     - 📅 Date: September 03, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [conflict detection], [termination], [feasibility verification], [CONFLICTGUI]
     - 📖 TLDR: CONFLICTGUI benchmarks instruction-internal and instruction-vs-GUI-context conflicts, exposing execution-biased overcompliance in GUI agents; CONFLICTGUARD is an inference-time feasibility-verification framework that aligns termination decisions with action generation.
@@ -2343,7 +2343,7 @@ We welcome contributions from the community!
     - Yixiong Xiao, Lang An, Hucheng Yang, Pinxue Ma, Yongquan Chen, Jingjia Cao, Yusai Zhao, Ting Wang, Ting Liu, Siqi Bao, Jingbo Zhou, Hua Wu
     - 🏛️ Institutions: Baidu Inc., Ningxia Electric Power Engineering Co., Ltd.
     - 📅 Date: September 02, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026 (System Demonstrations)
     - 💻 Env: [Desktop]
     - 🔑 Key: [framework], [standard operating procedures], [human demonstrations], [OmegaUse-SOP]
     - 📖 TLDR: OmegaUse-SOP is a human-in-the-loop system that turns demonstrations of professional computer use into standard operating procedures for GUI agents, targeting domain-specific workflows with implicit knowledge and software-specific conventions.
@@ -2361,7 +2361,7 @@ We welcome contributions from the community!
     - Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou, I. V. Ramakrishnan, Vikas Ashok
     - 🏛️ Institutions: Stony Brook University, Old Dominion University
     - 📅 Date: September 01, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Desktop]
     - 🔑 Key: [accessibility], [blind users], [failure taxonomy], [OLLA]
     - 📖 TLDR: A three-week diary study with 8 blind users of OLLA, a screen-reader-accessible computer-use-agent prototype, collects 1,258 commands across 12 applications; GPT-5 reaches 52.5% success, with a failure taxonomy spanning grounding, planning, constraint tracking, and termination.
@@ -2487,7 +2487,7 @@ We welcome contributions from the community!
     - Guo Gan, Yilun Zhao, Cong Chen, Jinbiao Wei, Tingyu Song, Zheyuan Yang, Lin Fu, Hong Zhou
     - 🏛️ Institutions: ZJU, Yale University, University of Chinese Academy of Sciences, Tongji University
     - 📅 Date: August 25, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [AnTrap], [benchmark], [reinforcement learning], [safety], [security], [GRPO], [AndroidWorld]
     - 📖 TLDR: AnTrap is an AndroidWorld-based benchmark that injects controllable runtime anomalies, organized into four categories with ten subcategories, into Android GUI-agent trajectories. Testing 16 leading GUI agents reveals substantial robustness degradation under these anomalies, and adversarial RL training can address many single-step traps but struggles with deep contextual failures such as state deadlock.
@@ -2505,7 +2505,7 @@ We welcome contributions from the community!
     - Yijie Ma, Chaoyue Niu, Fan Wu, Guihai Chen
     - 🏛️ Institutions: SJTU
     - 📅 Date: August 25, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Desktop]
     - 🔑 Key: [reflection], [outcome verification], [Planner-Operator-Reflector]
     - 📖 TLDR: Evidence-First Reflection is a two-stage reflector for the Planner-Operator-Reflector agent loop that decouples detection of action-induced visual differences from outcome verification, targeting dense desktop GUIs where state changes are subtle.
@@ -2532,7 +2532,7 @@ We welcome contributions from the community!
     - Long Zhang, Yuhan Chen, Chaoran Zhang, Wanxia Cao, Kun Huang, Pengzhi Gao, Wei Liu, Jian Luan, Chenliang Li, Lixin Zou
     - 🏛️ Institutions: Wuhan University, Xiaomi
     - 📅 Date: August 24, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [reinforcement learning], [reward model], [data synthesis], [goal-state anchors], [GSAR]
     - 📖 TLDR: GSAR addresses the limited diversity of GUI-agent training environments and the unreliability of scalable evaluators with self-evolving task synthesis and goal-state anchors. The anchors identify task-relevant UI elements in successful states to provide accurate rewards, achieving over 90% offline trajectory-verification accuracy and improving agents on AndroidWorld and a new benchmark.
@@ -2568,7 +2568,7 @@ We welcome contributions from the community!
     - Md Abrar Jahin, Md Rizwan Parvez
     - 🏛️ Institutions: USC, Qatar Computing Research Institute
     - 📅 Date: August 22, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [GUI grounding], [spatial reasoning], [diagnostic benchmark], [GUI-Primitives]
     - 📖 TLDR: GUI-Primitives is a 994-item contrastive spatial-relation benchmark that isolates spatial-reasoning failures in vision-language GUI grounding from other sources of grounding error.
@@ -2622,7 +2622,7 @@ We welcome contributions from the community!
     - Yucheng Jiang, Zora Zhiruo Wang, Ruishi Chen, Diyi Yang
     - 🏛️ Institutions: Stanford, CMU
     - 📅 Date: August 20, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Desktop]
     - 🔑 Key: [task model induction], [screenshot traces], [symbolic representation]
     - 📖 TLDR: This work induces symbolic task models from raw computer-use traces -- screenshots plus mouse and keyboard events -- turning unstructured demonstration recordings into reusable, inspectable procedures.
@@ -2865,7 +2865,7 @@ We welcome contributions from the community!
     - Bowen Lv, Xiao Liu, Yanyu Ren, Hanyu Lai, Bohao Jing, Hanchen Zhang, Yanxiao Zhao, Shuntian Yao, Jie Tang, Yuxiao Dong
     - 🏛️ Institutions: Tsinghua, Zhipu
     - 📅 Date: July 13, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Desktop], [Web]
     - 🔑 Key: [reinforcement learning], [verifiable task synthesis], [training framework], [SCALECUA]
     - 📖 TLDR: SCALECUA couples Docker-based verifiable task synthesis with frontier sampling and a visual-context segmentation training system for online CUA reinforcement learning. The released framework covers task generation, RL training, and OSWorld/ScienceBoard evaluation.
@@ -2946,7 +2946,7 @@ We welcome contributions from the community!
     - Zhichao Yang, Yuanze Hu, Haojie Hao, Longkun Hao, Dongshuo Huang, Hongyu Lin, Gen Li, Lanqing Hong, Yihang Lou, Yan Bai
     - 🏛️ Institutions: Beihang University, Northwestern Polytechnical University, ISCAS, NUS, PKU
     - 📅 Date: June 03, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Mobile]
     - 🔑 Key: [mobile agent], [latent reasoning], [generative world model], [AndroidWorld], [AndroidControl]
     - 📖 TLDR: Transfers explicit chains-of-thought into continuous latent reasoning states coupled with a generative world-model objective predicting future screenshots, matching explicit CoT performance on AndroidWorld and AndroidControl with 3-5x lower decoded token costs.
@@ -3036,7 +3036,7 @@ We welcome contributions from the community!
     - Dingbang Wu, Rui Hao, Haiyang Wang, Shuzhe Wu, Han Xiao, Zhenghong Li, Bojiang Zhou, Zheng Ju, Zichen Liu, Lue Fan, Zhaoxiang Zhang
     - 🏛️ Institutions: CASIA, PKU, CUHK
     - 📅 Date: May 25, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [benchmark], [framework], [reinforcement learning], [simulation platform], [sim-to-real], [MobileGym]
     - 📖 TLDR: MobileGym is a browser-hosted Android-like simulation platform for mobile GUI agent research that represents full environment state as structured JSON, enabling deterministic state-based judging, snapshot/reset/fork, side-effect detection, and highly parallel rollouts for online RL. Its MobileGym-Bench provides 416 parameterized task templates over 28 apps, and GRPO training on Qwen3-VL-4B-Instruct improves a 256-task test set by +12.8 points with 95.1% sim-to-real gain retention on a real-device subset.
@@ -3072,7 +3072,7 @@ We welcome contributions from the community!
     - Weimin Xiong, Shuhao Gu, Bowen Ye, Zihao Yue, Lei Li, Feifan Song, Sujian Li, Hao Tian
     - 🏛️ Institutions: PKU, Xiaomi, Renmin University of China, HKU
     - 📅 Date: May 14, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [pretraining], [trajectory synthesis], [dataset], [WildGUI], [Video2GUI]
     - 📖 TLDR: Video2GUI is an automated pipeline for extracting grounded GUI interaction trajectories from unlabeled Internet videos. It constructs WildGUI, a dataset of 12 million interaction trajectories across more than 1,500 applications and websites, and uses it for generalized GUI-agent pretraining.
@@ -3081,7 +3081,7 @@ We welcome contributions from the community!
     - Zerui Qin, Sheng Yue, Xingyuan Hua, Yongjian Fu, Ju Ren
     - 🏛️ Institutions: Tsinghua, Sun Yat-sen University
     - 📅 Date: May 12, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [memory], [knowledge graph], [planning], [EAM]
     - 📖 TLDR: Executable Agentic Memory (EAM) represents reusable GUI routines as a structured knowledge graph. It uses state-aware exploration, action-group mining, and value-guided graph search to shift GUI planning from repeated free-form model calls toward retrieval and execution over learned routines.
@@ -3117,7 +3117,7 @@ We welcome contributions from the community!
     - Michito Takeshita, Takuro Kawada, Takumi Ohashi, Shunsuke Kitada, Hitoshi Iyatomi
     - 🏛️ Institutions: Hosei University
     - 📅 Date: May 01, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ACL 2026 (Student Research Workshop)
     - 💻 Env: [Desktop]
     - 🔑 Key: [accessibility tree], [observation compression], [efficiency], [A11y-Compressor]
     - 📖 TLDR: A11y-Compressor reformats linearized accessibility-tree observations into compact, structured representations for GUI agents, addressing the cost and noise of raw a11y trees. The compression cuts input tokens to 22% of the original while improving OSWorld task success rate by an average of 5.1 percentage points.
@@ -3351,7 +3351,7 @@ We welcome contributions from the community!
     - Guo Gan, Yuxuan Ding, Cong Chen, Yuwei Ren, Yin Huang, Hong Zhou
     - 🏛️ Institutions: ZJU, Qualcomm AI Research
     - 📅 Date: April 08, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ACL 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [reinforcement learning], [reward model], [training efficiency], [process reward model], [Android Coach]
     - 📖 TLDR: Android Coach shifts online RL training from Single State Single Action to Single State Multiple Actions by learning a critic that estimates action values and integrating a process reward model with group-wise advantage estimation. It improves UI-TARS-1.5-7B by 7.5% on AndroidLab and 8.3% on AndroidWorld with 1.4x higher training efficiency than PPO and GRPO.
@@ -3387,7 +3387,7 @@ We welcome contributions from the community!
     - Pranjal Aggarwal, Graham Neubig, Sean Welleck
     - 🏛️ Institutions: CMU
     - 📅 Date: April 07, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Desktop]
     - 🔑 Key: [benchmark], [dataset], [Gym-Anything], [CUA-World], [long-horizon tasks]
     - 📖 TLDR: Gym-Anything converts any software into an interactive computer-use environment via multi-agent setup and audit. It produces CUA-World with 10K+ long-horizon tasks spanning medical science, astronomy, and enterprise systems, plus CUA-World-Long with tasks requiring 500+ steps, far exceeding existing benchmarks.
@@ -3549,7 +3549,7 @@ We welcome contributions from the community!
     - Zehai He, Wenyi Hong, Zhen Yang, Ziyang Pan, Mingdao Liu, Xiaotao Gu, Jie Tang
     - 🏛️ Institutions: Tsinghua, Zhipu
     - 📅 Date: March 27, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026 (Spotlight)
     - 💻 Env: [Web]
     - 🔑 Key: [benchmark], [website development], [agent verification], [UI-to-code], [full-stack development], [Vision2Web]
     - 📖 TLDR: Vision2Web is a hierarchical benchmark for visual website development that spans static UI-to-code, interactive frontend reproduction, and full-stack website construction. It evaluates coding agents with workflow-based verification using a GUI agent verifier and a VLM judge, and shows that current models still struggle badly on full-stack tasks.
@@ -3612,7 +3612,7 @@ We welcome contributions from the community!
     - Yuxi Chen, Haoyu Zhai, Chenkai Wang, Rui Yang, Lingming Zhang, Gang Wang, Huan Zhang
     - 🏛️ Institutions: UIUC
     - 📅 Date: March 23, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [CAPTCHA], [reasoning-action data generation], [self-correction], [native GUI agent], [ReCAP]
     - 📖 TLDR: ReCAP is a native GUI agent specialized for interactive CAPTCHA solving. It builds a seven-type CAPTCHA environment, generates large-scale reasoning-action trajectories plus self-correction data from failed attempts, and improves success from about 30% to 80% without sacrificing general GUI-agent performance.
@@ -3666,7 +3666,7 @@ We welcome contributions from the community!
     - Ruize Ma, Yilei Jiang, Shilin Zhang, Zheng Ma, Yi Feng, Vincent Ng, Zhi Wang, Xiangyu Yue, Chuanyi Li, Lewei Lu
     - 🏛️ Institutions: NJU, SenseTime, CUHK, University of Texas at Dallas
     - 📅 Date: March 18, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [multimodal program repair], [software engineering], [program repair], [failure memory], [SWE-bench Multimodal], [FailureMem]
     - 📖 TLDR: FailureMem is a multimodal automated program repair framework for settings where repair requires joint reasoning over code, issue text, and GUI screenshots. It combines hybrid workflow-agent control, region-level visual grounding, and a Failure Memory Bank that converts failed repair attempts into reusable guidance, improving resolved rate over GUIRepair on SWE-bench Multimodal.
@@ -3702,7 +3702,7 @@ We welcome contributions from the community!
     - Mohamed Aghzal, Gregory J. Stein, Ziyu Yao
     - 🏛️ Institutions: George Mason University
     - 📅 Date: March 15, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ACL 2026
     - 💻 Env: [Web]
     - 🔑 Key: [failure analysis], [hierarchical planning], [PDDL], [replanning], [grounding]
     - 📖 TLDR: This paper analyzes web-agent failures through a three-layer hierarchy of high-level planning, low-level execution, and replanning rather than relying only on end-to-end success. It finds that structured PDDL plans improve strategic planning over natural-language plans, but that execution and grounding remain the dominant reliability bottlenecks.
@@ -3765,7 +3765,7 @@ We welcome contributions from the community!
     - Hyungjoo Chae, Jungsoo Park, Alan Ritter
     - 🏛️ Institutions: Georgia Tech
     - 📅 Date: March 11, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [Web]
     - 🔑 Key: [training environment], [VeriEnv], [synthetic environment], [programmatically verifiable rewards], [self-evolution]
     - 📖 TLDR: VeriEnv uses language models to clone real-world websites into executable synthetic environments with deterministic, programmatically verifiable rewards. This makes web-agent training safer and more scalable, and the paper shows agents trained in recreated sites can generalize to unseen websites and benefit from scaling the environment pool.
@@ -3819,7 +3819,7 @@ We welcome contributions from the community!
     - Yiping Xie, Song Chen, Jingxuan Xing, Wei Jiang, Zekun Zhu, Yingyao Wang, Pi Bu, Jun Song, Yuning Jiang, Bo Zheng
     - 🏛️ Institutions: Taobao & Tmall Group of Alibaba
     - 📅 Date: March 09, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [model], [semantic context], [dataset], [benchmark], [history summarization], [chinese mobile apps], [SecAgent]
     - 📖 TLDR: SecAgent is a 3B mobile GUI agent that summarizes history screenshots and actions into concise semantic context, reducing computation while preserving task-relevant information. It also introduces a human-verified Chinese mobile GUI dataset and benchmark, and reaches performance comparable to 7B-8B models through supervised and reinforcement fine-tuning.
@@ -3855,7 +3855,7 @@ We welcome contributions from the community!
     - Md Farhan Ishmam, Kenneth Marino
     - 🏛️ Institutions: University of Utah
     - 📅 Date: March 05, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Web]
     - 🔑 Key: [benchmark], [evolving interfaces], [plan distillation], [TimeWarp], [TimeTraj], [behavior cloning]
     - 📖 TLDR: TimeWarp evaluates web agents under interface drift by recreating multiple historical UI versions of the same environments. The paper shows current agents are brittle to design changes and introduces TimeTraj, which distills plans across versions to improve robustness.
@@ -3864,7 +3864,7 @@ We welcome contributions from the community!
     - Sicheng Fan, Rui Wan, Yifei Leng, Gaoning Liang, Li Ling, Yanyi Shang, Dehan Kong
     - 🏛️ Institutions: Fudan, iMean AI
     - 📅 Date: March 05, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: CVPR 2026
     - 💻 Env: [Web]
     - 🔑 Key: [dataset], [benchmark], [triple alignment], [human annotation], [dual mid-training], [WebChainBench]
     - 📖 TLDR: WebChain is a large human-annotated dataset of real-world web interaction traces with aligned visual, structural, and action supervision. The paper also proposes Dual Mid-Training, which separates spatial grounding from planning and improves performance on WebChainBench and other public web-agent benchmarks.
@@ -3873,7 +3873,7 @@ We welcome contributions from the community!
     - Sicheng Fan, Qingyun Shi, Shengze Xu, Shengbo Cai, Tieyong Zeng, Li Ling, Yanyi Shang, Dehan Kong
     - 🏛️ Institutions: Fudan, iMean AI, CUHK, Tsinghua
     - 📅 Date: March 05, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICLR 2026 (Poster)
     - 💻 Env: [Web]
     - 🔑 Key: [reinforcement learning], [synthetic data], [environment synthesis], [task generation], [embodiment potential], [WebFactory]
     - 📖 TLDR: WebFactory presents a closed-loop training pipeline that compresses LLM latent internet knowledge into grounded web-agent behavior through synthetic environment generation, task generation, trajectory collection, and decomposed-reward RL. It matches agents trained on comparable amounts of human data while using synthetic data from only 10 websites.
@@ -3882,7 +3882,7 @@ We welcome contributions from the community!
     - Haoyu Liu, Dingcheng Li, Lukas Rutishauser, Zeyu Zheng
     - 🏛️ Institutions: UC Berkeley, IEOR & BAIR, Google, Google DeepMind
     - 📅 Date: March 04, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Web]
     - 🔑 Key: [security], [safety], [defense], [adversarial training], [cross-modal attack], [DOM injection], [DMAST], [GRPO]
     - 📖 TLDR: DMAST is a three-stage adversarial safety training pipeline for multimodal web agents that jointly reasons over screenshots and accessibility trees. It targets cross-modal DOM injection attacks, substantially reducing adversarial risk while improving efficiency on out-of-distribution MiniWob++ tasks.
@@ -3891,7 +3891,7 @@ We welcome contributions from the community!
     - Zhenquan Yao, Zitong Huang, Yihan Zeng, Jianhua Han, Hang Xu, Chun-Mei Feng, Jianwei Ma, Wangmeng Zuo
     - 🏛️ Institutions: Harbin Institute of Technology, Huawei Noah's Ark Lab, University College Dublin, PKU
     - 📅 Date: March 03, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: CVPR 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [continual learning], [reinforcement learning], [GRPO], [gradient surgery], [policy entropy], [AndroidControl-CL], [CGL]
     - 📖 TLDR: CGL studies continual GUI learning under app updates, combining supervised adaptation with reinforcement fine-tuning to retain prior interaction skills. It uses policy-entropy-guided SFT weighting and gradient surgery against GRPO anchor gradients, and introduces AndroidControl-CL to benchmark continual adaptation without catastrophic forgetting.
@@ -3990,7 +3990,7 @@ We welcome contributions from the community!
     - Serin Kim, Sangam Lee, Dongha Lee
     - 🏛️ Institutions: Yonsei University
     - 📅 Date: February 19, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [Web]
     - 🔑 Key: [benchmark], [personalization], [user history], [contextual reasoning], [clarify-to-personalize], [Persona2Web]
     - 📖 TLDR: Persona2Web benchmarks personalized web agents on ambiguous tasks that require inferring user preferences from browsing history rather than explicit instructions. It highlights the difficulty of contextual reasoning with user-specific state across multiple web-agent architectures and backbone models.
@@ -4026,7 +4026,7 @@ We welcome contributions from the community!
     - Zikai Xiao, Jianhong Tu, Chuhang Zou, Yuxin Zuo, Zhi Li, Peng Wang, Bowen Yu, Fei Huang, Junyang Lin, Zuozhu Liu
     - 🏛️ Institutions: Qwen Team, Alibaba Group, ZJU
     - 📅 Date: February 16, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [Web]
     - 🔑 Key: [world model], [data generation], [environment simulation], [trajectory synthesis], [WebArena], [WebWorld]
     - 📖 TLDR: WebWorld is a large-scale world model for web-agent training built from over one million real web interactions. It synthesizes long-horizon trajectories for training, improves WebArena performance, and is designed to transfer beyond web tasks to broader interactive environments.
@@ -4035,7 +4035,7 @@ We welcome contributions from the community!
     - Yifan Wu, Yiran Peng, Yiyu Chen, Jianhao Ruan, Zijie Zhuang, Cheng Yang, Jiayi Zhang, Man Chen, Yenchi Tseng, Zhaoyang Yu, Liang Chen, Yuyao Zhai, Bang Liu, Chenglin Wu, Yuyu Luo
     - 🏛️ Institutions: HKUST(GZ), DeepWisdom, PKU, Université de Montréal, Mila
     - 📅 Date: February 15, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [Web]
     - 🔑 Key: [data generation], [environment synthesis], [finite state machine], [verifiable environments], [search-and-verify], [AutoWebWorld]
     - 📖 TLDR: AutoWebWorld synthesizes controllable web environments as finite state machines, enabling automated search-and-verify trajectory generation at scale. Agents trained on the resulting synthetic data achieve strong WebVoyager performance and improve consistently with more generated data.
@@ -4098,7 +4098,7 @@ We welcome contributions from the community!
     - Junjie Wang, Zequn Xie, Dan Yang, Jie Feng, Yue Shen, Duolin Sun, Meixiu Long, Yihan Jiao, Zhehao Tan, Jian Wang, Peng Wei, Jinjie Gu
     - 🏛️ Institutions: Ant Group, ZJU
     - 📅 Date: February 13, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ACL 2026
     - 💻 Env: [Web]
     - 🔑 Key: [trajectory pruning], [graph-based optimization], [minimum DAG], [accuracy-efficiency tradeoff], [F-AE Score], [WebClipper]
     - 📖 TLDR: WebClipper represents web-agent search traces as state graphs and prunes them into a minimum necessary DAG that removes loops and low-value branches. Training on these refined traces improves accuracy while reducing tool-call rounds, and the paper introduces F-AE Score to evaluate the accuracy-efficiency balance.
@@ -4152,7 +4152,7 @@ We welcome contributions from the community!
     - Lai Wei, Liangbo He, Jun Lan, Lingzhong Dong, Yutong Cai, Siyuan Li, Huijia Zhu, Weiqiang Wang, Linghe Kong, Yue Wang, Zhuosheng Zhang, Weiran Huang
     - 🏛️ Institutions: SJTU, Ant Group, Zhongguancun Academy, Shanghai Innovation Institute
     - 📅 Date: February 12, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [knowledge distillation], [fine-grained perception], [region-to-image distillation], [ZoomBench], [training data generation], [multimodal perception]
     - 📖 TLDR: This paper proposes Region-to-Image Distillation, which teaches a model to internalize zoom-in behavior without requiring explicit crop-and-reason inference at test time. It also introduces ZoomBench and shows stronger fine-grained perception on both perception and GUI-agent benchmarks.
@@ -4197,7 +4197,7 @@ We welcome contributions from the community!
     - Yuhao Zheng, Li'an Zhong, Yi Wang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Linyuan Lv, Philip Torr, Kevin Qinghong Lin
     - 🏛️ Institutions: USTC, AMAP, Alibaba Group, Sun Yat-sen University, Oxford
     - 📅 Date: February 10, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [Mobile]
     - 🔑 Key: [world model], [renderable code generation], [AndroidCode], [render-aware reinforcement learning], [next-state prediction], [Code2World]
     - 📖 TLDR: Code2World models GUI dynamics by generating renderable code for the next interface state rather than directly predicting pixels. Trained on AndroidCode with render-aware RL, it improves next-state prediction and downstream Android navigation.
@@ -4206,7 +4206,7 @@ We welcome contributions from the community!
     - Deyang Jiang, Jing Huang, Xuanle Zhao, Lei Chen, Liming Zheng, Fanfan Liu, Haibo Qiu, Peng Shi, Zhixiong Zeng
     - 🏛️ Institutions: Meituan
     - 📅 Date: February 10, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [planning], [multi-agent], [tree-structured evolution], [trajectory generation], [TreeCUA], [TreeCUA-DPO]
     - 📖 TLDR: TreeCUA tackles the scaling bottleneck in GUI planning by organizing exploration trajectories as reusable tree structures with verification, summarization, and evaluation. The resulting data supports TreeCUA-DPO, which improves planning quality and out-of-domain generalization.
@@ -4224,7 +4224,7 @@ We welcome contributions from the community!
     - Yuting Ning, Jaylen Jones, Zhehao Zhang, Chentao Ye, Weitong Ruan, Junyi Li, Rahul Gupta, Huan Sun
     - 🏛️ Institutions: OSU, Amazon AGI
     - 📅 Date: February 09, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [Desktop]
     - 🔑 Key: [safety], [guardrail], [misaligned actions], [benchmark], [dataset], [MisActBench], [DeAction]
     - 📖 TLDR: This paper introduces MisActBench, a benchmark of 2,264 human-annotated action-level alignment labels covering malicious instruction following, harmful unintended behavior, and task-irrelevant actions. It proposes DeAction, a two-stage guardrail that detects misaligned actions before execution and iteratively corrects them, improving F1 by 15%+ over baselines and reducing attack success rate by over 90%.
@@ -4233,7 +4233,7 @@ We welcome contributions from the community!
     - Jaylen Jones, Zhehao Zhang, Yuting Ning, Eric Fosler-Lussier, Pierre-Luc St-Charles, Yoshua Bengio, Dawn Song, Yu Su, Huan Sun
     - 🏛️ Institutions: OSU, LawZero, Mila, UdeM, UC Berkeley
     - 📅 Date: February 09, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [Desktop]
     - 🔑 Key: [safety], [unintended behaviors], [AutoElicit], [benchmark], [red teaming]
     - 📖 TLDR: AutoElicit is an agentic framework that iteratively perturbs benign instructions using CUA execution feedback to surface unintended harmful behaviors while keeping inputs realistic. It elicits severe harms from frontier CUAs like Claude 4.5 and Operator in up to 72.5% of OS-domain seeds, and evaluates cross-model transferability of verified perturbations.
@@ -4251,7 +4251,7 @@ We welcome contributions from the community!
     - Jinbiao Wei, Yilun Zhao, Kangqi Ni, Arman Cohan
     - 🏛️ Institutions: Yale University, UNC
     - 📅 Date: February 06, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ACL 2026
     - 💻 Env: [Desktop]
     - 🔑 Key: [data generation], [trajectory expansion], [branch-point sampling], [desktop automation], [verification], [ANCHOR]
     - 📖 TLDR: ANCHOR expands seed GUI demonstrations by identifying branch points and generating verified alternative task continuations. The resulting data improves desktop-agent performance on OSWorld and WindowsAgentArena over zero-shot and simpler synthesis baselines.
@@ -4269,7 +4269,7 @@ We welcome contributions from the community!
     - Longhui Ma, Di Zhao, Siwei Wang, Zhao Lv, Miao Wang
     - 🏛️ Institutions: National University of Defense Technology, Academy of Military Sciences
     - 📅 Date: February 06, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [GUI grounding], [multimodal fusion], [attention mechanism], [training-free], [OCR], [Trifuse]
     - 📖 TLDR: Trifuse is a training-free GUI grounding method that fuses MLLM attention, OCR text, and icon caption signals through a consensus-based fusion strategy. It improves grounding across multiple benchmarks without task-specific fine-tuning.
@@ -4278,7 +4278,7 @@ We welcome contributions from the community!
     - Yichen Gong, Zhuohan Cai, Sunhao Dai, Yuqi Zhou, Zhangxuan Gu, Changhua Meng, Shuheng Shen
     - 🏛️ Institutions: Ant Group, RUC
     - 📅 Date: February 06, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026 (Spotlight)
     - 💻 Env: [Mobile]
     - 🔑 Key: [benchmark], [user-centric], [capability diagnostics], [perception], [memory], [VenusBench-Mobile]
     - 📖 TLDR: VenusBench-Mobile addresses the app-centric, task-homogeneous nature of prior mobile-GUI benchmarks with a user-intent-driven task design and a capability-oriented annotation scheme for fine-grained behavior analysis. SOTA mobile GUI agents see large drops relative to existing benchmarks, with failures dominated by perception and memory deficiencies and near-zero success under environment variations, signaling persistent brittleness in realistic conditions.
@@ -4332,7 +4332,7 @@ We welcome contributions from the community!
     - Tianyu Chen, Chujia Hu, Ge Gao, Ruofeng Yu, Yao Lu
     - 🏛️ Institutions: ShanghaiTech University, Shanghai AI Laboratory, Rice University
     - 📅 Date: February 03, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: NeurIPS 2026 (Poster)
     - 💻 Env: [General GUI]
     - 🔑 Key: [benchmark], [safety], [MCP], [long-horizon planning], [LPS-Bench]
     - 📖 TLDR: LPS-Bench is a benchmark evaluating the planning-time safety awareness of MCP-based computer-use agents under long-horizon tasks, covering 65 scenarios across 7 task domains and 9 risk types with both benign and adversarial interactions, revealing substantial safety deficiencies in existing agents.
@@ -4386,7 +4386,7 @@ We welcome contributions from the community!
     - Hongze Mi, Yibo Feng, WenJie Lu, Song Cao, Jinyuan Li, Yanming Li, Xuelin Zhang, Haotian Luo, Songyang Peng, He Cui, Tengfei Tian, Jun Fang, Hua Chai, Naiqiang Tan
     - 🏛️ Institutions: Didichuxing Co. Ltd, CUHK-Shenzhen, Tianjin University, Sun Yat-sen University, Fudan
     - 📅 Date: January 30, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [memory system], [training-free], [self-regulating memory], [multi-app], [Darwinian Memory], [trajectory pruning]
     - 📖 TLDR: Darwinian Memory is a training-free memory system that treats agent memories as an evolving ecosystem, selecting and pruning trajectories through utility-driven competition. It improves success rate and execution stability on real-world multi-app GUI benchmarks.
@@ -4440,7 +4440,7 @@ We welcome contributions from the community!
     - Hang Ding, Peidong Liu, Junqiao Wang, Ziwei Ji, Meng Cao, Rongzhao Zhang, Lynn Ai, Eric Yang, Tianyu Shi, Lei Yu
     - 🏛️ Institutions: SJTU, Sichuan University, HKUST, McGill University, Shanghai AI Laboratory, Gradient, University of Toronto, Mila
     - 📅 Date: January 29, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Web]
     - 🔑 Key: [model-based reinforcement learning], [world model], [imagined rollouts], [WebArena], [WebVoyager], [DynaWeb]
     - 📖 TLDR: DynaWeb trains web agents with model-based reinforcement learning by learning a web world model that supports imagined rollouts, then interleaving those rollouts with real expert trajectories. This synthetic-environment training loop improves open-source web agents on both WebArena and WebVoyager.
@@ -4476,7 +4476,7 @@ We welcome contributions from the community!
     - Ziwei Liu, Borui Kang, Hangjie Yuan, Zixiang Zhao, Wei Li, Yifan Zhu, Tao Feng
     - 🏛️ Institutions: Tsinghua, ZJU, ETH, Beijing University of Posts and Telecommunications
     - 📅 Date: January 28, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ICML 2026
     - 💻 Env: [General GUI]
     - 🔑 Key: [continual learning], [reinforcement fine-tuning], [domain shift], [resolution shift], [GUI-AiF]
     - 📖 TLDR: This paper defines continual GUI agents as agents that must keep grounding accurately while interface domains and resolutions shift over time. It introduces GUI-AiF, a reinforcement fine-tuning method with anchoring-point and anchoring-region rewards, and reports stronger continual-domain and continual-resolution performance than prior baselines.
@@ -4494,7 +4494,7 @@ We welcome contributions from the community!
     - Jing Wu, Daphne Barretto, Yiye Chen, Nicholas Gydé, Yanan Jian, Yuhang He, Vibhav Vineet
     - 🏛️ Institutions: Oxford, Microsoft, Georgia Tech
     - 📅 Date: January 28, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: EMNLP 2026
     - 💻 Env: [Desktop]
     - 🔑 Key: [benchmark], [long-horizon tasks], [repetitive workflows], [condensed demonstrations], [OS-Marathon]
     - 📖 TLDR: OS-Marathon benchmarks computer-use agents on 242 long-horizon repetitive desktop workflows such as expense processing and grade entry. The paper also introduces a few-shot condensed-demonstration method for teaching the recurring sub-workflow logic behind these tasks.
@@ -4512,7 +4512,7 @@ We welcome contributions from the community!
     - Libo Sun, Jiwen Zhang, Siyuan Wang, Zhongyu Wei
     - 🏛️ Institutions: Fudan, USC, Shanghai Innovation Institute
     - 📅 Date: January 27, 2026
-    - 📑 Publisher: arXiv
+    - 📑 Publisher: ACL 2026
     - 💻 Env: [Mobile]
     - 🔑 Key: [dataset], [procedural memory], [stationary memory], [dynamic memory evolution], [UI-40K], [MAGNET]
     - 📖 TLDR: MAGNET targets appearance drift and workflow drift in mobile GUI agents with dual-level memory: stationary memory for stable functional semantics and procedural memory for reusable task workflows. It also adds a dynamic memory evolution mechanism and the UI-40K dataset, and improves results on AndroidWorld and offline distribution-shift benchmarks.
