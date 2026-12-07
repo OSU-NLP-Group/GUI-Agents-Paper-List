@@ -4406,8 +4406,8 @@
 - title: 'MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation'
   link: https://arxiv.org/abs/2610.19384
   authors:
-  - Yuke Wang
   - Benlei Cui
+  - Yuke Wang
   - Shen Pang
   - Xuemei Dong
   - Longtao Huang
@@ -4437,9 +4437,9 @@
     arxiv: https://arxiv.org/abs/2610.19384
     openreview: https://openreview.net/forum?id=VrSlzRgv4r
   bibtex: |-
-    @inproceedings{wang2026mmasafetybench,
+    @inproceedings{cui2026mmasafetybench,
       title = {MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation},
-      author = {Yuke Wang and Benlei Cui and Shen Pang and Xuemei Dong and Longtao Huang and Hui Xue and Yuwen Zhai and Junjie Li and Jingqun Tang and Haiwen Hong},
+      author = {Benlei Cui and Yuke Wang and Shen Pang and Xuemei Dong and Longtao Huang and Hui Xue and Yuwen Zhai and Junjie Li and Jingqun Tang and Haiwen Hong},
       year = {2026},
       booktitle = {NeurIPS 2026},
       eprint = {2610.19384},
@@ -19159,9 +19159,9 @@
   authors:
   - Tianyu Chen
   - Chujia Hu
-  - Ge Gao
-  - Ruofeng Yu
-  - Yao Lu
+  - Dongrui Liu
+  - Xia Hu
+  - Wenjie Wang
   institutions:
   - ShanghaiTech University
   - Shanghai AI Laboratory
@@ -19186,7 +19186,7 @@
   bibtex: |-
     @inproceedings{chen2026lpsbench,
       title = {LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios},
-      author = {Tianyu Chen and Chujia Hu and Ge Gao and Ruofeng Yu and Yao Lu},
+      author = {Tianyu Chen and Chujia Hu and Dongrui Liu and Xia Hu and Wenjie Wang},
       year = {2026},
       booktitle = {NeurIPS 2026},
       eprint = {2602.03255},
@@ -19930,15 +19930,18 @@
       ISBN = "979-8-89176-395-1"
     }
   bibtex_confirmed: true
-- title: 'OS-Marathon: Benchmarking Computer-Use Agents on Long-Horizon Repetitive Tasks'
+- title: 'OS-Marathon: Benchmarking Computer-Use Agents on Vast-Horizon, Repetitive Tasks'
   link: https://arxiv.org/abs/2601.20650
   authors:
   - Jing Wu
+  - Wenjie Ai
   - Daphne Barretto
   - Yiye Chen
+  - Qingyu Chen
+  - Yuhang He
+  - Pranit Chawla
   - Nicholas Gydé
   - Yanan Jian
-  - Yuhang He
   - Vibhav Vineet
   institutions:
   - Oxford
@@ -19963,8 +19966,8 @@
     publisher_page: https://aclanthology.org/2026.emnlp-main.2493/
   bibtex: |-
     @inproceedings{wu2026osmarathon,
-      title = {OS-Marathon: Benchmarking Computer-Use Agents on Long-Horizon Repetitive Tasks},
-      author = {Jing Wu and Daphne Barretto and Yiye Chen and Nicholas Gydé and Yanan Jian and Yuhang He and Vibhav Vineet},
+      title = {OS-Marathon: Benchmarking Computer-Use Agents on Vast-Horizon, Repetitive Tasks},
+      author = {Jing Wu and Wenjie Ai and Daphne Barretto and Yiye Chen and Qingyu Chen and Yuhang He and Pranit Chawla and Nicholas Gydé and Yanan Jian and Vibhav Vineet},
       year = {2026},
       booktitle = {EMNLP 2026},
       eprint = {2601.20650},
@@ -20773,6 +20776,7 @@
   - Jihong Wang
   - Jiamu Zhou
   - Weiming Zhang
+  - Teng Wang
   - Weiwen Liu
   - Zhuosheng Zhang
   - Xingyu Lou
@@ -20803,7 +20807,7 @@
   bibtex: |-
     @inproceedings{wang2026colorbrowseragent,
       title = {ColorBrowserAgent: Complex Long-Horizon Browser Agent with Adaptive Knowledge Evolution},
-      author = {Jihong Wang and Jiamu Zhou and Weiming Zhang and Weiwen Liu and Zhuosheng Zhang and Xingyu Lou and Weinan Zhang and Huarong Deng and Jun Wang},
+      author = {Jihong Wang and Jiamu Zhou and Weiming Zhang and Teng Wang and Weiwen Liu and Zhuosheng Zhang and Xingyu Lou and Weinan Zhang and Huarong Deng and Jun Wang},
       year = {2026},
       booktitle = {ACL 2026 Industry Track},
       eprint = {2601.07262},
@@ -22416,10 +22420,14 @@
   - Ruihan Chen
   - Qiming Li
   - Xiaocheng Feng
-  - Xiaoliang Yang
   - Weihong Zhong
+  - Xiaoliang Yang
   - Yuxuan Gu
   - Zekun Zhou
+  - Yunfei Lu
+  - Haoyu Ren
+  - Kun Chen
+  - Dandan Tu
   - Bing Qin
   institutions:
   - Harbin Institute of Technology
@@ -22444,7 +22452,7 @@
   bibtex: |-
     @inproceedings{chen2025mprgui,
       title = {MPR-GUI: Benchmarking and Enhancing Multilingual Perception and Reasoning in GUI Agents},
-      author = {Ruihan Chen and Qiming Li and Xiaocheng Feng and Xiaoliang Yang and Weihong Zhong and Yuxuan Gu and Zekun Zhou and Bing Qin},
+      author = {Ruihan Chen and Qiming Li and Xiaocheng Feng and Weihong Zhong and Xiaoliang Yang and Yuxuan Gu and Zekun Zhou and Yunfei Lu and Haoyu Ren and Kun Chen and Dandan Tu and Bing Qin},
       year = {2025},
       booktitle = {ACL 2026},
       eprint = {2512.00756},
@@ -24931,10 +24939,13 @@
   - Yaozhen Liang
   - Weiqing He
   - Zhengxi Lu
+  - WenHao Wang
   - Yuehao Huang
+  - Yuxiang Chai
+  - Zhaolu Kang
   - Yaxuan Guo
-  - Kexin Zhang
   - Hao Wang
+  - Kexin Zhang
   - Liang Liu
   - Yong Liu
   institutions:
@@ -24962,7 +24973,7 @@
   bibtex: |-
     @inproceedings{zhao2025masbench,
       title = {MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents},
-      author = {Pengxiang Zhao and Guangyi Liu and Yaozhen Liang and Weiqing He and Zhengxi Lu and Yuehao Huang and Yaxuan Guo and Kexin Zhang and Hao Wang and Liang Liu and Yong Liu},
+      author = {Pengxiang Zhao and Guangyi Liu and Yaozhen Liang and Weiqing He and Zhengxi Lu and WenHao Wang and Yuehao Huang and Yuxiang Chai and Zhaolu Kang and Yaxuan Guo and Hao Wang and Kexin Zhang and Liang Liu and Yong Liu},
       year = {2025},
       booktitle = {ACL 2026},
       eprint = {2509.06477},
@@ -25600,13 +25611,14 @@
   - Tianhao Peng
   - Yancheng He
   - Jihao Gu
+  - Hui Huang
+  - Donghao Zhou
   - Yuanxing Zhang
   - Jian Yang
   - Ge Zhang
   - Wenhao Huang
-  - Wangchunshu Zhou
   - Zhaoxiang Zhang
-  - Ruizhe Ding
+  - Qiangpeng Yang
   - Shilei Wen
   institutions:
   - ByteDance
@@ -25636,7 +25648,7 @@
   bibtex: |-
     @inproceedings{li2025mmbrowsecomp,
       title = {MM-BrowseComp: A Comprehensive Benchmark for Multimodal Browsing Agents},
-      author = {Shilong Li and Xingyuan Bu and Wenjie Wang and Jiaheng Liu and Jun Dong and Haoyang He and Hao Lu and Haozhe Zhang and Chenchen Jing and Zhen Li and Chuanhao Li and Jiayi Tian and Chenchen Zhang and Tianhao Peng and Yancheng He and Jihao Gu and Yuanxing Zhang and Jian Yang and Ge Zhang and Wenhao Huang and Wangchunshu Zhou and Zhaoxiang Zhang and Ruizhe Ding and Shilei Wen},
+      author = {Shilong Li and Xingyuan Bu and Wenjie Wang and Jiaheng Liu and Jun Dong and Haoyang He and Hao Lu and Haozhe Zhang and Chenchen Jing and Zhen Li and Chuanhao Li and Jiayi Tian and Chenchen Zhang and Tianhao Peng and Yancheng He and Jihao Gu and Hui Huang and Donghao Zhou and Yuanxing Zhang and Jian Yang and Ge Zhang and Wenhao Huang and Zhaoxiang Zhang and Qiangpeng Yang and Shilei Wen},
       year = {2025},
       booktitle = {EMNLP 2026},
       eprint = {2508.13186},
