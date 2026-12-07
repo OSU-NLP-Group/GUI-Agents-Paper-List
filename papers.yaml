@@ -3057,7 +3057,7 @@
   - HKUST
   - CAS
   - Guangzhou University
-  - UTS
+  - University of Technology Sydney
   date: '2026-10-22'
   publisher: arXiv
   envs:
@@ -4381,7 +4381,7 @@
   institutions:
   - Southeast University
   - Shenzhen University of Advanced Technology
-  - Mininglamp
+  - Mininglamp Technology
   date: '2026-10-14'
   publisher: arXiv
   envs:
@@ -10821,7 +10821,15 @@
   - Barnabas Poczos
   - Xiaomin Li
   institutions:
-  - Unknown
+  - Brown University
+  - Purdue University
+  - CMU
+  - Harvard
+  - Princeton
+  - Pennsylvania State University
+  - Independent Researcher
+  - Utah State University
+  - MIT
   date: '2026-08-23'
   publisher: arXiv
   envs:
@@ -10853,7 +10861,8 @@
   - Jiayao Teng
   - Yuan Wang
   institutions:
-  - Unknown
+  - JHU
+  - Tsinghua
   date: '2026-08-23'
   publisher: arXiv
   envs:
@@ -11276,7 +11285,7 @@
   - Yuke Li
   - Xuehan Hou
   institutions:
-  - Unknown
+  - PKU
   date: '2026-08-10'
   publisher: arXiv
   envs:
@@ -11310,7 +11319,8 @@
   - Chunrong Fang
   - Zhenyu Chen
   institutions:
-  - Unknown
+  - NJU
+  - TUM
   date: '2026-08-10'
   publisher: arXiv
   envs:
@@ -11348,7 +11358,11 @@
   - Shuo Shang
   - Bo An
   institutions:
-  - Unknown
+  - NTU
+  - UESTC
+  - Independent Researcher
+  - Renmin University of China
+  - Xiamen University
   date: '2026-08-06'
   publisher: arXiv
   envs:
@@ -11381,7 +11395,7 @@
   - Adriano Koshiyama
   - Maria Perez-Ortiz
   institutions:
-  - Unknown
+  - UCL
   date: '2026-08-06'
   publisher: arXiv
   envs:
@@ -11415,7 +11429,9 @@
   - Leila Pishdad
   - Layla El Asri
   institutions:
-  - Unknown
+  - Simon Fraser University
+  - RBC Borealis
+  - New York University
   date: '2026-08-06'
   publisher: arXiv
   envs:
@@ -11450,7 +11466,8 @@
   - Yang Wang
   - Tse-Hsun (Peter) Chen
   institutions:
-  - Unknown
+  - Concordia University
+  - Mila
   date: '2026-08-06'
   publisher: arXiv
   envs:
@@ -11484,7 +11501,7 @@
   - Hengfu Yu
   - Wen Li
   institutions:
-  - Unknown
+  - UESTC
   date: '2026-08-06'
   publisher: arXiv
   envs:
@@ -11517,7 +11534,7 @@
   - Kaifeng Huang
   - Yang Shi
   institutions:
-  - Unknown
+  - Tongji University
   date: '2026-08-05'
   publisher: arXiv
   envs:
@@ -11601,7 +11618,10 @@
   - Shuo Shang
   - Weihang Chen
   institutions:
-  - Unknown
+  - UESTC
+  - Xiaohongshu
+  - Renmin University of China
+  - PKU
   date: '2026-08-04'
   publisher: arXiv
   envs:
@@ -11676,7 +11696,9 @@
   - Zhipeng Zhang
   - Fan Zhou
   institutions:
-  - Unknown
+  - Alibaba Group
+  - XLANG Lab
+  - HKU
   date: '2026-08-03'
   publisher: arXiv
   envs:
@@ -11718,7 +11740,9 @@
   - Heng Ji
   - Jiaxuan You
   institutions:
-  - Unknown
+  - UIUC
+  - Stanford
+  - Yale University
   date: '2026-07-31'
   publisher: arXiv
   envs:
@@ -11755,7 +11779,9 @@
   - Shuheng Shen
   - Changhua Meng
   institutions:
-  - Unknown
+  - XJTU
+  - Ant Group
+  - SJTU
   date: '2026-07-31'
   publisher: arXiv
   envs:
@@ -11809,7 +11835,13 @@
   - Ben Kao
   - Lingpeng Kong
   institutions:
-  - Unknown
+  - HKU
+  - NJU
+  - Fudan
+  - NUS
+  - USTC
+  - XJTU
+  - Oxford
   date: '2026-07-30'
   publisher: arXiv
   envs:
@@ -11857,7 +11889,7 @@
   - Yue Wang
   - Steven Hoi
   institutions:
-  - Unknown
+  - Alibaba Group
   date: '2026-07-30'
   publisher: arXiv
   envs:
@@ -11903,7 +11935,7 @@
   - Le Zhang
   - Hua Wu
   institutions:
-  - Unknown
+  - Baidu Inc.
   date: '2026-07-29'
   publisher: arXiv
   envs:
@@ -11942,7 +11974,10 @@
   - Michael Qizhe Shieh
   - Tianyu Pang
   institutions:
-  - Unknown
+  - NUS
+  - University of Technology Sydney
+  - University of Liverpool
+  - Sea AI Lab
   date: '2026-07-27'
   publisher: arXiv
   envs:
@@ -11977,7 +12012,9 @@
   - Jierui Wang
   - Linchao Zhu
   institutions:
-  - Unknown
+  - ZJU
+  - University of Rochester
+  - Tencent
   date: '2026-07-25'
   publisher: arXiv
   envs:
@@ -12016,7 +12053,7 @@
   - Silvio Savarese
   - Junnan Li
   institutions:
-  - Unknown
+  - Salesforce AI Research
   date: '2026-07-24'
   publisher: arXiv
   envs:
@@ -12088,7 +12125,8 @@
   - Jian Luan
   - Weigang Zhang
   institutions:
-  - Unknown
+  - HIT-Weihai
+  - Qingdao Research Institute
   date: '2026-07-20'
   publisher: arXiv
   envs:
@@ -12122,7 +12160,7 @@
   - Jie Zhou
   - Jiwen Lu
   institutions:
-  - Unknown
+  - Tsinghua
   date: '2026-07-19'
   publisher: arXiv
   envs:
@@ -12158,7 +12196,7 @@
   - Hong Hu
   - Junlan Feng
   institutions:
-  - Unknown
+  - Jiutian Research, China Mobile
   date: '2026-07-17'
   publisher: arXiv
   envs:
@@ -12197,7 +12235,8 @@
   - Jie Tang
   - Yuxiao Dong
   institutions:
-  - Unknown
+  - Tsinghua
+  - Zhipu
   date: '2026-07-13'
   publisher: arXiv
   envs:
@@ -12280,7 +12319,9 @@
   - Zhen Lei
   - Chenxu Zhao
   institutions:
-  - Unknown
+  - Mininglamp Technology
+  - CASIA
+  - University of Chinese Academy of Sciences
   date: '2026-07-07'
   publisher: arXiv
   envs:
@@ -12429,7 +12470,10 @@
   - Chanseok Jeon
   - Jinwoo Shin
   institutions:
-  - Unknown
+  - SNU
+  - POSTECH
+  - KAIST
+  - Pion Corporation
   date: '2026-06-12'
   publisher: arXiv
   envs:
@@ -12560,7 +12604,10 @@
   - Zaiyuan Wang
   - Xiaolong Chang
   institutions:
-  - Unknown
+  - ByteDance Seed
+  - M-A-P
+  - Humanlaya
+  - TokenWave.AI
   date: '2026-06-09'
   publisher: arXiv
   envs:
@@ -12759,7 +12806,7 @@
   - Muqaddas Gull
   - Omar Hammad
   institutions:
-  - Unknown
+  - King Fahd University of Petroleum and Minerals
   date: '2026-06-01'
   publisher: arXiv
   envs:
@@ -12871,7 +12918,10 @@
   - Rui Liu
   - Hongsheng Li
   institutions:
-  - Unknown
+  - CUHK MMLab
+  - Huawei Research
+  - Shenzhen Loop Area Institute
+  - CPII under InnoHK
   date: '2026-05-28'
   publisher: arXiv
   envs:
@@ -12912,7 +12962,11 @@
   - Guangjing Wang
   - Hongcheng Guo
   institutions:
-  - Unknown
+  - Fudan
+  - Xiaohongshu
+  - Tongji University
+  - UC Santa Barbara
+  - JD.com
   date: '2026-05-27'
   publisher: arXiv
   envs:
@@ -13129,7 +13183,9 @@
   - Rogerio Feris
   - Jiebo Luo
   institutions:
-  - Unknown
+  - University of Rochester
+  - MIT-IBM Watson AI Lab
+  - University of Wisconsin-Madison
   date: '2026-05-18'
   publisher: arXiv
   envs:
@@ -13161,7 +13217,8 @@
   - Lanjun Wang
   - Zhuosheng Zhang
   institutions:
-  - Unknown
+  - Tianjin University
+  - SJTU
   date: '2026-05-16'
   publisher: ICML 2026
   envs:
@@ -13201,7 +13258,10 @@
   - Sujian Li
   - Hao Tian
   institutions:
-  - Unknown
+  - PKU
+  - Xiaomi
+  - Renmin University of China
+  - HKU
   date: '2026-05-14'
   publisher: arXiv
   envs:
@@ -13236,7 +13296,8 @@
   - Yongjian Fu
   - Ju Ren
   institutions:
-  - Unknown
+  - Tsinghua
+  - Sun Yat-sen University
   date: '2026-05-12'
   publisher: arXiv
   envs:
@@ -13319,7 +13380,7 @@
   - Yaohua Tang
   - Hao Chen
   institutions:
-  - Unknown
+  - Moore Threads AI
   date: '2026-05-08'
   publisher: arXiv
   envs:
@@ -13507,7 +13568,8 @@
   - Guo Gan
   - Arman Cohan
   institutions:
-  - Unknown
+  - Yale University
+  - UNC
   date: '2026-04-29'
   publisher: arXiv
   envs:
@@ -13702,7 +13764,9 @@
   - Andi Peng
   - Andreea Bobu
   institutions:
-  - Unknown
+  - MIT
+  - Abridge
+  - humans&
   date: '2026-04-20'
   publisher: arXiv
   envs:
@@ -13966,7 +14030,8 @@
   - Yuxuan Cai
   - Zheng Wei
   institutions:
-  - Unknown
+  - Tencent
+  - Tsinghua
   date: '2026-04-13'
   publisher: arXiv
   envs:
@@ -14479,7 +14544,8 @@
   - Yin Huang
   - Hong Zhou
   institutions:
-  - Unknown
+  - ZJU
+  - Qualcomm AI Research
   date: '2026-04-08'
   publisher: arXiv
   envs:
@@ -14596,7 +14662,8 @@
   - Qiutong Pan
   - Haiwei Wang
   institutions:
-  - Unknown
+  - Beijing University of Technology
+  - Baidu Inc.
   date: '2026-04-07'
   publisher: ACL 2026
   envs:
@@ -14740,7 +14807,9 @@
   - Bo Xu
   - Benlei Cui
   institutions:
-  - Unknown
+  - Alibaba Group
+  - East China Normal University
+  - Shanghai Innovation Institute
   date: '2026-04-06'
   publisher: arXiv
   envs:
@@ -14853,7 +14922,12 @@
   - Kun Zhai
   - Yanming Guo
   institutions:
-  - Unknown
+  - Alibaba Group
+  - Fudan
+  - Hunan Institute of Advanced Technology
+  - Deakin University
+  - Singapore Management University
+  - Shanghai Innovation Institute
   date: '2026-04-03'
   publisher: arXiv
   envs:

@@ -295,8 +295,15 @@ export default function StatsCharts(props: Props) {
     charts.push(envChart);
 
     // === 4. Top institutions — single accent hue, count labels at end of bars ===
+    // "Unknown" is the placeholder for a paper whose affiliation no source
+    // specifies; it is not an institution, so it must not rank alongside them.
     const instCounter = new Map<string, number>();
-    for (const p of props.papers) for (const i of p.institutions) instCounter.set(i, (instCounter.get(i) ?? 0) + 1);
+    for (const p of props.papers) {
+      for (const i of p.institutions) {
+        if (i === 'Unknown') continue;
+        instCounter.set(i, (instCounter.get(i) ?? 0) + 1);
+      }
+    }
     const topInst = Array.from(instCounter.entries()).sort((a, b) => b[1] - a[1]).slice(0, 25).reverse();
     const instChart = echarts.init(instEl, null, { renderer: 'canvas' });
     instChart.setOption({
@@ -473,7 +480,7 @@ export default function StatsCharts(props: Props) {
       <section class="grid min-w-0 lg:grid-cols-2 gap-12">
         <div class="min-w-0">
           <h2 class="text-base font-semibold text-ink-700 dark:text-ink-50 mb-1">Top 25 institutions</h2>
-          <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Click a name to filter.</p>
+          <p class="text-xs text-ink-400 dark:text-ink-300 mb-4">Papers without a known affiliation are excluded. Click a name to filter.</p>
           <div ref={(el) => (instEl = el)} class="w-full min-w-0 h-[560px]"></div>
         </div>
         <div class="min-w-0">

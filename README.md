@@ -757,7 +757,7 @@ We welcome contributions from the community!
 
 - [Diagnosing Personalization Failures in Mobile GUI Agents](https://arxiv.org/abs/2610.30573)
     - Zhixin Lin, Dongliang Xu, Jungang Li, Shidong Pan, Jun Feng, Yanbin Sun, Jing Li, Liang Liu, Yue Yao
-    - 🏛️ Institutions: Shandong University, VIVO AI Lab, HKUST, CAS, Guangzhou University, UTS
+    - 🏛️ Institutions: Shandong University, VIVO AI Lab, HKUST, CAS, Guangzhou University, University of Technology Sydney
     - 📅 Date: October 22, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -1054,7 +1054,7 @@ We welcome contributions from the community!
 
 - [STP-GUI: Spatially-Aware Token Pruning for Efficient Web-GUI Agents](https://arxiv.org/abs/2610.20390)
     - Shuo Wang, Sifan Zhou, Xiaobo Wang, Tianyu Fu, Chenxu Zhao, Anyang Su, Hanning Wang, Ping Jiang, Minghui Wu
-    - 🏛️ Institutions: Southeast University, Shenzhen University of Advanced Technology, Mininglamp
+    - 🏛️ Institutions: Southeast University, Shenzhen University of Advanced Technology, Mininglamp Technology
     - 📅 Date: October 14, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -2521,7 +2521,7 @@ We welcome contributions from the community!
 
 - [CONTRAMEM: Learning Self-Evolving Procedural Memory from Contrasting Multi-Model Trajectories](https://arxiv.org/abs/2608.22533)
     - Zheyuan Deng, Binghang Lu, Hanqi Feng, Shirley Huang, Dianzhuo Wang, Yuanda Xu, Zhiwei Zhang, Yige Sun, Changhong Mou, Runyu Zhang, Yuexing Hao, Barnabas Poczos, Xiaomin Li
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Brown University, Purdue University, CMU, Harvard, Princeton, Pennsylvania State University, Independent Researcher, Utah State University, MIT
     - 📅 Date: August 23, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2530,7 +2530,7 @@ We welcome contributions from the community!
 
 - [CausalCache: Conditional High-Fidelity Restoration for Long-Horizon GUI Agents](https://arxiv.org/abs/2608.22577)
     - Jiaxuan Luo, Zhanfeng Liao, Jiayao Teng, Yuan Wang
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: JHU, Tsinghua
     - 📅 Date: August 23, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -2638,7 +2638,7 @@ We welcome contributions from the community!
 
 - [Hallucination-Free GUI Grounding via Regression-Free Layout-Aware Matching](https://arxiv.org/abs/2608.09654)
     - Yuke Li, Xuehan Hou
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: PKU
     - 📅 Date: August 10, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -2647,7 +2647,7 @@ We welcome contributions from the community!
 
 - [Software Engineering for and with GUI Agent](https://arxiv.org/abs/2608.09278)
     - Shengcheng Yu, Yuchen Ling, Junyang Xing, Quan Zhou, Chunrong Fang, Zhenyu Chen
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: NJU, TUM
     - 📅 Date: August 10, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -2656,7 +2656,7 @@ We welcome contributions from the community!
 
 - [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](https://arxiv.org/abs/2608.05891)
     - Weikai Xu, Yunren Feng, Haoxiang Lei, Kun Huang, Yuxuan Liu, Kang Zhao, Xiaolin Hu, Shuo Shang, Bo An
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: NTU, UESTC, Independent Researcher, Renmin University of China, Xiamen University
     - 📅 Date: August 06, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2665,7 +2665,7 @@ We welcome contributions from the community!
 
 - [Routing Is Least Learnable Where It Is Most Valuable: Bounds on Representation Routing for Web Agents](https://arxiv.org/abs/2608.06171)
     - Jiaming Wei, Zekun Wu, Adriano Koshiyama, Maria Perez-Ortiz
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: UCL
     - 📅 Date: August 06, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -2674,7 +2674,7 @@ We welcome contributions from the community!
 
 - [StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection](https://arxiv.org/abs/2608.06477)
     - Zhuoxin Zhan, Akbar Rafiey, Avery Ma, Leila Pishdad, Layla El Asri
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Simon Fraser University, RBC Borealis, New York University
     - 📅 Date: August 06, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -2683,7 +2683,7 @@ We welcome contributions from the community!
 
 - [StepReflect: Structured UI Transition Reflection for Mobile GUI Agents](https://arxiv.org/abs/2608.05587)
     - Linqiang Guo, Wei Liu, Li Gu, Yang Wang, Tse-Hsun (Peter) Chen
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Concordia University, Mila
     - 📅 Date: August 06, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2692,7 +2692,7 @@ We welcome contributions from the community!
 
 - [The Next Screenshot Knows: Gated Hindsight Distillation for Mobile GUI Agents](https://arxiv.org/abs/2608.06065)
     - Weiwei Li, Junzhuo Liu, Tong Chu, Hengfu Yu, Wen Li
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: UESTC
     - 📅 Date: August 06, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2701,7 +2701,7 @@ We welcome contributions from the community!
 
 - [LoginTrap: Uncovering Task-Agnostic Phishing-Style Indirect Prompt Injection Attacks against LLM-based Web Agents](https://arxiv.org/abs/2608.04741)
     - Longtao Guo, Zelin Zhang, Kaifeng Huang, Yang Shi
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Tongji University
     - 📅 Date: August 05, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -2719,7 +2719,7 @@ We welcome contributions from the community!
 
 - [Screenshots or Tools? Eliciting Tool Use and Managing Multimodal Context in Hybrid GUI-MCP Computer-Use Agents](https://arxiv.org/abs/2608.03327)
     - Siqi Fan, Minghao Li, Xiaoqian Ma, Wenhui Tan, Xiusheng Huang, Juntong Wu, Liujie Zhang, Shuo Shang, Weihang Chen
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: UESTC, Xiaohongshu, Renmin University of China, PKU
     - 📅 Date: August 04, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2728,7 +2728,7 @@ We welcome contributions from the community!
 
 - [Qwen-CUA: Native Computer Use for (almost) Everything](https://arxiv.org/abs/2608.02352)
     - Dunjie Lu, Shuai Bai, Tianyi Bai, Sicheng Fan, Chang Gao, Jian Guan, Feng Hu, Mianqiu Huang, Xingyang Huang, Yizhen Jiang, Yuheng Jing, Dehui Kong, Ning Li, Dayiheng Liu, Shixuan Liu, Zheng Liu, Que Shen, Bowen Wang, Junli Wang, Chencan Wu, Rui Xie, Tianbao Xie, Zhihui Xie, Haiyang Xu, An Yang, Tao Yu, Wenzhen Yuan, Xi Zhang, Zhenru Zhang, Mingkang Zhu, Zhaoqing Zhu, Yizhong Cao, Kai Dang, Binyuan Hui, Kaixin Li, Junyang Lin, Haiquan Wang, Zekun Wang, Yiheng Xu, Fan Yan, Mengqi Yuan, Danyang Zhang, Jiajun Zhang, Zhipeng Zhang, Fan Zhou
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Alibaba Group, XLANG Lab, HKU
     - 📅 Date: August 03, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop], [Web]
@@ -2737,7 +2737,7 @@ We welcome contributions from the community!
 
 - [CUADebug: Diagnosing and Repairing Computer-Use Agent Failures](https://arxiv.org/abs/2608.02643)
     - Weijia Zhang, Kunlun Zhu, Zeyi Liu, Yinting Chen, Tianyi Ma, Jiateng Liu, Jiaxun Zhang, Bingxuan Li, Xiangru Tang, Heng Ji, Jiaxuan You
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: UIUC, Stanford, Yale University
     - 📅 Date: July 31, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2746,7 +2746,7 @@ We welcome contributions from the community!
 
 - [MAGA: Multi-Platform Self-Fusion of GUI Agents via Structured Action Distillation](https://arxiv.org/abs/2607.29320)
     - Hang Yan, Zhangxuan Gu, Beitong Zhou, Jiaxuan Chen, Runze Li, Yusong Hu, Shuheng Shen, Changhua Meng
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: XJTU, Ant Group, SJTU
     - 📅 Date: July 31, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop], [Mobile], [Web]
@@ -2755,7 +2755,7 @@ We welcome contributions from the community!
 
 - [OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](https://os-copilot.github.io/OSReward-Home/)
     - Qiushi Sun, Kanzhi Cheng, Yian Wang, Bowen Yang, Hang Yan, Liheng Chen, Fangzhi Xu, Zichen Ding, Nuo Chen, Jialin Cao, Xingdong Gong, Zehao Li, Kaiming Jin, Xinfeng Yuan, Zhoumianze Liu, Jingyang Gong, Zhangyue Yin, Jiahui Gao, Zhiyong Wu, Tianbao Xie, Jianbing Zhang, Ben Kao, Lingpeng Kong
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: HKU, NJU, Fudan, NUS, USTC, XJTU, Oxford
     - 📅 Date: July 30, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop], [Mobile], [Web]
@@ -2764,7 +2764,7 @@ We welcome contributions from the community!
 
 - [Qwen-UI-Agent Technical Report: Toward Next-Generation Real-World Centric Foundation GUI Agents](https://arxiv.org/abs/2607.28227)
     - Hanzhang Zhou, Panrong Tong, Xu Zhang, Quyu Kong, Chenglin Cai, Tianyu Xia, Gongjie Zhang, Jianan Zhang, Long Li, Long Chen, Lei Wang, Gaole Dai, Pengxiang Li, Liangyu Chen, Yue Wang, Steven Hoi
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Alibaba Group
     - 📅 Date: July 30, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop], [Mobile], [Web]
@@ -2773,7 +2773,7 @@ We welcome contributions from the community!
 
 - [OmegaUse-OfficeVal: Benchmarking LLM Agents on Long-Horizon Office-Suite Tasks with Economic Grounding](https://omegause-officeval.github.io)
     - Jingbo Zhou, Yusai Zhao, Qi Bao, Jingjia Cao, Zhenghai Chen, Chang Gao, Kaiqi Guo, Muxin Guo, Mingxuan Li, Xinjiang Lu, Yanru Ma, Yixiong Xiao, Zenghui Zhang, Le Zhang, Hua Wu
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Baidu Inc.
     - 📅 Date: July 29, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2782,7 +2782,7 @@ We welcome contributions from the community!
 
 - [Scaling GUI Agents with Visual State Transitions](https://arxiv.org/abs/2607.24112)
     - Xiangyan Liu, Kaixin Li, Haonan Wang, Biao Wu, Meng Fang, Longxu Dou, Chao Du, Michael Qizhe Shieh, Tianyu Pang
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: NUS, University of Technology Sydney, University of Liverpool, Sea AI Lab
     - 📅 Date: July 27, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop], [Mobile]
@@ -2791,7 +2791,7 @@ We welcome contributions from the community!
 
 - [SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents](https://arxiv.org/abs/2607.23263)
     - Yang Wan, Zhenhao Zhang, Jierui Wang, Linchao Zhu
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: ZJU, University of Rochester, Tencent
     - 📅 Date: July 25, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2800,7 +2800,7 @@ We welcome contributions from the community!
 
 - [StateAct: Program State, before Pixels, for Long-Horizon Computer-Use Agents](https://arxiv.org/abs/2607.22798)
     - Yan Yang, Xiangru Jian, Ziyang Luo, Zirui Zhao, Yutong Dai, Ziji Shi, Hanshu Yan, Jun Hao Liew, Silvio Savarese, Junnan Li
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Salesforce AI Research
     - 📅 Date: July 24, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2818,7 +2818,7 @@ We welcome contributions from the community!
 
 - [SEE: Structure-aware Exploring and Exploiting for Long-horizon GUI Agent Trajectory Synthesis](https://arxiv.org/abs/2607.18046)
     - Zhuohang Fan, Beichen Zhang, Yuanfa Li, Changqiao Wu, Wei Liu, Jian Luan, Weigang Zhang
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: HIT-Weihai, Qingdao Research Institute
     - 📅 Date: July 20, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2827,7 +2827,7 @@ We welcome contributions from the community!
 
 - [EvoGUI: An Evolution-Aware Benchmark for GUI State-Transition Understanding](https://arxiv.org/abs/2607.17050)
     - Yaohan Yang, Minglei Shi, Borui Zhang, Jie Zhou, Jiwen Lu
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Tsinghua
     - 📅 Date: July 19, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -2836,7 +2836,7 @@ We welcome contributions from the community!
 
 - [SeerGuard: A Safety Framework for Mobile GUI Agents via World Model Prediction](https://arxiv.org/abs/2607.15550)
     - Xue Yu, Bo Yuan, Pengshuai Yang, Kailin Zhao, Hong Hu, Junlan Feng
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Jiutian Research, China Mobile
     - 📅 Date: July 17, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2845,7 +2845,7 @@ We welcome contributions from the community!
 
 - [SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL](https://arxiv.org/abs/2607.11185)
     - Bowen Lv, Xiao Liu, Yanyu Ren, Hanyu Lai, Bohao Jing, Hanchen Zhang, Yanxiao Zhao, Shuntian Yao, Jie Tang, Yuxiao Dong
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Tsinghua, Zhipu
     - 📅 Date: July 13, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop], [Web]
@@ -2863,7 +2863,7 @@ We welcome contributions from the community!
 
 - [WebRetriever: A Large-Scale Comprehensive Benchmark for Efficient Web Agent Evaluation](https://arxiv.org/abs/2607.06118)
     - Wei Dong, Tianyu Fu, Zhe Yu, Hanning Wang, Anyang Su, Zhizhou Fang, Yuyang Chen, Shuo Wang, Minghui Wu, Ping Jiang, Zhen Lei, Chenxu Zhao
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Mininglamp Technology, CASIA, University of Chinese Academy of Sciences
     - 📅 Date: July 07, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -2890,7 +2890,7 @@ We welcome contributions from the community!
 
 - [Naive Visual Memory is Not Enough: A Failure-Mode Study of GUI Agents](https://arxiv.org/abs/2606.14106)
     - Seoyoung Choi, Minseok Ko, Hyunseok Lee, Kunwoong Kim, Woomin Song, Chanseok Jeon, Jinwoo Shin
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: SNU, POSTECH, KAIST, Pion Corporation
     - 📅 Date: June 12, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -2908,7 +2908,7 @@ We welcome contributions from the community!
 
 - [Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields](https://arxiv.org/abs/2606.11042)
     - Liya Zhu, Jingzhe Ding, Jian Zhang, Jianbo Xue, Shihao Liang, Ge Zhang, Yi Zhu, Duju Zeng, Xiang Gao, Qingshui Gu, Mailun Gao, Huimin Che, Yan Zhao, Peiheng Zhou, Haojun Wang, Chaobo Xian, Lili Le, Chi Wu, Yiwei Liu, Shengda Long, Jiale Yang, Fangzhi Xu, Sijin Wu, Haodong Duan, Chao He, Zhaojian Li, Minchao Wang, Huan Zhou, Jiani Hou, Chuqian Yu, Weiran Shi, Hongwan Gao, Jiamin Chen, Guanhong Chen, Tingqin Luo, Kaiyuan Zhang, Zhixin Yao, Qing Hua, Yuhao Jiang, Jin Chen, Pu Chen, Zhenyu Hu, Xingyu Li, Zhengxuan Jiang, Meng Cao, Tianfeng Long, Haozhe Wang, Mingzhang Wang, Yichen Zhang, Yiming Dai, Chenchen Zhang, Jiaying Wang, Xinying Liu, Xingzu Liu, Lingling Zhang, Xinjie Chen, Yujia Qin, Wangchunshu Zhou, Zhiyong Wu, Yang Liu, Jiaheng Liu, Lei Zhang, Shen Yan, Wenhao Huang, Zaiyuan Wang, Xiaolong Chang
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: ByteDance Seed, M-A-P, Humanlaya, TokenWave.AI
     - 📅 Date: June 09, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Desktop]
@@ -2953,7 +2953,7 @@ We welcome contributions from the community!
 
 - [Context-Aware Workflow Decomposition for Automated Mobile UI Annotation Using Multimodal Large Language Models](https://arxiv.org/abs/2606.02208)
     - Athar Parvez, Muhammad Jawad Mufti, Muqaddas Gull, Omar Hammad
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: King Fahd University of Petroleum and Minerals
     - 📅 Date: June 01, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2980,7 +2980,7 @@ We welcome contributions from the community!
 
 - [UI-KOBE: Knowledge-Oriented Behavior Exploration for Lightweight Graph-Guided GUI Agents](https://arxiv.org/abs/2605.29534)
     - Yuxiang Chai, Han Xiao, Xinyu Fu, Jinpeng Chen, Rui Liu, Hongsheng Li
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: CUHK MMLab, Huawei Research, Shenzhen Loop Area Institute, CPII under InnoHK
     - 📅 Date: May 28, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -2989,7 +2989,7 @@ We welcome contributions from the community!
 
 - [GUI Agents for Continual Game Generation](https://arxiv.org/abs/2605.28258)
     - Yixu Huang, Bo Li, Na Li, Zhe Wang, Kaijie Chen, Haonan Ge, Qingyi Si, Yuanzhe Shen, Ruihan Yang, Guangjing Wang, Hongcheng Guo
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Fudan, Xiaohongshu, Tongji University, UC Santa Barbara, JD.com
     - 📅 Date: May 27, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -3034,7 +3034,7 @@ We welcome contributions from the community!
 
 - [MementoGUI: Learning Agentic Multimodal Memory Control for Long-Horizon GUI Agents](https://arxiv.org/abs/2605.18652)
     - Ziyun Zeng, Hang Hua, Bocheng Zou, Mu Cai, Rogerio Feris, Jiebo Luo
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: University of Rochester, MIT-IBM Watson AI Lab, University of Wisconsin-Madison
     - 📅 Date: May 18, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3043,7 +3043,7 @@ We welcome contributions from the community!
 
 - [SE-GA: Memory-Augmented Self-Evolution for GUI Agents](https://arxiv.org/abs/2605.16883)
     - Shilong Jin, Lanjun Wang, Zhuosheng Zhang
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Tianjin University, SJTU
     - 📅 Date: May 16, 2026
     - 📑 Publisher: ICML 2026
     - 💻 Env: [Mobile]
@@ -3052,7 +3052,7 @@ We welcome contributions from the community!
 
 - [Video2GUI: Synthesizing Large-Scale Interaction Trajectories for Generalized GUI Agent Pretraining](https://arxiv.org/abs/2605.14747)
     - Weimin Xiong, Shuhao Gu, Bowen Ye, Zihao Yue, Lei Li, Feifan Song, Sujian Li, Hao Tian
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: PKU, Xiaomi, Renmin University of China, HKU
     - 📅 Date: May 14, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3061,7 +3061,7 @@ We welcome contributions from the community!
 
 - [Executable Agentic Memory for GUI Agent](https://arxiv.org/abs/2605.12294)
     - Zerui Qin, Sheng Yue, Xingyuan Hua, Yongjian Fu, Ju Ren
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Tsinghua, Sun Yat-sen University
     - 📅 Date: May 12, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3079,7 +3079,7 @@ We welcome contributions from the community!
 
 - [LiteGUI: Distilling Compact GUI Agents with Reinforcement Learning](https://arxiv.org/abs/2605.07505)
     - Yubin Wu, Zicheng Cai, Liping Ning, Hua Wang, Zhi Chen, Yaohua Tang, Hao Chen
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Moore Threads AI
     - 📅 Date: May 08, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3124,7 +3124,7 @@ We welcome contributions from the community!
 
 - [Step-level Optimization for Efficient Computer-use Agents](https://arxiv.org/abs/2604.27151)
     - Jinbiao Wei, Kangqi Ni, Yilun Zhao, Guo Gan, Arman Cohan
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Yale University, UNC
     - 📅 Date: April 29, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3169,7 +3169,7 @@ We welcome contributions from the community!
 
 - [Human-Guided Harm Recovery for Computer Use Agents](https://arxiv.org/abs/2604.18847)
     - Christy Li, Sky CH-Wang, Andi Peng, Andreea Bobu
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: MIT, Abridge, humans&
     - 📅 Date: April 20, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3223,7 +3223,7 @@ We welcome contributions from the community!
 
 - [WebForge: Breaking the Realism-Reproducibility-Scalability Trilemma in Browser Agent Benchmark](https://arxiv.org/abs/2604.10988)
     - Peng Yuan, Yuyang Yin, Yuxuan Cai, Zheng Wei
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Tencent, Tsinghua
     - 📅 Date: April 13, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Web]
@@ -3331,7 +3331,7 @@ We welcome contributions from the community!
 
 - [Android Coach: Improve Online Agentic Training Efficiency with Single State Multiple Actions](https://arxiv.org/abs/2604.07277)
     - Guo Gan, Yuxuan Ding, Cong Chen, Yuwei Ren, Yin Huang, Hong Zhou
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: ZJU, Qualcomm AI Research
     - 📅 Date: April 08, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [Mobile]
@@ -3358,7 +3358,7 @@ We welcome contributions from the community!
 
 - [Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction](https://arxiv.org/abs/2604.05477)
     - Yuzhe Zhang, Xianwei Xue, Xingyong Wu, Mengke Chen, Chen Liu, Xinran He, Run Shao, Feiran Liu, Huanmin Xu, Qiutong Pan, Haiwei Wang
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Beijing University of Technology, Baidu Inc.
     - 📅 Date: April 07, 2026
     - 📑 Publisher: ACL 2026
     - 💻 Env: [Mobile]
@@ -3394,7 +3394,7 @@ We welcome contributions from the community!
 
 - [GUIDE: Interpretable GUI Agent Evaluation via Hierarchical Diagnosis](https://arxiv.org/abs/2604.04399)
     - Yuwen Zhai, Runze Li, Liang Wang, Nian Shi, Liwu Xu, Wei Zhang, Ran Lin, Bo Xu, Benlei Cui
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Alibaba Group, East China Normal University, Shanghai Innovation Institute
     - 📅 Date: April 06, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]
@@ -3421,7 +3421,7 @@ We welcome contributions from the community!
 
 - [AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents](https://arxiv.org/abs/2604.02947)
     - Yunhao Feng, Yifan Ding, Yingshui Tan, Xingjun Ma, Yige Li, Yutao Wu, Yifeng Gao, Kun Zhai, Yanming Guo
-    - 🏛️ Institutions: Unknown
+    - 🏛️ Institutions: Alibaba Group, Fudan, Hunan Institute of Advanced Technology, Deakin University, Singapore Management University, Shanghai Innovation Institute
     - 📅 Date: April 03, 2026
     - 📑 Publisher: arXiv
     - 💻 Env: [General GUI]

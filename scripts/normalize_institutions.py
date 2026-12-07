@@ -60,6 +60,10 @@ CANONICAL_MAP: list[tuple[str, str]] = [
     (r"^National University of Singapore$", "NUS"),
     (r"^Nanyang Technological University$", "NTU"),
     (r"^Seoul National University$", "SNU"),
+    (r"^Korea Advanced Institute of Science and Technology$", "KAIST"),
+    (r"^Pohang University of Science and Technology$", "POSTECH"),
+    (r"^Purdue University,?\s*West Lafayette$", "Purdue University"),
+    (r"^UTS$", "University of Technology Sydney"),
 
     # UC system
     (r"^University of California,?\s*Berkeley$", "UC Berkeley"),
@@ -170,6 +174,10 @@ CANONICAL_MAP: list[tuple[str, str]] = [
     (r"^Google Inc\.$", "Google"),
     (r"^Salesforce Research$", "Salesforce AI Research"),
     (r"^DeepMind$", "Google DeepMind"),
+    (r"^Mininglamp$", "Mininglamp Technology"),
+
+    # Chinese Academy of Sciences institutes
+    (r"^Institute of Automation,?\s*Chinese Academy of Sciences$", "CASIA"),
 
     # Xiaomi
     (r"^Xiaomi Inc\.?$", "Xiaomi"),
