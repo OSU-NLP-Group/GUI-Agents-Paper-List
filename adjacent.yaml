@@ -1,5 +1,222 @@
 # adjacent.yaml — non-canonical entries useful as supporting context.
 
+- title: 'A2SI: Designing Agent-to-Software Interfaces'
+  link: https://arxiv.org/abs/2612.14773
+  authors:
+  - FeiYu Wu
+  - Xu Zheng
+  - YiMing Dai
+  - Zhuocheng Wang
+  - Hui Li
+  institutions:
+  - Xidian University
+  date: '2026-12-09'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - A2SI
+  - software interface
+  - contract runtime
+  - TheAgentCompany
+  tldr: |-
+    Proposes A2SI, an agent-to-software interface contract and unified runtime providing typed operations, attributed readback, risk tiers, and live-session bindings across six applications. Outperforms raw scripting on TheAgentCompany while matching LibreOffice GUI agents and eliminating duplicate writes under faults.
+  arxiv_id: '2612.14773'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.14773
+  bibtex_confirmed: false
+  relation: Adjacent agent-to-software interface protocol evaluated alongside and compared against desktop GUI agents on TheAgentCompany.
+  bibtex: |-
+    @misc{wu2026a2si,
+      title = {A2SI: Designing Agent-to-Software Interfaces},
+      author = {FeiYu Wu and Xu Zheng and YiMing Dai and Zhuocheng Wang and Hui Li},
+      year = {2026},
+      eprint = {2612.14773},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.14773}
+    }
+- title: 'The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)'
+  link: https://arxiv.org/abs/2612.14107
+  authors:
+  - Aichun Huang
+  - Xiang Li
+  - Kaiwen Shen
+  - Haixin Duan
+  - Zheli Liu
+  institutions:
+  - Nankai University
+  - Tsinghua
+  date: '2026-12-09'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - AaOS
+  - agent security
+  - OS kernel
+  - sandboxing
+  - prompt injection
+  tldr: |-
+    Presents AaOS, a Linux-based OS kernel running LLM agents in ring 3 beneath a deterministic root reference monitor enforcing process mediation, transactional outboxes for irreversible effects, shrinking capabilities, and taint gates. Blocks all evaluated attacks on AgentDojo and custom suites where unprotected agents and Claude Code fail.
+  arxiv_id: '2612.14107'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.14107
+  bibtex_confirmed: false
+  relation: Adjacent OS-level security and transactional sandboxing infrastructure directly relevant to safe computer-use
+    and desktop agent runtimes.
+  bibtex: |-
+    @misc{huang2026the,
+      title = {The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)},
+      author = {Aichun Huang and Xiang Li and Kaiwen Shen and Haixin Duan and Zheli Liu},
+      year = {2026},
+      eprint = {2612.14107},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.14107}
+    }
+- title: 'OfficeRL: Training Office-Editing Agents via Verified Task Synthesis'
+  link: https://arxiv.org/abs/2612.13448
+  authors:
+  - Mingxuan Li
+  - Jingbo Zhou
+  - Le Zhang
+  - Dejing Dou
+  - Hua Wu
+  institutions:
+  - Fudan
+  - Baidu
+  - BEDI Cloud
+  date: '2026-12-08'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - OfficeRL
+  - reinforcement learning
+  - office editing
+  - verifiable reward
+  tldr: |-
+    Presents OfficeRL, an RL environment encoding 675 executable OOXML verification rules across Word, Excel, and PowerPoint to train document-editing agents. OfficeRL-9B outperforms Qwen3.5-35B-A3B across SpreadsheetBench Verified (+18.8 points over base), PPT-Eval (+20.0 points), WordEval, and OmegaUse-OfficeVal.
+  arxiv_id: '2612.13448'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.13448
+    code: https://github.com/baidu-frontier-research/OfficeRL
+  bibtex_confirmed: false
+  relation: Adjacent to desktop GUI agents because it trains verifiable Office-editing agents over OOXML files rather than
+    interactive GUI control.
+  bibtex: |-
+    @misc{li2026officerl,
+      title = {OfficeRL: Training Office-Editing Agents via Verified Task Synthesis},
+      author = {Mingxuan Li and Jingbo Zhou and Le Zhang and Dejing Dou and Hua Wu},
+      year = {2026},
+      eprint = {2612.13448},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.13448}
+    }
+- title: 'UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions'
+  link: https://arxiv.org/abs/2612.03171
+  authors:
+  - Satoshi Hiai
+  - Ryo Fujii
+  - Yosuke Kishinami
+  - Makoto Morishita
+  institutions:
+  - Future Corporation
+  date: '2026-12-02'
+  publisher: Findings of EACL 2027
+  envs: []
+  keywords:
+  - UI-Redline-bench
+  - benchmark
+  - UI code generation
+  - visual annotation
+  tldr: |-
+    Introduces UI-Redline-bench, a benchmark evaluating VLMs on modifying web UI code from human-drawn visual redline annotations on screenshots. Shows major VLMs struggle to resolve spatially distant visual references such as annotated arrows.
+  arxiv_id: '2612.03171'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.03171
+    dataset: https://huggingface.co/datasets/future-architect/UI-Redline-bench
+  bibtex_confirmed: false
+  relation: Adjacent because it benchmarks visual-annotation-driven web UI code editing rather than autonomous GUI agent interaction.
+  bibtex: |-
+    @inproceedings{hiai2026uiredlinebench,
+      title = {UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions},
+      author = {Satoshi Hiai and Ryo Fujii and Yosuke Kishinami and Makoto Morishita},
+      year = {2026},
+      booktitle = {Findings of EACL 2027},
+      eprint = {2612.03171},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.03171}
+    }
+- title: Agent-Targeted Cloaking on the Web
+  link: https://arxiv.org/abs/2611.38549
+  authors:
+  - Mu Chen
+  - Zhimei Chen
+  - Fakhri Karray
+  institutions:
+  - MBZUAI
+  - Independent Researcher
+  date: '2026-11-28'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - Parallax
+  - cloaking
+  - web security
+  - bot defense
+  tldr: |-
+    Introduces Parallax, a differential measurement framework comparing pages served to declared AI web agents versus identical real browsers. Finds roughly one in five sites refuses declared AI agents without published policies, altering answers returned to users, while verified fetchers bypass most refusals.
+  arxiv_id: '2611.38549'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.38549
+  bibtex_confirmed: false
+  relation: Adjacent web-ecosystem security study measuring website cloaking and access differentiation targeting AI web agents.
+  bibtex: |-
+    @misc{chen2026agenttargeted,
+      title = {Agent-Targeted Cloaking on the Web},
+      author = {Mu Chen and Zhimei Chen and Fakhri Karray},
+      year = {2026},
+      eprint = {2611.38549},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.38549}
+    }
+- title: 'AVERT: Anomalous Value Erasure with Response Testing against Visual Prompt Injection'
+  link: https://arxiv.org/abs/2611.33532
+  authors:
+  - Newt Hue-Nam K. Nguyen
+  - Jui-Yu Ho
+  - Wei-Han Chen
+  - Pin-Yen Ting
+  - Yangqiu Song
+  - Shang-Tse Chen
+  - Jun-Cheng Chen
+  institutions:
+  - University of British Columbia
+  - NYU
+  - HKUST
+  - National Taiwan University
+  - Academia Sinica
+  date: '2026-11-24'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - AVERT
+  - visual prompt injection
+  - VLM security
+  - defense
+  tldr: |-
+    Proposes AVERT, a defense against visual prompt injection that projects out anomalous attention-head value subspaces only when response likelihood depends on them. Cuts white-box attack success across four VLMs from 86%–90% to at most 0.6% while retaining at least 96% benign utility.
+  arxiv_id: '2611.33532'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.33532
+  bibtex_confirmed: false
+  relation: Adjacent general VLM visual prompt injection defense applicable to multimodal GUI and web agent backbones.
+  bibtex: |-
+    @misc{nguyen2026avert,
+      title = {AVERT: Anomalous Value Erasure with Response Testing against Visual Prompt Injection},
+      author = {Newt Hue-Nam K. Nguyen and Jui-Yu Ho and Wei-Han Chen and Pin-Yen Ting and Yangqiu Song and Shang-Tse Chen and Jun-Cheng Chen},
+      year = {2026},
+      eprint = {2611.33532},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.33532}
+    }
 - title: 'FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design'
   link: https://arxiv.org/abs/2611.32321
   authors:

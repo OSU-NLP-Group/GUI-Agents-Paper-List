@@ -2,6 +2,1211 @@
 # Edit this file to add or correct papers. `bibtex` is auto-generated;
 # set `bibtex_confirmed: true` after verifying against the official source.
 
+- title: Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter
+  link: https://arxiv.org/abs/2612.16433
+  authors:
+  - Jiaxuan Luo
+  - Xiangxi Shi
+  - Yingxin Jia
+  - Wenqi Zheng
+  - Yuanyuan Tan
+  - Fiona Gu
+  institutions:
+  - JHU
+  - Oregon State University
+  - UW-Madison
+  - Syracuse University
+  - Georgia Tech
+  - Apple
+  date: '2026-12-10'
+  publisher: arXiv
+  envs:
+  - General GUI
+  - Mobile
+  keywords:
+  - benchmark
+  - pixel memory
+  - screenshot memory
+  - OCR
+  - empirical study
+  tldr: |-
+    Audits 5,152 tasks across 14 public GUI benchmarks and finds they almost never test true pixel memory for unrecoverable off-screen visual items. On a paired suite of dense screens and live Android emulator tasks, retrieved screenshots substantially outperform OCR and task-blind captions by roughly 20 points when subtle visual details matter.
+  arxiv_id: '2612.16433'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.16433
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{luo2026screenshot,
+      title = {Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter},
+      author = {Jiaxuan Luo and Xiangxi Shi and Yingxin Jia and Wenqi Zheng and Yuanyuan Tan and Fiona Gu},
+      year = {2026},
+      eprint = {2612.16433},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.16433}
+    }
+- title: 'SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents'
+  link: https://arxiv.org/abs/2612.14921
+  authors:
+  - Chenxu Zhao
+  - Zijun Wang
+  - Yu Liu
+  - Jianbo Yu
+  - Tianyu Wang
+  - Xiaobo Li
+  institutions:
+  - Fudan
+  - ByteDance
+  date: '2026-12-09'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - SG-GRPO
+  - reinforcement learning
+  - GRPO
+  - spatial prefix
+  tldr: |-
+    Proposes SG-GRPO, a spatially guided group-relative policy optimization method for GUI agents that uses target bounding boxes as short verifiable spatial prefixes to allocate completion budgets across diverse candidates and penalize redundant failures. Achieves 79.2% exact match on AndroidControl-High and 76.2% on GUI-Odyssey.
+  arxiv_id: '2612.14921'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.14921
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhao2026sggrpo,
+      title = {SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents},
+      author = {Chenxu Zhao and Zijun Wang and Yu Liu and Jianbo Yu and Tianyu Wang and Xiaobo Li},
+      year = {2026},
+      eprint = {2612.14921},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.14921}
+    }
+- title: Safety Gates for Vision Language Agents That Act on Screenshots
+  link: https://arxiv.org/abs/2612.14401
+  authors:
+  - Orkhan Javadli
+  - Anni Zimina
+  - Javad Javadov
+  institutions:
+  - MIT
+  - Stanford
+  - Smartnation
+  date: '2026-12-09'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - safety gate
+  - risk control
+  - visual grounding
+  - verifier
+  - ScreenSpot-v2
+  tldr: |-
+    Studies a calibrated two-stage visual safety gate for screenshot-acting agents that resolves clear clicks with a fast crop encoder, defers borderline clicks to a visual verifier, and selects thresholds via Learn-then-Test. Enforces executed misclick risk bounds on ScreenSpot-v2 while skipping most verifier calls, though dense web pages and pop-ups challenge shift robustness.
+  arxiv_id: '2612.14401'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.14401
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{javadli2026safety,
+      title = {Safety Gates for Vision Language Agents That Act on Screenshots},
+      author = {Orkhan Javadli and Anni Zimina and Javad Javadov},
+      year = {2026},
+      eprint = {2612.14401},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.14401}
+    }
+- title: 'What You Type Is What Leaks: Privacy in Federated Training of GUI Agents'
+  link: https://arxiv.org/abs/2612.15112
+  authors:
+  - Qijia Chen
+  - Tianjian Hao
+  - Yuanbing Ouyang
+  - Pritom Kumar Das
+  - Pan Hui
+  - Giulio Jacucci
+  institutions:
+  - University of Helsinki
+  - University of Toronto
+  - Xidian University
+  - HKUST
+  - HKUST(GZ)
+  date: '2026-12-09'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - privacy
+  - federated learning
+  - memorization
+  - data leakage
+  tldr: |-
+    Investigates privacy leakage in federated training of GUI agents across 9 to 99 clients and 83 real users' logs, finding that models memorize what users type rather than what appears on screen. Excluding client-identified unlikely typed tokens from the training loss eliminates planted secret memorization without degrading step success.
+  arxiv_id: '2612.15112'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.15112
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{chen2026what,
+      title = {What You Type Is What Leaks: Privacy in Federated Training of GUI Agents},
+      author = {Qijia Chen and Tianjian Hao and Yuanbing Ouyang and Pritom Kumar Das and Pan Hui and Giulio Jacucci},
+      year = {2026},
+      eprint = {2612.15112},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.15112}
+    }
+- title: 'What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security'
+  link: https://arxiv.org/abs/2612.15715
+  authors:
+  - Hyejun Jeong
+  - Peter Snyder
+  - Yan Zhu
+  - Hamed Haddadi
+  - Ali Shahin Shamsabadi
+  institutions:
+  - UMass Amherst
+  - Brave Software
+  date: '2026-12-09'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - ProvDOM
+  - security
+  - DOM provenance
+  - prompt injection
+  - WebArena
+  tldr: |-
+    Defines In-Page State Forgery against browser agents and introduces ProvDOM, which instruments the browser runtime to track per-element script-origin provenance and filters task-irrelevant page content. On WebArena-Verified shopping attacks, ProvDOM cuts attack success from 72.7%–96.4% down to at most 10.5% while preserving 79.2% benign success.
+  arxiv_id: '2612.15715'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.15715
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{jeong2026what,
+      title = {What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security},
+      author = {Hyejun Jeong and Peter Snyder and Yan Zhu and Hamed Haddadi and Ali Shahin Shamsabadi},
+      year = {2026},
+      eprint = {2612.15715},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.15715}
+    }
+- title: Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents
+  link: https://arxiv.org/abs/2612.14957
+  authors:
+  - Rana Muhammad Ahmed
+  - Yusra Sheikh
+  - Farman Ali
+  institutions:
+  - Bahria University
+  date: '2026-12-09'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - evaluation
+  - efficiency
+  - accessibility
+  - human reference
+  tldr: |-
+    Re-analyzes computer-use agent runs of Claude and Qwen on 47 accessibility benchmark tasks against sighted and blind or low-vision human duration references. Shows that human-normalized efficiency margins and model rankings shift substantially depending on the human reference group and retrospective time deadlines, and proposes a reporting workflow.
+  arxiv_id: '2612.14957'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.14957
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{ahmed2026whose,
+      title = {Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents},
+      author = {Rana Muhammad Ahmed and Yusra Sheikh and Farman Ali},
+      year = {2026},
+      eprint = {2612.14957},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.14957}
+    }
+- title: 'IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models'
+  link: https://arxiv.org/abs/2612.13160
+  authors:
+  - Yirui Zhan
+  - Ji Deng
+  - Jun Gao
+  institutions:
+  - PKU
+  date: '2026-12-08'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - IntentSum
+  - intent summarization
+  - OCR
+  - trajectory understanding
+  - efficiency
+  tldr: |-
+    Introduces IntentSum, an offline pipeline combining action-guided OCR differencing with a 247M-parameter FLAN-T5-base model to summarize user intent from GUI interaction trajectories. Achieves a 4.1% relative BiFact F1 gain over larger baselines while running 2.5x faster than a 7B multimodal baseline.
+  arxiv_id: '2612.13160'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.13160
+    code: https://github.com/marlcplhra/IntentSum
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhan2026intentsum,
+      title = {IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models},
+      author = {Yirui Zhan and Ji Deng and Jun Gao},
+      year = {2026},
+      eprint = {2612.13160},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.13160}
+    }
+- title: 'WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents'
+  link: https://arxiv.org/abs/2612.13085
+  authors:
+  - Maosheng Qin
+  - Xinyu Hu
+  - Jinglei Chen
+  - Jiexiang Wang
+  - Sheng Guo
+  - Haobo Wang
+  institutions:
+  - ZJU
+  - Ant Group
+  date: '2026-12-08'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - WebLinker
+  - trajectory synthesis
+  - state-transition graph
+  - data synthesis
+  tldr: |-
+    Proposes WebLinker, a trajectory synthesis framework that discovers a website's skeletal state-transition graph, densifies it via trial-and-error exploration, and samples long-horizon trajectories with a semantic walker. Deriving instructions from observed interactions reduces task hallucination and improves agent performance on WebArena and Mind2Web.
+  arxiv_id: '2612.13085'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.13085
+    code: https://github.com/QMMMS/WebLinker
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{qin2026weblinker,
+      title = {WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents},
+      author = {Maosheng Qin and Xinyu Hu and Jinglei Chen and Jiexiang Wang and Sheng Guo and Haobo Wang},
+      year = {2026},
+      eprint = {2612.13085},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.13085}
+    }
+- title: Action Decision Models for Computer Use
+  link: https://arxiv.org/abs/2612.11711
+  authors:
+  - Zixian Ma
+  - Piotr Teterwak
+  - David An
+  - Jiayuan Yan
+  - Qijia He
+  - Xunmei Liu
+  - Arijit Ray
+  - Shaoxuan Li
+  - Linxin Song
+  - Bryan A. Plummer
+  - Kate Saenko
+  - Zihan Wang
+  - Zhongzheng Ren
+  - Ranjay Krishna
+  institutions:
+  - University of Washington
+  - Boston University
+  - USC
+  - 2077AI
+  - Allen Institute for AI
+  - UNC
+  date: '2026-12-07'
+  publisher: arXiv
+  envs:
+  - Desktop
+  - Web
+  keywords:
+  - ADM
+  - model
+  - preference learning
+  - test-time scaling
+  - OSWorld
+  - Online-Mind2Web
+  tldr: |-
+    Introduces Action Decision Models (ADMs), which distill privileged lookahead action preferences into students for both test-time scaling and policy training. ADMs boost web task success by over 5% (up to ~10% on WebVoyager), reach 60.1% on OSWorld-Verified with Qwen3.5-9B, and improve Online-Mind2Web online RL by up to 8%.
+  arxiv_id: '2612.11711'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.11711
+    homepage: https://raivnlab.github.io/action-decision-models
+    code: https://github.com/RAIVNLab/action-decision-models
+    dataset: https://huggingface.co/collections/zixianma/action-decision-models
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{ma2026action,
+      title = {Action Decision Models for Computer Use},
+      author = {Zixian Ma and Piotr Teterwak and David An and Jiayuan Yan and Qijia He and Xunmei Liu and Arijit Ray and Shaoxuan Li and Linxin Song and Bryan A. Plummer and Kate Saenko and Zihan Wang and Zhongzheng Ren and Ranjay Krishna},
+      year = {2026},
+      eprint = {2612.11711},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.11711}
+    }
+- title: 'ClickWise: From Target Presence to Actionability in GUI Grounding'
+  link: https://arxiv.org/abs/2612.11116
+  authors:
+  - Yoonsik Park
+  - Doohyuk Jang
+  - Hyun Ryu
+  - Eunho Yang
+  - Joonhyung Park
+  institutions:
+  - KAIST
+  - Kyung Hee University
+  date: '2026-12-07'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - ClickWise
+  - benchmark
+  - dataset
+  - visual grounding
+  - actionability
+  - refusal
+  tldr: |-
+    Presents ClickWise, a 3,473-pair benchmark across 97 real applications evaluating whether grounding models refuse or recover when targets are missing, blocked by dialogs, or disabled. Across 15 models, specialized grounders refuse at most 2% of blocked or disabled targets, while training-free Ground-then-Judge lifts mean click-refusal score from 56.1 to 75.7.
+  arxiv_id: '2612.11116'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.11116
+    homepage: https://yoonsik-park.github.io/clickwise
+    code: https://github.com/yoonsik-park/clickwise
+    dataset: https://huggingface.co/datasets/yoonsik-park/clickwise
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{park2026clickwise,
+      title = {ClickWise: From Target Presence to Actionability in GUI Grounding},
+      author = {Yoonsik Park and Doohyuk Jang and Hyun Ryu and Eunho Yang and Joonhyung Park},
+      year = {2026},
+      eprint = {2612.11116},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.11116}
+    }
+- title: 'Deixis: Here, There, Nowhere. Small Multilingual Vision-Language Models That Point, Box, Drag, and Refuse'
+  link: https://deixisai.com/research
+  authors:
+  - Mert Kaya
+  - Berk Demirci
+  institutions:
+  - Eschatia Labs
+  - TED University
+  date: '2026-12-07'
+  publisher: Preprint
+  envs:
+  - General GUI
+  keywords:
+  - Deixis
+  - DeixisBench
+  - model
+  - benchmark
+  - visual grounding
+  - refusal
+  - multilingual
+  tldr: |-
+    Introduces Deixis-0.8B and Deixis-4B (fine-tuned from Holo-3.1) and the multilingual DeixisBench benchmark evaluating GUI grounding across click, box, drag, and absent-target refusal in six languages. With the refusal prompt on DeixisBench, Deixis-4B refuses 70.6% of absent targets (vs. 6.7% for Holo-3.1-4B), reaches 46.0% box IoU50 (vs. 13.7%), and completes 37.0% of drags (vs. 12.7%).
+  sources:
+    homepage: https://deixisai.com
+    code: https://github.com/EschatiaLabs/Deixis
+    dataset: https://huggingface.co/datasets/eschatialabs/DeixisBench
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{kaya2026deixis,
+      title = {Deixis: Here, There, Nowhere. Small Multilingual Vision-Language Models That Point, Box, Drag, and Refuse},
+      author = {Mert Kaya and Berk Demirci},
+      year = {2026},
+      url = {https://deixisai.com/research}
+    }
+- title: 'When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift'
+  link: https://arxiv.org/abs/2612.11614
+  authors:
+  - Jinmyeong An
+  - Solee Im
+  - Seonjeong Hwang
+  institutions:
+  - Samsung
+  - KT
+  - Independent Researcher
+  date: '2026-12-07'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - WebArena-Drift
+  - MemoryRepair
+  - benchmark
+  - memory
+  - environment drift
+  tldr: |-
+    Introduces WebArena-Drift to measure how UI and workflow changes stale externalized trajectory memories, and proposes MemoryRepair to selectively re-explore and update memories implicated in failures. Roughly a quarter of pre-drift memories become stale after drift, and targeted repair recovers post-drift task success.
+  arxiv_id: '2612.11614'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.11614
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{an2026when,
+      title = {When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift},
+      author = {Jinmyeong An and Solee Im and Seonjeong Hwang},
+      year = {2026},
+      eprint = {2612.11614},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.11614}
+    }
+- title: 'When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents'
+  link: https://arxiv.org/abs/2612.12163
+  authors:
+  - Kejing Xia
+  - Zhenbang Du
+  - Shenglong Yao
+  - Lucheng Fu
+  - Hui Shen
+  - Xutao Ma
+  - Lixuan Wei
+  - Mingzhe Li
+  - Xiangchi Yuan
+  - Dachuan Shi
+  - Qirui Jin
+  - B. Aditya Prakash
+  - Wenke Lee
+  - Renqian Luo
+  institutions:
+  - Unknown
+  date: '2026-12-07'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - LookAgain-CUA
+  - BoundaryTrace
+  - action chunking
+  - efficiency
+  - reinforcement learning
+  - OSWorld
+  tldr: |-
+    Formulates deciding when a computer-use agent should re-observe the screen as learning observation boundaries, introducing BoundaryTrace for multi-operation chunk supervision and cost-aware RL refinement. On OSWorld, LookAgain-CUA raises strict task success from 48.2% to 55.0% while cutting model calls by 31% and inference cost by 46%.
+  arxiv_id: '2612.12163'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.12163
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{xia2026when,
+      title = {When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents},
+      author = {Kejing Xia and Zhenbang Du and Shenglong Yao and Lucheng Fu and Hui Shen and Xutao Ma and Lixuan Wei and Mingzhe Li and Xiangchi Yuan and Dachuan Shi and Qirui Jin and B. Aditya Prakash and Wenke Lee and Renqian Luo},
+      year = {2026},
+      eprint = {2612.12163},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.12163}
+    }
+- title: 'ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts'
+  link: https://arxiv.org/abs/2612.08779
+  authors:
+  - Bo Yang
+  - Jingzhou Zhu
+  - Yuheng Jin
+  - Ji Zhang
+  - Rong Fan
+  - Fengyuan Xu
+  - Sheng Zhong
+  institutions:
+  - NJU
+  - Meituan
+  date: '2026-12-05'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - ConfAuto
+  - security
+  - confidential computing
+  - Arm CCA
+  - on-device
+  tldr: |-
+    Presents ConfAuto, a confidential-computing system built on Arm CCA Realms that protects unmodified Android GUI applications and on-device agent inference from compromised mobile hosts. Enforces firmware-validated PCIe device isolation with modest runtime overhead on QEMU and Raspberry Pi 5 prototypes.
+  arxiv_id: '2612.08779'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.08779
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{yang2026confauto,
+      title = {ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts},
+      author = {Bo Yang and Jingzhou Zhu and Yuheng Jin and Ji Zhang and Rong Fan and Fengyuan Xu and Sheng Zhong},
+      year = {2026},
+      eprint = {2612.08779},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.08779}
+    }
+- title: 'DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym'
+  link: https://arxiv.org/abs/2612.08483
+  authors:
+  - Bhavani Kalisetty
+  - Arjun Chintapalli
+  institutions:
+  - Retriever AI
+  date: '2026-12-05'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - DeepWork
+  - benchmark
+  - RL gym
+  - enterprise
+  - reinforcement learning
+  tldr: |-
+    Introduces DeepWork, a 306-task live headless-Chrome benchmark and copy-on-write forkable RL gym across ten coupled enterprise applications and four difficulty tiers graded deterministically via browser and file UIs. Frontier Pass@1 drops from 94.4% (L1) to 0.0% (L4), while single-GPU RL on Qwen3.5-9B beats 44x larger Qwen3.5-397B on L2.
+  arxiv_id: '2612.08483'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.08483
+    homepage: https://rtrvr.ai/deepwork
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{kalisetty2026deepwork,
+      title = {DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym},
+      author = {Bhavani Kalisetty and Arjun Chintapalli},
+      year = {2026},
+      eprint = {2612.08483},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.08483}
+    }
+- title: 'GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation'
+  link: https://arxiv.org/abs/2612.08556
+  authors:
+  - Zhenxu Zhu
+  - Jiecheng Jiang
+  - Yanwen Xia
+  institutions:
+  - NUS
+  - AutoRatio Lab
+  date: '2026-12-05'
+  publisher: arXiv
+  envs:
+  - Desktop
+  - Web
+  keywords:
+  - GUI-Geass
+  - framework
+  - region of interest
+  - efficiency
+  - token reduction
+  - OSWorld
+  tldr: |-
+    Proposes GUI-Geass, a model-agnostic observation harness that feeds each model call a low-resolution full screen paired with learned high-resolution region-of-interest crops. On OSWorld-Verified and WebArena-Verified, it cuts visual tokens by 40% and task cost by 39% while lowering success rate by only 1.1 points.
+  arxiv_id: '2612.08556'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.08556
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhu2026guigeass,
+      title = {GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation},
+      author = {Zhenxu Zhu and Jiecheng Jiang and Yanwen Xia},
+      year = {2026},
+      eprint = {2612.08556},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.08556}
+    }
+- title: 'Vigil: Automating Symbolic Verification for Mobile GUI Agents'
+  link: https://arxiv.org/abs/2612.08860
+  authors:
+  - Luca Jiang-Tao Yu
+  - Daqian Ding
+  - Zhixiong Niu
+  - Yiming Qiu
+  - Chenshu Wu
+  institutions:
+  - HKU
+  - MSR
+  date: '2026-12-05'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - Vigil
+  - symbolic verification
+  - guardrail
+  - safety
+  - EFSM
+  tldr: |-
+    Introduces Vigil, an automated symbolic verifier for mobile GUI agents that lifts offline app traces into an extended finite-state machine and compiles evidence-grounded guardrails into executable clauses. Across 24 apps, Vigil raises benign success by over 12 points and non-benign safety by over 30 points at 3.3 ms per check.
+  arxiv_id: '2612.08860'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.08860
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{yu2026vigil,
+      title = {Vigil: Automating Symbolic Verification for Mobile GUI Agents},
+      author = {Luca Jiang-Tao Yu and Daqian Ding and Zhixiong Niu and Yiming Qiu and Chenshu Wu},
+      year = {2026},
+      eprint = {2612.08860},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.08860}
+    }
+- title: 'AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories'
+  link: https://arxiv.org/abs/2612.06724
+  authors:
+  - Xiao Zheng
+  - Zhanye Zhang
+  - Jiao Zhang
+  - Zheyuan Tian
+  - Meiqi Fang
+  - Xiaodong Wang
+  - Jin Xia
+  - Jinlong Li
+  - Jiaming Xu
+  institutions:
+  - Xiaomi
+  date: '2026-12-04'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - AIX
+  - MobileIntent-16K
+  - dataset
+  - accessibility tree
+  - intent extraction
+  - on-device
+  tldr: |-
+    Introduces AIX, a lightweight framework converting mobile accessibility trees into semantic-region action sequences for on-device user intent extraction, together with MobileIntent-16K (16,388 aligned trajectories across 205 apps). With MiMo-V2-3B, AIX reaches 99% of screenshot-based GPT-5 Bi-Fact F1 using only 2.7% of the input tokens.
+  arxiv_id: '2612.06724'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.06724
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zheng2026aix,
+      title = {AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories},
+      author = {Xiao Zheng and Zhanye Zhang and Jiao Zhang and Zheyuan Tian and Meiqi Fang and Xiaodong Wang and Jin Xia and Jinlong Li and Jiaming Xu},
+      year = {2026},
+      eprint = {2612.06724},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.06724}
+    }
+- title: 'Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers'
+  link: https://arxiv.org/abs/2612.07265
+  authors:
+  - Muhammad Rashid
+  - Ilkin Masimov
+  - Bin Kang
+  institutions:
+  - Harbin Institute of Technology
+  date: '2026-12-04'
+  publisher: WACV 2027
+  envs:
+  - General GUI
+  keywords:
+  - visual grounding
+  - verifier
+  - plausibility bias
+  - ScreenSpot-Pro
+  - error analysis
+  tldr: |-
+    Audits learned GUI grounding verifiers and finds they judge visual plausibility rather than correctness, accepting 64.7% of plausible-but-wrong clicks on ScreenSpot-Pro and failing to separate look-alike icons. Retraining a 2B verifier against plausible-yet-wrong negatives raises pooled AUROC from 0.870 to 0.904 and improves click accuracy via gated correction.
+  arxiv_id: '2612.07265'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.07265
+    code: https://github.com/Rashid0002/confidently-wrong
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{rashid2026confidently,
+      title = {Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers},
+      author = {Muhammad Rashid and Ilkin Masimov and Bin Kang},
+      year = {2026},
+      booktitle = {WACV 2027},
+      eprint = {2612.07265},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.07265}
+    }
+- title: 'MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents'
+  link: https://arxiv.org/abs/2612.07271
+  authors:
+  - Gongjie Zhang
+  - Lanting Zeng
+  - Hang-Yu Fan
+  - Zuping Xi
+  - Xinyi Wu
+  - Siquan Li
+  - Yihe Huang
+  - Quyu Kong
+  - Panrong Tong
+  - Hui Xue
+  - Jianan Zhang
+  - Steven Hoi
+  - Jialing Tao
+  - Geng Hong
+  - Yue Wang
+  institutions:
+  - Fudan
+  - Alibaba Group
+  date: '2026-12-04'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - MobileWorld-Safety
+  - benchmark
+  - safety
+  - compliance
+  - guardrail
+  tldr: |-
+    Introduces MobileWorld-Safety, a 180-task interactive benchmark across 10 mobile safety challenges and fine-grained app-rule compliance jointly scoring completion, safety, and autonomy. The best model reaches 69.1%, while a trained lightweight Action Guardrail lifts Qwen-UI-Agent-27B from 46.7% to 63.3%.
+  arxiv_id: '2612.07271'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.07271
+    homepage: https://tongyi-mai.github.io/MobileWorld-Safety
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhang2026mobileworldsafety,
+      title = {MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents},
+      author = {Gongjie Zhang and Lanting Zeng and Hang-Yu Fan and Zuping Xi and Xinyi Wu and Siquan Li and Yihe Huang and Quyu Kong and Panrong Tong and Hui Xue and Jianan Zhang and Steven Hoi and Jialing Tao and Geng Hong and Yue Wang},
+      year = {2026},
+      eprint = {2612.07271},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.07271}
+    }
+- title: 'PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents'
+  link: https://arxiv.org/abs/2612.07418
+  authors:
+  - Haoxiang Lei
+  - Weikai Xu
+  - Yuhang Zhan
+  - Yunren Feng
+  - Silin Zhou
+  - Zhuo Chen
+  - Lisi Chen
+  - Shuo Shang
+  institutions:
+  - UESTC
+  - NTU
+  date: '2026-12-04'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - PACE
+  - KV cache compression
+  - efficiency
+  - visual grounding
+  - ScreenSpot-Pro
+  tldr: |-
+    Introduces PACE, a KV cache compression framework for GUI agents that trains a prefill importance predictor using localization-focused supervision emphasizing coordinate queries from a frozen full-KV teacher. On ScreenSpot-Pro with UI-TARS-1.5-7B, PACE reaches 38.01% accuracy at 3% token retention, beating the strongest baseline at 10% retention.
+  arxiv_id: '2612.07418'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.07418
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{lei2026pace,
+      title = {PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents},
+      author = {Haoxiang Lei and Weikai Xu and Yuhang Zhan and Yunren Feng and Silin Zhou and Zhuo Chen and Lisi Chen and Shuo Shang},
+      year = {2026},
+      eprint = {2612.07418},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.07418}
+    }
+- title: 'When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction'
+  link: https://arxiv.org/abs/2612.07780
+  authors:
+  - Satwik Ram Kodandaram
+  - Monalika Padma Reddy
+  - Xiaojun Bi
+  - Jiawei Zhou
+  - IV Ramakrishnan
+  - Vikas Ashok
+  institutions:
+  - Stony Brook University
+  - Old Dominion University
+  date: '2026-12-04'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - OLLA
+  - accessibility
+  - nonvisual interaction
+  - screen reader
+  - user study
+  tldr: |-
+    Evaluates five computer-use agents on 1,258 commands issued by 8 blind screen-reader users across 12 desktop applications during a three-week diary study using the OLLA prototype. The strongest agent completes 52.5% of commands, revealing key failure modes in interface grounding, constraint tracking, and situated user control.
+  arxiv_id: '2612.07780'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.07780
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{kodandaram2026when,
+      title = {When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction},
+      author = {Satwik Ram Kodandaram and Monalika Padma Reddy and Xiaojun Bi and Jiawei Zhou and IV Ramakrishnan and Vikas Ashok},
+      year = {2026},
+      eprint = {2612.07780},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.07780}
+    }
+- title: 'FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control'
+  link: https://arxiv.org/abs/2612.06285
+  authors:
+  - Amir Jalalirad
+  - Tribhuvanesh Orekondy
+  - Aleix Torres-Camps
+  - Alex Batlle Casellas
+  - Aleksandr Ermolov
+  - Arnau Padres Masdemont
+  - Motasem Alfarra
+  - Dharmesh Tailor
+  - Corrado Rainone
+  - Davide Belli
+  - Suparna S Nair
+  - Christos Louizos
+  - Jordi Ros-Giralt
+  - Ork de Rooij
+  - Arash Behboodi
+  - Bence Major
+  institutions:
+  - Qualcomm AI Research
+  date: '2026-12-03'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - FireAnt
+  - framework
+  - on-device
+  - API-first
+  - efficiency
+  - MobileWorld
+  tldr: |-
+    Introduces FireAnt, an API-first on-device phone control framework that trains policies on lightweight FastAPI app mocks and deploys to real apps via a Portable Action Layer without pixel processing. Pareto-dominates GUI-grounded and frontier baselines in success versus efficiency on MobileWorld and MobileGym++.
+  arxiv_id: '2612.06285'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.06285
+    homepage: https://qualcomm-ai-research.github.io/device-api-agent/
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{jalalirad2026fireant,
+      title = {FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control},
+      author = {Amir Jalalirad and Tribhuvanesh Orekondy and Aleix Torres-Camps and Alex Batlle Casellas and Aleksandr Ermolov and Arnau Padres Masdemont and Motasem Alfarra and Dharmesh Tailor and Corrado Rainone and Davide Belli and Suparna S Nair and Christos Louizos and Jordi Ros-Giralt and Ork de Rooij and Arash Behboodi and Bence Major},
+      year = {2026},
+      eprint = {2612.06285},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.06285}
+    }
+- title: 'FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding'
+  link: https://arxiv.org/abs/2612.05094
+  authors:
+  - Zihang Li
+  - Kean Shi
+  - Baobao Chang
+  institutions:
+  - PKU
+  date: '2026-12-03'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - FoveaFocus
+  - visual grounding
+  - test-time scaling
+  - foveated resampling
+  - ScreenSpot-Pro
+  - OSWorld-G
+  tldr: |-
+    Introduces FoveaFocus, a training-free visual test-time scaling framework for GUI grounding that clusters full-screen candidate clicks, applies coordinate-driven foveated warping to preserve global context while magnifying local detail, and verifies refinement depth. Boosts grounding accuracy by up to 18.47 points on ScreenSpot-Pro and 7.06 points on OSWorld-G.
+  arxiv_id: '2612.05094'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.05094
+    code: https://github.com/idd-d/FoveaFocus
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{li2026foveafocus,
+      title = {FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding},
+      author = {Zihang Li and Kean Shi and Baobao Chang},
+      year = {2026},
+      eprint = {2612.05094},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.05094}
+    }
+- title: 'See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning'
+  link: https://arxiv.org/abs/2612.05569
+  authors:
+  - Run Liu
+  - Jiaxin Guo
+  - Zhongwang Lun
+  - Haosen Dong
+  - Xuyi Yang
+  - Chenxu Zhang
+  - KaiKai Wang
+  - Chen Yao
+  - Xiaobin Hu
+  institutions:
+  - Independent Researcher
+  - USTC
+  - HKUST
+  - Imperial College London
+  - Ant Group
+  - SJTU
+  - NUS
+  - Fudan
+  date: '2026-12-03'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - SPACE
+  - reinforcement learning
+  - credit assignment
+  - GRPO
+  - dataset
+  tldr: |-
+    Proposes SPACE (See-Plan-Act Credit Assignment), a critic-free RL method that uses online rollout evidence to credit steps by task progress and calibrate action updates via visual execution feedback. Trained on 844 verifiable tasks across four mobile benchmarks, SPACE improves average success over GRPO by 14.3 points at 4B and 5.7 points at 9B.
+  arxiv_id: '2612.05569'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.05569
+    code: https://github.com/lrandirene/SPACE-GUI
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{liu2026see,
+      title = {See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning},
+      author = {Run Liu and Jiaxin Guo and Zhongwang Lun and Haosen Dong and Xuyi Yang and Chenxu Zhang and KaiKai Wang and Chen Yao and Xiaobin Hu},
+      year = {2026},
+      eprint = {2612.05569},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.05569}
+    }
+- title: Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence
+  link: https://arxiv.org/abs/2612.05190
+  authors:
+  - Zhifang Zhang
+  - Weitong Chen
+  - Olaf Maennel
+  - Wei Emma Zhang
+  - Hao Chen
+  - Lei Feng
+  - Miao Xu
+  institutions:
+  - University of Queensland
+  - Adelaide University
+  - Sun Yat-sen University
+  - Southeast University
+  date: '2026-12-03'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - Afterglow
+  - backdoor detection
+  - security
+  - visual evidence persistence
+  tldr: |-
+    Proposes Afterglow, a training-free test-time backdoor detector for GUI agents based on Visual Evidence Persistence (VEP), showing that backdoor-triggered actions persist under strong visual-attention suppression whereas legitimate actions fade. Reliably detects triggered steps across multiple GUI benchmarks, attacks, and VLM backbones.
+  arxiv_id: '2612.05190'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.05190
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhang2026testtime,
+      title = {Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence},
+      author = {Zhifang Zhang and Weitong Chen and Olaf Maennel and Wei Emma Zhang and Hao Chen and Lei Feng and Miao Xu},
+      year = {2026},
+      eprint = {2612.05190},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.05190}
+    }
+- title: 'CUAnything: Turning Programmatic Workflows into Computer-Use Environments'
+  link: https://arxiv.org/abs/2612.02927
+  authors:
+  - Yuchen Wang
+  - Xiaoying Xing
+  - Tianyu Liu
+  - Kunyu Shi
+  institutions:
+  - Alibaba Group
+  date: '2026-12-02'
+  publisher: arXiv
+  envs:
+  - Desktop
+  - Web
+  keywords:
+  - CUAnything
+  - environment synthesis
+  - benchmark
+  - API vs GUI
+  tldr: |-
+    Introduces CUAnything, a pipeline that converts programmatic tool benchmarks into screenshot-based mouse and keyboard GUI workbenches while preserving source state transitions and graders across 600 AutomationBench workflows and 246 OfficeQA questions. In paired comparisons, DeepSeek V4.1 Flash solves 56.17% via API versus 9.17% via GUI.
+  arxiv_id: '2612.02927'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.02927
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wang2026cuanything,
+      title = {CUAnything: Turning Programmatic Workflows into Computer-Use Environments},
+      author = {Yuchen Wang and Xiaoying Xing and Tianyu Liu and Kunyu Shi},
+      year = {2026},
+      eprint = {2612.02927},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.02927}
+    }
+- title: Grounded Policy Learning for Computer Use Agents
+  link: https://arxiv.org/abs/2612.04357
+  authors:
+  - Hyunseo Yang
+  - Byungwoo Jeon
+  - Jinheon Baek
+  - Jinwoo Shin
+  institutions:
+  - KAIST
+  - SNU
+  date: '2026-12-02'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - GPL
+  - CUASense
+  - benchmark
+  - reinforcement learning
+  - counterfactual
+  - OSWorld
+  tldr: |-
+    Introduces Grounded Policy Learning (GPL), an RL framework using counterfactual screenshot and description pairs so agents earn reward only when actions match the current screen, along with the CUASense screen-sensitivity benchmark. Using 1K demonstrations, GPL lifts OSWorld-Verified success from 37.6% to 48.0% on Qwen3.5-9B and 63.6% to 68.3% on UI-Venus-2-9B.
+  arxiv_id: '2612.04357'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.04357
+    homepage: https://yanghyeonseo.github.io/grounded-policy-learning
+    code: https://github.com/yanghyeonseo/GPL
+    dataset: https://huggingface.co/datasets/yanghs1018/CUASense
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{yang2026grounded,
+      title = {Grounded Policy Learning for Computer Use Agents},
+      author = {Hyunseo Yang and Byungwoo Jeon and Jinheon Baek and Jinwoo Shin},
+      year = {2026},
+      eprint = {2612.04357},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.04357}
+    }
+- title: Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use
+  link: https://arxiv.org/abs/2612.04217
+  authors:
+  - Kangjia Zhao
+  - Chenglong Li
+  - Xingwei Qu
+  - Wei Chow
+  - Haozhan Shen
+  - Yuhao Xia
+  - Jiajun Li
+  - Lingdong Kong
+  - Songhua Liu
+  - Tiancheng Zhao
+  - Chen Zhi
+  - Jianwei Yin
+  institutions:
+  - ZJU
+  - Tsinghua
+  - University of Manchester
+  - NUS
+  - SJTU
+  - Om AI Research
+  date: '2026-12-02'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - ShellOrScreen
+  - benchmark
+  - hybrid interface
+  - situational awareness
+  tldr: |-
+    Introduces ShellOrScreen, a 207-task benchmark testing whether personal computer-use assistants infer implicit user intent from the live computer state and choose appropriately between shell and GUI actions. Across 15 models, the best reaches 59.9% success and 13 models solve fewer than half.
+  arxiv_id: '2612.04217'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.04217
+    code: https://github.com/fbj2333/ShellOrScreen
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhao2026shell,
+      title = {Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use},
+      author = {Kangjia Zhao and Chenglong Li and Xingwei Qu and Wei Chow and Haozhan Shen and Yuhao Xia and Jiajun Li and Lingdong Kong and Songhua Liu and Tiancheng Zhao and Chen Zhi and Jianwei Yin},
+      year = {2026},
+      eprint = {2612.04217},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.04217}
+    }
+- title: 'Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents'
+  link: https://arxiv.org/abs/2612.02758
+  authors:
+  - Samreen Anjum
+  - Muhammad Saad
+  - Ibrahim AbuAlhaol
+  - Gwenael Poitau
+  institutions:
+  - Dell Technologies
+  - University of Ottawa
+  date: '2026-12-01'
+  publisher: NeurIPS 2026 Workshop on SLMs for Agentic Systems
+  envs:
+  - Desktop
+  keywords:
+  - AgOS
+  - on-device
+  - telemetry
+  - efficiency
+  - small language model
+  - OSWorld
+  tldr: |-
+    Profiles UI-TARS computer-use agents on OSWorld across datacenter and client hardware using step-level VRAM, token, and latency telemetry, identifying KV-state bloat and screenshot re-encoding bottlenecks. Introduces AgOS, pairing a 2B CUA with NPU intent routing and vector task memory to raise success from 57% to 71% while cutting VLM calls 2.0x and latency 1.8x.
+  arxiv_id: '2612.02758'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.02758
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{anjum2026beyond,
+      title = {Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents},
+      author = {Samreen Anjum and Muhammad Saad and Ibrahim AbuAlhaol and Gwenael Poitau},
+      year = {2026},
+      booktitle = {NeurIPS 2026 Workshop on SLMs for Agentic Systems},
+      eprint = {2612.02758},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.02758}
+    }
+- title: 'HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation'
+  link: https://arxiv.org/abs/2612.00870
+  authors:
+  - Le Zhou
+  - Xichong Zhang
+  - Zirui Tang
+  - Linyun Liu
+  - Zhiyu Li
+  - Xuanhe Zhou
+  - Fan Wu
+  institutions:
+  - SJTU
+  - USTC
+  - MemTensor
+  date: '2026-12-01'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - HybridSpec-CUA
+  - speculative execution
+  - hybrid interface
+  - efficiency
+  - OSWorld
+  tldr: |-
+    Proposes HybridSpec-CUA, an irreversibility-aware speculative execution framework for hybrid GUI and CLI computer-use agents where a weak model proposes actions and a strong model reviews trajectories at irreversibility boundaries without requiring rollback. Cuts strong-model tokens by 87.8% on OSWorld 2.0 and 84.7% on WeaveBench with a 1.27x speedup.
+  arxiv_id: '2612.00870'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.00870
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhou2026hybridspeccua,
+      title = {HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation},
+      author = {Le Zhou and Xichong Zhang and Zirui Tang and Linyun Liu and Zhiyu Li and Xuanhe Zhou and Fan Wu},
+      year = {2026},
+      eprint = {2612.00870},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.00870}
+    }
 - title: 'Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget'
   link: https://arxiv.org/abs/2612.00985
   authors:
@@ -33,6 +1238,1076 @@
       eprint = {2612.00985},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2612.00985}
+    }
+- title: 'PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding'
+  link: https://arxiv.org/abs/2612.01720
+  authors:
+  - Avshalom Manevich
+  - Emrick Sinitambirivoutin
+  institutions:
+  - H Company
+  date: '2026-12-01'
+  publisher: NeurIPS 2026 Workshop on SLMs for Agentic Systems
+  envs:
+  - General GUI
+  keywords:
+  - PéPITE
+  - visual grounding
+  - token pruning
+  - efficiency
+  - ScreenSpot-Pro
+  tldr: |-
+    Introduces PéPITE, a training-free, instruction-agnostic image token pruning method for GUI grounding that drops redundant vision tokens by cosine similarity while preserving original 2D coordinates for KV/embedding caching. At 50% pruning across seven open grounders, median accuracy drops only 1.2 points on ScreenSpot-v2 while boosting serving throughput by up to 44%.
+  arxiv_id: '2612.01720'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.01720
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{manevich2026pepite,
+      title = {PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding},
+      author = {Avshalom Manevich and Emrick Sinitambirivoutin},
+      year = {2026},
+      booktitle = {NeurIPS 2026 Workshop on SLMs for Agentic Systems},
+      eprint = {2612.01720},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.01720}
+    }
+- title: 'SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention'
+  link: https://arxiv.org/abs/2612.02762
+  authors:
+  - Qianran Ma
+  - Xiao Liang
+  - Lu Lu
+  - Lyle Ungar
+  institutions:
+  - UPenn
+  date: '2026-12-01'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - SparseGUI
+  - sparse attention
+  - long-horizon
+  - efficiency
+  - benchmark
+  - OSWorld
+  tldr: |-
+    Presents SparseGUI, a learned query-aware sparse attention framework that retains full-resolution screenshot histories while selecting context tokens per query and layer, alongside a 264-action long-range visual-dependency benchmark. Matches full-history dense accuracy (48.9% vs. 9.8% short history) with up to 1.84x decoding speedup and nearly half the peak VRAM on 100-step replays.
+  arxiv_id: '2612.02762'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.02762
+    code: https://github.com/MichelleMa8/SparseGUI
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{ma2026sparsegui,
+      title = {SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention},
+      author = {Qianran Ma and Xiao Liang and Lu Lu and Lyle Ungar},
+      year = {2026},
+      eprint = {2612.02762},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.02762}
+    }
+- title: 'WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents'
+  link: https://arxiv.org/abs/2612.02298
+  authors:
+  - Chenting Xu
+  - Chuang Peng
+  - Zilin Guo
+  - Qiang Lin
+  - Yichen Liu
+  - Tiankuo Yao
+  - Mingqian Li
+  - Zheng Ma
+  - Zehuan Wu
+  - Lewei Lu
+  - Dan Xu
+  institutions:
+  - SenseTime
+  - PKU
+  - Beijing Jiaotong University
+  - HKUST
+  - Beijing Institute of Technology
+  - CPII
+  date: '2026-12-01'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - WebRelay
+  - LH-LiveWeb
+  - BrowseHarness
+  - benchmark
+  - trajectory synthesis
+  - framework
+  - long-horizon
+  tldr: |-
+    Introduces WebRelay (plan-first cross-site task synthesis over 517 sites), LH-LiveWeb (100 audited live-web tasks graded across artifact, process, and answer layers), and BrowseHarness. Fine-tuning Qwen3.5-27B on 733 verified WebRelay trajectories lifts strict LH-LiveWeb success from 14.7% to 57.3% and transfers to external web benchmarks.
+  arxiv_id: '2612.02298'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.02298
+    homepage: https://ace-prism.github.io/WebRelay/
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{xu2026webrelay,
+      title = {WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents},
+      author = {Chenting Xu and Chuang Peng and Zilin Guo and Qiang Lin and Yichen Liu and Tiankuo Yao and Mingqian Li and Zheng Ma and Zehuan Wu and Lewei Lu and Dan Xu},
+      year = {2026},
+      eprint = {2612.02298},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.02298}
+    }
+- title: 'PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks'
+  link: https://arxiv.org/abs/2611.41383
+  authors:
+  - Owais Aijaz
+  - Nikhil Ranjan
+  - Ahmer Tabassum
+  - Amish Gupta
+  - Abhyuday Prasad
+  - Siddhant Kharbanda
+  - Aryan Seth
+  - Atmadeep Banerjee
+  - Rahul Chhabra
+  institutions:
+  - Sabi AI Lab
+  date: '2026-11-30'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - PhoneBench
+  - benchmark
+  - multi-app
+  - evaluation
+  - AndroidWorld
+  - MobileWorld
+  tldr: |-
+    Introduces PhoneBench (and 178-task PhoneBench-Hard across 13 Android apps) evaluating everyday cross-app requests with verified state checkers, where the best tested model scores only 10.5% despite near-saturation on AndroidWorld and MobileWorld. Audits also find 32% of MobileWorld GUI tasks and 14% of AndroidWorld tasks accept wrong end states.
+  arxiv_id: '2611.41383'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.41383
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{aijaz2026phonebench,
+      title = {PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks},
+      author = {Owais Aijaz and Nikhil Ranjan and Ahmer Tabassum and Amish Gupta and Abhyuday Prasad and Siddhant Kharbanda and Aryan Seth and Atmadeep Banerjee and Rahul Chhabra},
+      year = {2026},
+      eprint = {2611.41383},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.41383}
+    }
+- title: 'Time to Ground: Can GUI Grounding Match Human Efficiency?'
+  link: https://arxiv.org/abs/2611.41659
+  authors:
+  - Chenhao Dang
+  - Jiahe Song
+  - Tonghan Wang
+  - Xiaoce Wang
+  - Li Meng
+  - Chuang Wang
+  - Hengrui Kang
+  - Zhutao Lv
+  - Junyan Ye
+  - Conghui He
+  - Weijia Li
+  institutions:
+  - SJTU
+  - Shanghai AI Laboratory
+  - Tsinghua
+  - Sichuan Agricultural University
+  - Sun Yat-sen University
+  date: '2026-11-30'
+  publisher: arXiv
+  envs:
+  - Desktop
+  - Mobile
+  - Web
+  keywords:
+  - ScreenSpot-Efficiency
+  - H-GATE
+  - benchmark
+  - visual grounding
+  - efficiency
+  tldr: |-
+    Introduces ScreenSpot-Efficiency (9,160 real-recording tasks across 36 scenarios) and the H-GATE metric evaluating GUI grounding accuracy and latency against human expert completion times across 38 models and 7 GPUs. Shows all models lag human efficiency on small targets and time-sensitive interfaces, and that extended reasoning and zooming often hurt efficiency.
+  arxiv_id: '2611.41659'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.41659
+    homepage: https://dang-ai.github.io/ScreenSpot-Efficiency
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{dang2026time,
+      title = {Time to Ground: Can GUI Grounding Match Human Efficiency?},
+      author = {Chenhao Dang and Jiahe Song and Tonghan Wang and Xiaoce Wang and Li Meng and Chuang Wang and Hengrui Kang and Zhutao Lv and Junyan Ye and Conghui He and Weijia Li},
+      year = {2026},
+      eprint = {2611.41659},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.41659}
+    }
+- title: 'TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning'
+  link: https://arxiv.org/abs/2611.41263
+  authors:
+  - Shuxuan Fu
+  - Qi Yao
+  - Gaorong Liang
+  - Jianqiang Huang
+  - Baisheng Lai
+  institutions:
+  - CAS
+  - University of Chinese Academy of Sciences
+  - Alibaba Group
+  date: '2026-11-30'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - TutorialGUI
+  - skill learning
+  - tutorial
+  - generalization
+  - ScienceBoard
+  tldr: |-
+    Introduces TutorialGUI, a training-free framework that converts official software tutorials into verified, reusable GUI skills and knowledge cards via an iterative Replay-Exploration loop. On six ScienceBoard applications, it improves task success by an average of 19.45 percentage points across three executor models without fine-tuning.
+  arxiv_id: '2611.41263'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.41263
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{fu2026tutorialgui,
+      title = {TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning},
+      author = {Shuxuan Fu and Qi Yao and Gaorong Liang and Jianqiang Huang and Baisheng Lai},
+      year = {2026},
+      eprint = {2611.41263},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.41263}
+    }
+- title: A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents
+  link: https://arxiv.org/abs/2611.39550
+  authors:
+  - Taiyi Wang
+  - Sian Gooding
+  - Florian Hartmann
+  - Oriana Riva
+  - Edward Grefenstette
+  institutions:
+  - Google DeepMind
+  date: '2026-11-29'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - MiRA
+  - reinforcement learning
+  - subgoal
+  - reward shaping
+  - WebArena
+  tldr: |-
+    Introduces a validated subgoal generation procedure and MiRA, a milestone-based RL framework using a learned potential critic to supply dense progress rewards for long-horizon web navigation. Lifts Gemma3-12B from 6.4% to 43.0% on WebArena-Lite, outperforming WebRL (38.8%) and proprietary baselines.
+  arxiv_id: '2611.39550'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.39550
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wang2026a,
+      title = {A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents},
+      author = {Taiyi Wang and Sian Gooding and Florian Hartmann and Oriana Riva and Edward Grefenstette},
+      year = {2026},
+      eprint = {2611.39550},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.39550}
+    }
+- title: 'Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks'
+  link: https://arxiv.org/abs/2611.39246
+  authors:
+  - Yash Maheshwari
+  - Kaustubh D. Dhole
+  - Suhana Bedi
+  - Nigam H. Shah
+  institutions:
+  - Stanford
+  date: '2026-11-29'
+  publisher: arXiv
+  envs:
+  - Desktop
+  - Web
+  keywords:
+  - Screen2Bench
+  - benchmark
+  - environment synthesis
+  - screen recording
+  - healthcare
+  tldr: |-
+    Presents Screen2Bench, a multi-agent orchestrator that reconstructs interactive environments and mutation-tested executable verifiers directly from screen recordings of restricted proprietary software. Across three healthcare applications, it wins up to 71 of 72 metric-level comparisons on environment fidelity and verifier strength.
+  arxiv_id: '2611.39246'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.39246
+    code: https://github.com/som-shahlab/screen2bench
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{maheshwari2026screen2bench,
+      title = {Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks},
+      author = {Yash Maheshwari and Kaustubh D. Dhole and Suhana Bedi and Nigam H. Shah},
+      year = {2026},
+      eprint = {2611.39246},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.39246}
+    }
+- title: 'Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents'
+  link: https://arxiv.org/abs/2611.39728
+  authors:
+  - Richard Abrich
+  institutions:
+  - OpenAdapt.AI
+  date: '2026-11-29'
+  publisher: arXiv
+  envs:
+  - Desktop
+  - Web
+  keywords:
+  - CommitJIT
+  - framework
+  - verification
+  - safety
+  - silent error
+  tldr: |-
+    Introduces CommitJIT, a transactional runtime wrapper for GUI agents that checks state-changing and policy boundaries via deterministic pre-commit checks, a write-ahead saga log, post-write read-back, and a local 4B visual verifier. Reduces Silent Error Rate from 95.5% to 27.3% on ST-WebAgentBench, 35.0% to 5.0% on OS-Harm, and 31.3% to 0% on ERPBench.
+  arxiv_id: '2611.39728'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.39728
+    code: https://github.com/OpenAdaptAI/OpenAdapt
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{abrich2026screenshots,
+      title = {Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents},
+      author = {Richard Abrich},
+      year = {2026},
+      eprint = {2611.39728},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.39728}
+    }
+- title: 'GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations'
+  link: https://arxiv.org/abs/2611.38462
+  authors:
+  - Haiyu Huang
+  - Jinyang Liu
+  - Zhihan Jiang
+  - Xiao He
+  - Jiewei Lyu
+  - Yichen Li
+  - Yulun Wu
+  - Tieying Zhang
+  - Michael R. Lyu
+  institutions:
+  - CUHK
+  - ByteDance
+  - Independent Researcher
+  date: '2026-11-28'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - GUIOpsBench
+  - TrajMAS
+  - benchmark
+  - dataset
+  - cloud operations
+  tldr: |-
+    Introduces GUIOpsBench, a 21,680-sample benchmark covering AWS, Google Cloud, Alibaba Cloud, and Volcengine management consoles across UI understanding, action grounding, and task completion. Screenshot-only agents peak at 13.7% task success, while DOM-assisted grounding and multi-agent execution (TrajMAS) raise average success to 50.1%.
+  arxiv_id: '2611.38462'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.38462
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{huang2026guiopsbench,
+      title = {GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations},
+      author = {Haiyu Huang and Jinyang Liu and Zhihan Jiang and Xiao He and Jiewei Lyu and Yichen Li and Yulun Wu and Tieying Zhang and Michael R. Lyu},
+      year = {2026},
+      eprint = {2611.38462},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.38462}
+    }
+- title: 'AMoRE: An agentic framework for end-to-end metamorphic testing of web applications'
+  link: https://arxiv.org/abs/2611.37418
+  authors:
+  - Andrei Coman
+  - José Luis Fernández Alemán
+  - Begoña Moros Valle
+  institutions:
+  - University of Málaga
+  - University of Murcia
+  date: '2026-11-27'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - AMoRE
+  - framework
+  - GUI testing
+  - metamorphic testing
+  - Set-of-Mark
+  - Playwright
+  tldr: |-
+    Presents AMoRE, a hybrid web testing tool combining VLM-driven Set-of-Mark UI exploration to propose metamorphic relations with deterministic Playwright compilation and paired execution. Across five commercial websites, it compiled 63 metamorphic relations from 100 attempts with 48 executing successfully.
+  arxiv_id: '2611.37418'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.37418
+    code: https://github.com/a-coman/AMoRE
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{coman2026amore,
+      title = {AMoRE: An agentic framework for end-to-end metamorphic testing of web applications},
+      author = {Andrei Coman and José Luis Fernández Alemán and Begoña Moros Valle},
+      year = {2026},
+      eprint = {2611.37418},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.37418}
+    }
+- title: Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments
+  link: https://arxiv.org/abs/2611.37136
+  authors:
+  - Qiyi Wang
+  - Weigao Sun
+  - Junpeng Zhao
+  - Keda Li
+  - Junhan Shi
+  - Xiao Lin
+  - Yiran Zhong
+  - Zifeng Cheng
+  - Zhiwei Jiang
+  - Qing Gu
+  - Steven Hoi
+  institutions:
+  - NJU
+  - Alibaba Group
+  - Fudan
+  - Tsinghua
+  - Tongji University
+  date: '2026-11-27'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - R^2-MobileMemory
+  - benchmark
+  - memory
+  - long-term memory
+  tldr: |-
+    Introduces R^2-MobileMemory, an executable benchmark of 513 tasks across ten year-long bilingual mobile worlds testing when agents should recall persistent memory versus recheck current app state. Combining memory and device search lifts Qwen3.8-Max from 29.2% (no memory) and 18.1% (no search) to 56.3%, though agents still recover only about half of stored records.
+  arxiv_id: '2611.37136'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.37136
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wang2026recall,
+      title = {Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments},
+      author = {Qiyi Wang and Weigao Sun and Junpeng Zhao and Keda Li and Junhan Shi and Xiao Lin and Yiran Zhong and Zifeng Cheng and Zhiwei Jiang and Qing Gu and Steven Hoi},
+      year = {2026},
+      eprint = {2611.37136},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.37136}
+    }
+- title: 'Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen'
+  link: https://arxiv.org/abs/2611.36988
+  authors:
+  - Tao Yu
+  - Xinyu Zhang
+  - Kwangyang Chia
+  - Zhiwen Huang
+  - Xiaoneng Xiang
+  - Yangkai Ding
+  - Ruifeng Shi
+  - Zheng Wang
+  - Bingzheng Gan
+  - Lan Hu
+  - Tuo Xu
+  - Hongbo Wang
+  - Qi Ye
+  - Xuefeng Jin
+  - Zhangchun Zhao
+  institutions:
+  - Huawei
+  date: '2026-11-27'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - openJiuwen
+  - framework
+  - agent harness
+  - long-horizon
+  - OSWorld
+  tldr: |-
+    Presents harness mechanisms in openJiuwen—fixed-position state and context management, read-only probing before acting, and post-action verification—around a fixed general model without extra training or loop calls. Achieves 93.5% on OSWorld-Verified, outperforming the previous leaderboard leader by 3.3 percentage points.
+  arxiv_id: '2611.36988'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.36988
+    code: https://github.com/openJiuwen-ai/computer-use
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{yu2026towards2,
+      title = {Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen},
+      author = {Tao Yu and Xinyu Zhang and Kwangyang Chia and Zhiwen Huang and Xiaoneng Xiang and Yangkai Ding and Ruifeng Shi and Zheng Wang and Bingzheng Gan and Lan Hu and Tuo Xu and Hongbo Wang and Qi Ye and Xuefeng Jin and Zhangchun Zhao},
+      year = {2026},
+      eprint = {2611.36988},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.36988}
+    }
+- title: Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing
+  link: https://arxiv.org/abs/2611.35506
+  authors:
+  - Kaiquan Chen
+  - Hang Dong
+  - Bo Qiao
+  - Si Qin
+  - Qingwei Lin
+  - Saravan Rajmohan
+  institutions:
+  - Microsoft
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - A11yDetectBench
+  - benchmark
+  - accessibility
+  - WebArena
+  - GUI testing
+  tldr: |-
+    Introduces A11yDetectBench, a benchmark of 686 executable WCAG accessibility testing tasks built on WebArena evaluating whether browser agents accurately report rendered-state issues without over-reporting. Testing browser-use shows sharp drops when targets are not pre-specified or broad issue lists are required.
+  arxiv_id: '2611.35506'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.35506
+    code: https://github.com/cckkq/A11yDetectBench
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{chen2026can,
+      title = {Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing},
+      author = {Kaiquan Chen and Hang Dong and Bo Qiao and Si Qin and Qingwei Lin and Saravan Rajmohan},
+      year = {2026},
+      eprint = {2611.35506},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.35506}
+    }
+- title: 'GUI-JEV: Grounded Action Selection for Fast GUI Automation'
+  link: https://arxiv.org/abs/2611.35786
+  authors:
+  - Shuai Dong
+  - Ziyue Wang
+  - Ji Zhao
+  - Yongfu Zhu
+  - Wenzheng Chang
+  - Caoyuan Ma
+  - Haiyuan Wan
+  - Taiqiang Wu
+  - Xuehui Wang
+  - Kanghui Tian
+  - Xiangnan Wu
+  - Congcong Wang
+  - Kaiwen Tuo
+  - Hongrui Wu
+  - Siyuan Wang
+  - Wenqi Shao
+  - Zhongyu Wei
+  - Jiaqi Wang
+  institutions:
+  - Fudan
+  - Shanghai Innovation Institute
+  - JD.com
+  - PKU
+  - Shanghai AI Laboratory
+  - University of Tokyo
+  - Tsinghua
+  - HKU
+  - CASIA
+  - HKUST
+  - Stanford
+  - CUHK
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - GUI-JEV
+  - OSWorld-JEV
+  - model
+  - benchmark
+  - visual grounding
+  - efficiency
+  - OSWorld
+  tldr: |-
+    Presents GUI-JEV, a single-pass grounded control model predicting executable action blocks without explicit reasoning traces via a shared visual pointer and specialized parameter heads, plus the 129-task OSWorld-JEV benchmark. Reaches 97.72 on ScreenSpot-v2, 79.95 on ScreenSpot-Pro, 48.84 on OSWorld-JEV (4.30x speedup over Qwen-CUA), and 62.33 on OSWorld-Verified.
+  arxiv_id: '2611.35786'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.35786
+    code: https://github.com/XD111ds/GUI-JEV-REPO
+    homepage: https://huggingface.co/shuai22/gui-jev
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{dong2026guijev,
+      title = {GUI-JEV: Grounded Action Selection for Fast GUI Automation},
+      author = {Shuai Dong and Ziyue Wang and Ji Zhao and Yongfu Zhu and Wenzheng Chang and Caoyuan Ma and Haiyuan Wan and Taiqiang Wu and Xuehui Wang and Kanghui Tian and Xiangnan Wu and Congcong Wang and Kaiwen Tuo and Hongrui Wu and Siyuan Wang and Wenqi Shao and Zhongyu Wei and Jiaqi Wang},
+      year = {2026},
+      eprint = {2611.35786},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.35786}
+    }
+- title: 'GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects'
+  link: https://arxiv.org/abs/2611.35635
+  authors:
+  - Zixun Wang
+  - Xiaolei Li
+  - Wenao Ma
+  - Mengyang Wu
+  - Pingping Zhang
+  - Zhijian Hou
+  institutions:
+  - CUHK
+  - HKUST
+  - CityU
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - GUITAR-Bench
+  - benchmark
+  - GUI testing
+  - defect detection
+  - traversal testing
+  tldr: |-
+    Introduces GUITAR-Bench, an oracle-free GUI traversal testing benchmark of 20 web apps and 95 replay-verified defects synthesized from patterns mined from over 3,000 real bug fixes. Evaluated agents vary widely from 6.3% to 72.6% defect recall, leaving over a quarter of defects undetected even by the strongest model.
+  arxiv_id: '2611.35635'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.35635
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wang2026guitarbench,
+      title = {GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects},
+      author = {Zixun Wang and Xiaolei Li and Wenao Ma and Mengyang Wu and Pingping Zhang and Zhijian Hou},
+      year = {2026},
+      eprint = {2611.35635},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.35635}
+    }
+- title: Harness Tax for GUI Agents
+  link: https://arxiv.org/abs/2611.36377
+  authors:
+  - Ji Zhao
+  - Taiqiang Wu
+  - Xinlei Yu
+  - Caoyuan Ma
+  - Haiyuan Wan
+  - Wenzheng Chang
+  - Hongyang Li
+  - Shuai Dong
+  - Wenpu Liu
+  - Jinghao Zhang
+  - Zheming Liang
+  - Yuqi Xu
+  - Ziyue Wang
+  - Haowen Hou
+  - Dianyi Wang
+  - Jun Yu
+  - Yufei Gu
+  - Zeke Xie
+  - Ngai Wong
+  - Xuehui Wang
+  - Yongfu Zhu
+  - Jiaqi Wang
+  - Wenqi Shao
+  institutions:
+  - USTC
+  - HKU
+  - CUHK
+  - University of Tokyo
+  - Tsinghua
+  - SJTU
+  - Fudan
+  - PKU
+  - HKUST(GZ)
+  - Shanghai Innovation Institute
+  - JD.com
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - Harness^2
+  - benchmark
+  - framework
+  - agent harness
+  - robustness
+  tldr: |-
+    Reveals a Harness Tax in which switching a fixed GUI model across harnesses causes dramatic accuracy drops, introducing the composable Harness^2 framework (126 configurations) and Harness Index across eight models. Changing only the action interface shifts scores by over 50 points in opposite directions, reversing model rankings.
+  arxiv_id: '2611.36377'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.36377
+    homepage: https://masslab-sii.github.io/Harness2/
+    code: https://github.com/MassLab-SII/Harness2
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhao2026harness,
+      title = {Harness Tax for GUI Agents},
+      author = {Ji Zhao and Taiqiang Wu and Xinlei Yu and Caoyuan Ma and Haiyuan Wan and Wenzheng Chang and Hongyang Li and Shuai Dong and Wenpu Liu and Jinghao Zhang and Zheming Liang and Yuqi Xu and Ziyue Wang and Haowen Hou and Dianyi Wang and Jun Yu and Yufei Gu and Zeke Xie and Ngai Wong and Xuehui Wang and Yongfu Zhu and Jiaqi Wang and Wenqi Shao},
+      year = {2026},
+      eprint = {2611.36377},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.36377}
+    }
+- title: 'SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents'
+  link: https://arxiv.org/abs/2611.36290
+  authors:
+  - Guanxi Lu
+  - Young D. Kwon
+  - Miles Williams
+  - Stylianos I. Venieris
+  institutions:
+  - Imperial College London
+  - Samsung
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - SpecGUI
+  - speculative decoding
+  - token pruning
+  - efficiency
+  tldr: |-
+    Introduces SpecGUI, a training-free SGLang acceleration framework co-designing phase-specialized speculative decoding (separating open-ended reasoning from schema-constrained actions) with drafter-guided historical visual token pruning. Achieves up to 3.35x decoding speedup and prunes 90% of historical visual tokens while retaining 96.8% accuracy.
+  arxiv_id: '2611.36290'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.36290
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{lu2026specgui,
+      title = {SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents},
+      author = {Guanxi Lu and Young D. Kwon and Miles Williams and Stylianos I. Venieris},
+      year = {2026},
+      eprint = {2611.36290},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.36290}
+    }
+- title: Specializing LLM Agents for Natural Language GUI Test Execution
+  link: https://arxiv.org/abs/2611.35800
+  authors:
+  - Ange Bardet
+  - Moncef Zermache
+  - Alexis Thomas
+  - Arthur Gonzalez
+  - Damien Nortier
+  - Tom Millerat
+  - Sébastien Salva
+  - Redha Taguelmimt
+  institutions:
+  - Clermont Auvergne University
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - GUI testing
+  - multi-agent
+  - test execution
+  - verification
+  tldr: |-
+    Proposes a five-agent architecture decomposing natural-language GUI test execution into specialized roles for capability-specific assignment of local LLMs, paired with verified interaction and context replacement to catch silent failures. Experiments across 11 local LLMs show large per-capability disparities that motivate role-specialized routing.
+  arxiv_id: '2611.35800'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.35800
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{bardet2026specializing,
+      title = {Specializing LLM Agents for Natural Language GUI Test Execution},
+      author = {Ange Bardet and Moncef Zermache and Alexis Thomas and Arthur Gonzalez and Damien Nortier and Tom Millerat and Sébastien Salva and Redha Taguelmimt},
+      year = {2026},
+      eprint = {2611.35800},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.35800}
+    }
+- title: 'Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents'
+  link: https://arxiv.org/abs/2611.38080
+  authors:
+  - Hanrui Wang
+  - Yu Luo
+  - Xuejian Li
+  - Xingbo Dong
+  - Zhe Jin
+  - Isao Echizen
+  institutions:
+  - NII
+  - Anhui University
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - General GUI
+  keywords:
+  - VAD-Bench
+  - benchmark
+  - authorization
+  - choice architecture
+  - safety
+  tldr: |-
+    Studies visual authority drift, where UI choice architecture steers GUI agents beyond least-privilege permissions, and introduces VAD-Bench along with Mutual Authorization Verification (MAV). Overreach cues drop least-privilege correctness to 12%–40% while preserving 98%–100% task success, whereas MAV restores authorization correctness to 96%–100%.
+  arxiv_id: '2611.38080'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.38080
+    code: https://github.com/carrotluoy/vad
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wang2026visual,
+      title = {Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents},
+      author = {Hanrui Wang and Yu Luo and Xuejian Li and Xingbo Dong and Zhe Jin and Isao Echizen},
+      year = {2026},
+      eprint = {2611.38080},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.38080}
+    }
+- title: Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents
+  link: https://arxiv.org/abs/2611.35481
+  authors:
+  - Jiangrong Wu
+  - Yiteng Peng
+  - Liwen Wang
+  - Ruixuan Huang
+  - Yuhong Nan
+  institutions:
+  - HKUST
+  - Sun Yat-sen University
+  date: '2026-11-26'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - MobiBound
+  - benchmark
+  - security
+  - privacy
+  - data exfiltration
+  tldr: |-
+    Characterizes cross-app data exfiltration induced by malicious apps tricking mobile GUI agents beyond user authorization, and introduces MobiBound covering 83 scenarios across Android, iOS, and HarmonyOS. Achieves a 94.44% overall exfiltration success rate across tested platforms, LLMs, and agents, bypassing native defenses and app scanners.
+  arxiv_id: '2611.35481'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.35481
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wu2026who,
+      title = {Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents},
+      author = {Jiangrong Wu and Yiteng Peng and Liwen Wang and Ruixuan Huang and Yuhong Nan},
+      year = {2026},
+      eprint = {2611.35481},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.35481}
+    }
+- title: 'EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts'
+  link: https://arxiv.org/abs/2611.34466
+  authors:
+  - Yurun Chen
+  - Biao Yi
+  - Qihang Yu
+  - Keting Yin
+  - Shengyu Zhang
+  institutions:
+  - ZJU
+  date: '2026-11-25'
+  publisher: arXiv
+  envs:
+  - Web
+  - Desktop
+  keywords:
+  - EgoUseBench
+  - benchmark
+  - egocentric
+  - wearable
+  - context evolution
+  tldr: |-
+    Introduces EgoUseBench, a 693-task benchmark derived from over 74 hours of first-person wearable recordings testing computer-use agents as user intent and physical context evolve during execution. Average success rates under continuous online first-person observations drop 26.3% below explicit-instruction computer use.
+  arxiv_id: '2611.34466'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.34466
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{chen2026egousebench,
+      title = {EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts},
+      author = {Yurun Chen and Biao Yi and Qihang Yu and Keting Yin and Shengyu Zhang},
+      year = {2026},
+      eprint = {2611.34466},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.34466}
+    }
+- title: 'GlassGround: GUI Grounding Beyond Native Screenshots with Egocentric Wearable Vision'
+  link: https://arxiv.org/abs/2611.33760
+  authors:
+  - Yun Wang
+  - Siyue Sun
+  - Jiaying Du
+  - Xinyi Wei
+  - Xiaoming Zhai
+  - Zhenlin An
+  - Ninghao Liu
+  institutions:
+  - University of Georgia
+  - Northeastern University
+  - PolyU
+  date: '2026-11-25'
+  publisher: arXiv
+  envs:
+  - Mobile
+  keywords:
+  - GlassGround
+  - PairDistill
+  - benchmark
+  - dataset
+  - visual grounding
+  - wearable
+  tldr: |-
+    Introduces GlassGround, a 3,250-task benchmark pairing native Android/iOS screenshots with egocentric wearable camera views, where open-source grounding accuracy drops from 94.8% to 48.5%. Proposes PairDistill for cross-view representation alignment, lifting camera-image grounding by 9.4 to 12.2 points without screenshots at inference.
+  arxiv_id: '2611.33760'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.33760
+    code: https://github.com/yunnw/GlassGround
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{wang2026glassground,
+      title = {GlassGround: GUI Grounding Beyond Native Screenshots with Egocentric Wearable Vision},
+      author = {Yun Wang and Siyue Sun and Jiaying Du and Xinyi Wei and Xiaoming Zhai and Zhenlin An and Ninghao Liu},
+      year = {2026},
+      eprint = {2611.33760},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.33760}
+    }
+- title: 'OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms'
+  link: https://arxiv.org/abs/2611.34232
+  authors:
+  - Hui Shen
+  - Yunta Hsieh
+  - Jianing Ma
+  - Zhuoran Yin
+  - Zhuhan Bao
+  - Ziyuan Liu
+  - Qi Han
+  - Xiuqi Xu
+  - Xianbang Wang
+  - Wenhao Chai
+  - Sihan Xu
+  - Chenyang Zhao
+  - Yanheng Shang
+  - Dongfu Jiang
+  - Rui Sun
+  - Xingzhi Li
+  - Chenqi Yin
+  - Zesen Zhao
+  - Boyuan Zheng
+  - Jisen Li
+  - Xiaoxia Wu
+  - Ruoyan Zhang
+  - Ruiyao Liu
+  - Jing Xiong
+  - He Xiao
+  - Nan Zheng
+  - Hangxiang Chen
+  - Shengyang Tao
+  - Deyang Luorong
+  - Yifeng Liu
+  - Jingxuan Zhang
+  - Chaofan Tao
+  - Yuren Wang
+  - Jiaqi Mo
+  - Rui Hu
+  - Xing Wei
+  - Xiaofeng Liu
+  - Xin Xu
+  - Han Wu
+  - Mengyao Wen
+  - Guobin Zhang
+  - Shatong Zhu
+  - Hei Ting Una Chan
+  - Sicheng Chen
+  - Kai Zhang
+  - Mengkang Hu
+  - Zhongwei Wan
+  - Xin Wang
+  - Chuanyang Zheng
+  - Ziheng Zhang
+  - Hengyuan Zhang
+  - Zunhai Su
+  - Kanzhi Cheng
+  - Dehan Kong
+  - Yian Wang
+  - Hanrong Zhang
+  - Jiawei Lu
+  - Yifan Zhang
+  - Junnan Li
+  - Changyi Yang
+  - Jintao Qu
+  - Wenyao Gao
+  - Jiaxuan Luo
+  - Jiaxin Deng
+  - Yuhao Chen
+  - Xuesong Ye
+  - Jingwen Gu
+  - Yichi Zhang
+  - Qun Lou
+  - Shen Yan
+  - Ben Athiwaratkun
+  - Qiushi Sun
+  - Mi Zhang
+  - Ping Luo
+  - Wenhu Chen
+  - Ngai Wong
+  institutions:
+  - Touchstone AI
+  - UMich
+  - UPenn
+  - HKU
+  - OSU
+  - SGLang Omni
+  - University of Waterloo
+  - MIT
+  - Princeton
+  - Boston University
+  - Together AI
+  - NYU
+  - UW-Madison
+  - Stanford
+  - Morgan Stanley
+  - UT Austin
+  - Georgia Tech
+  - NUS
+  - University of Illinois Chicago
+  - CMU
+  - ByteDance Seed
+  date: '2026-11-25'
+  publisher: NeurIPS 2026
+  envs:
+  - Desktop
+  - Mobile
+  - Web
+  keywords:
+  - OS-Omni
+  - benchmark
+  - cross-platform
+  - long-horizon
+  - evaluation
+  tldr: |-
+    Introduces OS-Omni, a live cross-platform computer-use benchmark spanning Windows, Ubuntu, macOS, iOS, Android, and Web with 300 v1 tasks (averaging 67.5 human steps) and persistent service-backed final-state evaluators. The strongest evaluated agent reaches 68.5% average success versus 77.3% for humans, trailing by over 25 points on iOS and macOS.
+  arxiv_id: '2611.34232'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.34232
+    homepage: https://os-copilot.github.io
+    code: https://github.com/OS-Copilot/OS-Omni
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{shen2026osomni,
+      title = {OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms},
+      author = {Hui Shen and Yunta Hsieh and Jianing Ma and Zhuoran Yin and Zhuhan Bao and Ziyuan Liu and Qi Han and Xiuqi Xu and Xianbang Wang and Wenhao Chai and Sihan Xu and Chenyang Zhao and Yanheng Shang and Dongfu Jiang and Rui Sun and Xingzhi Li and Chenqi Yin and Zesen Zhao and Boyuan Zheng and Jisen Li and Xiaoxia Wu and Ruoyan Zhang and Ruiyao Liu and Jing Xiong and He Xiao and Nan Zheng and Hangxiang Chen and Shengyang Tao and Deyang Luorong and Yifeng Liu and Jingxuan Zhang and Chaofan Tao and Yuren Wang and Jiaqi Mo and Rui Hu and Xing Wei and Xiaofeng Liu and Xin Xu and Han Wu and Mengyao Wen and Guobin Zhang and Shatong Zhu and Hei Ting Una Chan and Sicheng Chen and Kai Zhang and Mengkang Hu and Zhongwei Wan and Xin Wang and Chuanyang Zheng and Ziheng Zhang and Hengyuan Zhang and Zunhai Su and Kanzhi Cheng and Dehan Kong and Yian Wang and Hanrong Zhang and Jiawei Lu and Yifan Zhang and Junnan Li and Changyi Yang and Jintao Qu and Wenyao Gao and Jiaxuan Luo and Jiaxin Deng and Yuhao Chen and Xuesong Ye and Jingwen Gu and Yichi Zhang and Qun Lou and Shen Yan and Ben Athiwaratkun and Qiushi Sun and Mi Zhang and Ping Luo and Wenhu Chen and Ngai Wong},
+      year = {2026},
+      booktitle = {NeurIPS 2026},
+      eprint = {2611.34232},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.34232}
     }
 - title: Are Web Agents Still Detectable? Stress-Testing Bot Defenses with Coordinated Evasion
   link: https://arxiv.org/abs/2611.31962
@@ -12444,6 +14719,47 @@
       url = {https://arxiv.org/abs/2607.06118}
     }
   bibtex_confirmed: false
+- title: 'From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing'
+  link: https://arxiv.org/abs/2611.41393
+  authors:
+  - Mengzhuo Chen
+  - Zhe Liu
+  - Chunyang Chen
+  - Junjie Wang
+  - Yuekai Huang
+  - Boyu Wu
+  - Jun Hu
+  - Qing Wang
+  institutions:
+  - ISCAS
+  - University of Chinese Academy of Sciences
+  - TUM
+  date: '2026-06-30'
+  publisher: FSE 2026
+  envs:
+  - Mobile
+  keywords:
+  - TraceDroid
+  - GUI testing
+  - crash detection
+  - program analysis
+  tldr: |-
+    Presents TraceDroid, an automated mobile GUI testing framework that maps suspicious code signals to GUI widgets and combines activity transition graphs with LLM-based executable path completion. Achieves 77% recall across 70 real crash bugs (+28% over the best baseline) and discovers 21 previously unknown crashes in Google Play apps.
+  arxiv_id: '2611.41393'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.41393
+    publisher_page: https://doi.org/10.1145/3808158
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{chen2026from2,
+      title = {From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing},
+      author = {Mengzhuo Chen and Zhe Liu and Chunyang Chen and Junjie Wang and Yuekai Huang and Boyu Wu and Jun Hu and Qing Wang},
+      year = {2026},
+      booktitle = {FSE 2026},
+      eprint = {2611.41393},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.41393}
+    }
 - title: Xiaomi-GUI-0 Technical Report
   link: https://seerray-lab.github.io/Xiaomi-GUI-0/
   authors:
@@ -22625,6 +24941,48 @@
       ISBN = "979-8-89176-395-1"
     }
   bibtex_confirmed: true
+- title: 'Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory'
+  link: https://arxiv.org/abs/2611.41444
+  authors:
+  - Mengzhuo Chen
+  - Zhe Liu
+  - Chunyang Chen
+  - Junjie Wang
+  - Yangguang Xue
+  - Boyu Wu
+  - Yuekai Huang
+  - Libin Wu
+  - Qing Wang
+  institutions:
+  - ISCAS
+  - University of Chinese Academy of Sciences
+  - TUM
+  date: '2025-11-16'
+  publisher: ASE 2025
+  envs:
+  - Mobile
+  keywords:
+  - MemoDroid
+  - GUI testing
+  - memory
+  - bug detection
+  tldr: |-
+    Proposes MemoDroid, a lightweight three-layer dynamic memory plugin (episodic, reflective, and strategic memory) enabling LLM-based mobile GUI testing agents to accumulate and reuse exploration experience across apps. Increases bug detection by 57%–198% across five baselines and uncovers 49 new bugs across 200 popular Android apps.
+  arxiv_id: '2611.41444'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.41444
+    publisher_page: https://doi.org/10.1109/ase63991.2025.00135
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{chen2025beyond,
+      title = {Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory},
+      author = {Mengzhuo Chen and Zhe Liu and Chunyang Chen and Junjie Wang and Yangguang Xue and Boyu Wu and Yuekai Huang and Libin Wu and Qing Wang},
+      year = {2025},
+      booktitle = {ASE 2025},
+      eprint = {2611.41444},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.41444}
+    }
 - title: Adapting Web Agents with Synthetic Supervision
   link: https://arxiv.org/abs/2511.06101
   authors:
@@ -26356,6 +28714,46 @@
       url = {https://doi.org/10.1145/3745756.3809249}
     }
   bibtex_confirmed: false
+- title: 'Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation'
+  link: https://arxiv.org/abs/2612.04126
+  authors:
+  - Mengzhuo Chen
+  - Zhe Liu
+  - Chunyang Chen
+  - Junjie Wang
+  - Boyu Wu
+  - Jun Hu
+  - Qing Wang
+  institutions:
+  - ISCAS
+  - University of Chinese Academy of Sciences
+  - TUM
+  date: '2025-06-19'
+  publisher: FSE 2025
+  envs:
+  - Mobile
+  keywords:
+  - BugHunter
+  - GUI testing
+  - retrieval augmentation
+  - bug detection
+  tldr: |-
+    Presents BugHunter, a retrieval-augmented LLM GUI testing approach that mines historical bug reports from similar apps and combines global and local path planning to reach crash-triggering UI states. Improves bug detection by 60% over 16 baselines across 71 apps and discovers 49 new crash bugs in Google Play apps.
+  arxiv_id: '2612.04126'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.04126
+    publisher_page: https://doi.org/10.1145/3715755
+  bibtex_confirmed: false
+  bibtex: |-
+    @inproceedings{chen2025standing,
+      title = {Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation},
+      author = {Mengzhuo Chen and Zhe Liu and Chunyang Chen and Junjie Wang and Boyu Wu and Jun Hu and Qing Wang},
+      year = {2025},
+      booktitle = {FSE 2025},
+      eprint = {2612.04126},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.04126}
+    }
 - title: 'FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents'
   link: https://arxiv.org/abs/2507.21071
   authors:
