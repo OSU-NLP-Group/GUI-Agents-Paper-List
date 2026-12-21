@@ -1,5 +1,221 @@
 # adjacent.yaml — non-canonical entries useful as supporting context.
 
+- title: 'DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model'
+  link: https://arxiv.org/abs/2612.30130
+  authors:
+  - Haoyu Zhao
+  - Xudong Wang
+  - Feibo Duan
+  - Weiguang Zhao
+  - Chen Gao
+  - Jianshu Zhou
+  - Shuicheng Yan
+  institutions:
+  - NUS
+  date: '2026-12-18'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - DexSkydive
+  - computer-use agents
+  - dexterous manipulation
+  - curve dynamics model
+  - robotics
+  tldr: |-
+    Pairs an agent-facing single-curve GUI replacing individual robot joint sliders with a semantic Curve Dynamics Model so real-time computer-use agents like Skydive can steer dexterous in-hand manipulation at 50 Hz. Achieves one-stroke Allegro Hand gestures and succeeds on 20/20 Wuji Hand 2 pen-spinning trials in MuJoCo.
+  arxiv_id: '2612.30130'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.30130
+    homepage: https://gulucaptain.github.io/DexSkydive/
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhao2026dexskydive,
+      title = {DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model},
+      author = {Haoyu Zhao and Xudong Wang and Feibo Duan and Weiguang Zhao and Chen Gao and Jianshu Zhou and Shuicheng Yan},
+      year = {2026},
+      eprint = {2612.30130},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.30130}
+    }
+- title: 'LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools'
+  link: https://arxiv.org/abs/2612.28703
+  authors:
+  - Siqi Mai
+  - Chao Bian
+  - Baohan Mi
+  - Linkai Liang
+  institutions:
+  - Lexmount AI
+  - Tsinghua
+  date: '2026-12-17'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - LexBench-Web-Fetch
+  - Webstone
+  - benchmark
+  - web content acquisition
+  - agent browsers
+  tldr: |-
+    Introduces the Webstone evaluation framework and LexBench-Web-Fetch (532 live-web tasks across eight webpage and media categories) using programmatic acceptance contracts to verify usable content delivery beyond HTTP status codes. Evaluates five browser-based fetching configurations and uncovers wide gaps between request success and task-compliant acquisition.
+  arxiv_id: '2612.28703'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.28703
+    homepage: https://webstone.lexmount.io
+    code: https://github.com/lexmount/webstone
+    dataset: https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{mai2026lexbenchwebfetch,
+      title = {LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools},
+      author = {Siqi Mai and Chao Bian and Baohan Mi and Linkai Liang},
+      year = {2026},
+      eprint = {2612.28703},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.28703}
+    }
+- title: Quantifying Modality Contribution in Continuous User Memory
+  link: https://arxiv.org/abs/2612.29118
+  authors:
+  - Yurii Laba
+  - Kyrylo Yemets
+  - Viktor Zozulia
+  - Yana Kurliak
+  - Mariya Hirna
+  institutions:
+  - MacPaw AI & Research
+  - Ukrainian Catholic University
+  - Lviv Polytechnic National University
+  date: '2026-12-17'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - user memory
+  - modality ablation
+  - accessibility tree
+  - OCR
+  - personalization
+  tldr: |-
+    Quantifies how screen pixels, OCR text, accessibility trees, and interaction metadata contribute to persistent user memory for personalized desktop agents, comparing four temporal proposition-merging strategies. Finds screen and OCR most accurate individually while accessibility trees paired with interaction metadata offer the best accuracy-efficiency trade-off.
+  arxiv_id: '2612.29118'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.29118
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{laba2026quantifying,
+      title = {Quantifying Modality Contribution in Continuous User Memory},
+      author = {Yurii Laba and Kyrylo Yemets and Viktor Zozulia and Yana Kurliak and Mariya Hirna},
+      year = {2026},
+      eprint = {2612.29118},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.29118}
+    }
+- title: 'Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents'
+  link: https://arxiv.org/abs/2612.18011
+  authors:
+  - Kangqi Zhang
+  - Wentao Ni
+  - Hejia Zhang
+  - Jishen Zhao
+  - Jinghan Sun
+  institutions:
+  - Purdue University
+  - UC San Diego
+  date: '2026-12-11'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - PromptCrash
+  - crash consistency
+  - file system testing
+  - agent reliability
+  - storage
+  tldr: |-
+    Introduces PromptCrash, a cross-layer crash consistency checker that maps file-system syscalls to issuing agent tool calls to explore power-failure and crash states in long-horizon coding and computer-use workloads. Discovers 185 crash consistency bugs across 767 tasks in Claude Code and Codex agents, showing stronger models and multi-agent workflows can amplify corruption risks.
+  arxiv_id: '2612.18011'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.18011
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhang2026promptly,
+      title = {Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents},
+      author = {Kangqi Zhang and Wentao Ni and Hejia Zhang and Jishen Zhao and Jinghan Sun},
+      year = {2026},
+      eprint = {2612.18011},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.18011}
+    }
+- title: 'ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis'
+  link: https://arxiv.org/abs/2612.19426
+  authors:
+  - Sergio Valderrama
+  - Taya Ambrose
+  - Sebastian Castro
+  - Nancy Lau
+  - Graham Klingler
+  - Alvaro A. Cardenas
+  institutions:
+  - UC Santa Cruz
+  date: '2026-12-11'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - ShellSleuth
+  - benchmark
+  - dataset
+  - CLI security
+  - ATT&CK
+  - computer-use security
+  tldr: |-
+    Presents ShellSleuth, a normalized CLI trace dataset, modular ATT&CK-grounded classification pipeline, and ShellSleuth-Bench evaluation suite for detecting malicious shell intent and monitoring command-line activity including Computer Using Agents.
+  arxiv_id: '2612.19426'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.19426
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{valderrama2026shellsleuth,
+      title = {ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis},
+      author = {Sergio Valderrama and Taya Ambrose and Sebastian Castro and Nancy Lau and Graham Klingler and Alvaro A. Cardenas},
+      year = {2026},
+      eprint = {2612.19426},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.19426}
+    }
+- title: 'EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents'
+  link: https://arxiv.org/abs/2612.16826
+  authors:
+  - Nicholas Kluge Corrêa
+  - Anna Höpfner
+  - Aniket Sen
+  institutions:
+  - Lamarr Institute
+  - University of Bonn
+  date: '2026-12-10'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - EvidenceQuest
+  - benchmark
+  - reproducible evaluation
+  - offline web snapshot
+  - tool-using web agents
+  tldr: |-
+    Introduces EvidenceQuest, a deterministically graded benchmark of 120 Brazilian Portuguese tool-using web-agent tasks served from a frozen offline snapshot for exact replay without an LLM judge (99.0% human agreement). Across 26 models, local and live scores correlate at r=0.99 while live search drift degrades half of live runs by up to 15 points.
+  arxiv_id: '2612.16826'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.16826
+    code: https://github.com/Polygl0t/EvidenceQuest
+    dataset: https://huggingface.co/datasets/Polygl0t/EvidenceQuest
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{correa2026evidencequest,
+      title = {EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents},
+      author = {Nicholas Kluge Corrêa and Anna Höpfner and Aniket Sen},
+      year = {2026},
+      eprint = {2612.16826},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.16826}
+    }
 - title: 'A2SI: Designing Agent-to-Software Interfaces'
   link: https://arxiv.org/abs/2612.14773
   authors:
@@ -33,6 +249,40 @@
       eprint = {2612.14773},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2612.14773}
+    }
+- title: 'TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed'
+  link: https://arxiv.org/abs/2612.14219
+  authors:
+  - Yiying Zhang
+  - Yutong Huang
+  institutions:
+  - UC San Diego
+  - GenseeAI
+  date: '2026-12-09'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - TMerge
+  - concurrent agents
+  - workspace merging
+  - validated replay
+  - OSWorld
+  - WebArena
+  tldr: |-
+    Presents TMerge, a system for serializable concurrent execution across forked virtualized agent workspaces that merges work by re-executing cheap tool calls while reusing recorded LLM responses whose rebuilt inputs are unchanged. Across 40 task groups from OSWorld, WorkBench, AppWorld, TerminalBench, and WebArena, TMerge beats serial execution by 32% on average with serial-equivalent correctness.
+  arxiv_id: '2612.14219'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.14219
+    code: https://github.com/WukLab/merge4agent
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zhang2026tmerge,
+      title = {TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed},
+      author = {Yiying Zhang and Yutong Huang},
+      year = {2026},
+      eprint = {2612.14219},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.14219}
     }
 - title: 'The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)'
   link: https://arxiv.org/abs/2612.14107
@@ -108,6 +358,45 @@
       eprint = {2612.13448},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2612.13448}
+    }
+- title: 'EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization'
+  link: https://arxiv.org/abs/2612.08451
+  authors:
+  - Hongjun Liu
+  - Shuyu Chen
+  - Kaiser Sun
+  - Ruohao Li
+  - Chen Zhao
+  institutions:
+  - New York University
+  - UIUC
+  - JHU
+  - HKUST(GZ)
+  date: '2026-12-05'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - EffiMem
+  - multimodal memory
+  - KV cache
+  - efficiency
+  - AndroTMem-Bench
+  tldr: |-
+    Introduces EffiMem, a multimodal agent memory controller that jointly optimizes multi-level visual history fidelity and KV-cache rewrite boundaries with shared suffix reconstruction. Matches or exceeds full-history accuracy on AndroTMem-Bench and MMLongBench-Doc while cutting execution time by 61%-87% and historical memory tokens by 50.2%.
+  arxiv_id: '2612.08451'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.08451
+    homepage: https://holayan.github.io/EffiMem_Code/
+    code: https://github.com/HolaYan/EffiMem_Code
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{liu2026effimem,
+      title = {EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization},
+      author = {Hongjun Liu and Shuyu Chen and Kaiser Sun and Ruohao Li and Chen Zhao},
+      year = {2026},
+      eprint = {2612.08451},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.08451}
     }
 - title: 'UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions'
   link: https://arxiv.org/abs/2612.03171
