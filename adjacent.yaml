@@ -2913,3 +2913,50 @@
       booktitle = {ICLR 2023},
       url = {https://openreview.net/forum?id=WE_vluYUL-X}
     }
+- title: 'Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds'
+  link: https://arxiv.org/abs/2611.08286
+  authors:
+  - Chenhao Zheng
+  - Zixian Ma
+  - Kai Li
+  - Kanchana Ranasinghe
+  - Jieyu Zhang
+  - Artemis Panagopoulou
+  - Weikai Huang
+  - Jianxu Shangguan
+  - Yuanyuan Tan
+  - Silvio Savarese
+  - Juan Carlos Niebles
+  - Ranjay Krishna
+  - Ran Xu
+  - Honglu Zhou
+  institutions:
+  - University of Washington
+  - Salesforce AI Research
+  date: '2026-11-05'
+  publisher: ICLR 2027
+  envs:
+  - Mobile
+  keywords:
+  - IVG-Bench
+  - benchmark
+  - simulated users
+  - closed-loop evaluation
+  - visual interaction models
+  tldr: |-
+    Introduces Interactive Visual Gym, a framework that jointly simulates executable task environments (cooking, household activities, and a mobile phone interface) and persona-conditioned human users, so visual assistants are evaluated in closed loop on how their guidance changes user behavior and task outcomes. Its benchmark IVG-Bench (315 scenarios) measures in-time task success and interaction quality; the best frontier VLM completes only 53.5% of tasks in time, and a human study finds 78.5% agreement between the interaction-quality metric and participant preferences.
+  arxiv_id: '2611.08286'
+  sources:
+    arxiv: https://arxiv.org/abs/2611.08286
+    homepage: https://interactive-visual-gym.salesforceairesearch.com/
+    code: https://github.com/SalesforceAIResearch/Interactive-Visual-Gym
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{zheng2026interactivevisualgymevaluating,
+      title = {Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds},
+      author = {Chenhao Zheng and Zixian Ma and Kai Li and Kanchana Ranasinghe and Jieyu Zhang and Artemis Panagopoulou and Weikai Huang and Jianxu Shangguan and Yuanyuan Tan and Silvio Savarese and Juan Carlos Niebles and Ranjay Krishna and Ran Xu and Honglu Zhou},
+      year = {2026},
+      eprint = {2611.08286},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.08286}
+    }
