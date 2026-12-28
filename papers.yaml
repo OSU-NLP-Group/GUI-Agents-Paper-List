@@ -1966,6 +1966,65 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2612.00870}
     }
+- title: 'Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games'
+  link: https://arxiv.org/abs/2612.02332
+  authors:
+  - Weihao Tan
+  - Zhiyuan Hu
+  - Bairen Yi
+  - Longtao Zheng
+  - Yuze Ma
+  - Wentao Zhang
+  - Liyuan Tan
+  - Rundong Wang
+  - Huihui Li
+  - Qi Xiong
+  - Rui Huang
+  - Hongnan Ma
+  - Siyuan Li
+  - Xinrun Wang
+  - Bo An
+  - Mengyue Yang
+  - Yingtian Zou
+  institutions:
+  - NTU
+  - NUS
+  - Independent Researcher
+  - University of Bristol
+  - ETH
+  - Singapore Management University
+  - SJTU
+  date: '2026-12-01'
+  publisher: arXiv
+  envs:
+  - Desktop
+  keywords:
+  - Lumine 2
+  - SASH
+  - model
+  - dataset
+  - game agent
+  - real-time control
+  - long-horizon memory
+  - adaptive thinking
+  tldr: |-
+    Introduces Lumine 2, an open Qwen3.5-9B generalist agent operating directly from raw 720p pixels (5 Hz) to keyboard-and-mouse actions (30 Hz), pairing a 24-second recent history with a multi-minute episodic history via Sliding-And-Sawtooth Hybrid (SASH) inference and a custom FP8/MTP real-time serving engine on a single RTX 5090. Trained on over 10,000 hours of gameplay across 134 games (8,788 hours publicly released) plus 263 hours of instruction and 288 hours of reasoning data, it autonomously completes the full main storylines of Cyberpunk 2077 (23.7 h), Marvel's Spider-Man 2 (~23 h), Genshin Impact Mondstadt (14.3 h), and the unseen Phantom Liberty expansion, while generalizing across 30+ seen and unseen titles.
+  arxiv_id: '2612.02332'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.02332
+    homepage: https://www.lumine2-ai.org/
+    code: https://github.com/LumineResearch/Lumine2
+    dataset: https://huggingface.co/datasets/LumineResearch/Lumine2-data
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{tan2026lumine,
+      title = {Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games},
+      author = {Weihao Tan and Zhiyuan Hu and Bairen Yi and Longtao Zheng and Yuze Ma and Wentao Zhang and Liyuan Tan and Rundong Wang and Huihui Li and Qi Xiong and Rui Huang and Hongnan Ma and Siyuan Li and Xinrun Wang and Bo An and Mengyue Yang and Yingtian Zou},
+      year = {2026},
+      eprint = {2612.02332},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.02332}
+    }
 - title: 'Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget'
   link: https://arxiv.org/abs/2612.00985
   authors:
