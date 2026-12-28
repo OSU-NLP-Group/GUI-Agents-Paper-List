@@ -1273,6 +1273,57 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.29139}
     }
+- title: Tail-Likelihood Reinforcement Learning
+  link: https://arxiv.org/abs/2609.02987
+  authors:
+  - Shrinivas Ramasubramanian
+  - Daman Arora
+  - Fahim Tajwar
+  - Guanning Zeng
+  - Qingyang Wu
+  - Zhongzhu Zhou
+  - Chenfeng Xu
+  - Haiwen Feng
+  - Yuda Song
+  - Aarti Singh
+  - Ruslan Salakhutdinov
+  - J. Andrew Bagnell
+  - Jeff Schneider
+  - Andrea Zanette
+  institutions:
+  - CMU
+  - UC Berkeley
+  - Impossible Inc.
+  - Together AI
+  - Aurora
+  date: '2026-09-02'
+  publisher: arXiv
+  envs: []
+  keywords:
+  - TailRL
+  - reinforcement learning
+  - advantage estimation
+  - pass@k
+  - GUI grounding
+  - ScreenSpot-Pro
+  tldr: |-
+    Proposes TailRL, a drop-in replacement for the GRPO/RLOO advantage that maximizes the expected log tail-probability of continuous rewards, upweighting rare high-reward rollouts as a harmonic mixture of Best-of-k gradients. On ScreenSpot-Pro GUI grounding with Qwen2.5-VL-3B/7B it matches RLOO's best pass@k with 128x/256x fewer inference samples.
+  arxiv_id: '2609.02987'
+  sources:
+    arxiv: https://arxiv.org/abs/2609.02987
+    homepage: https://zanette-labs.github.io/TailRL-website/
+    code: https://github.com/Zanette-Labs/TailRL
+  bibtex_confirmed: false
+  relation: Adjacent to GUI grounding because it proposes a general RL advantage estimator for continuous rewards, evaluated on ScreenSpot-Pro GUI grounding alongside non-GUI tasks.
+  bibtex: |-
+    @misc{ramasubramanian2026taillikelihood,
+      title = {Tail-Likelihood Reinforcement Learning},
+      author = {Shrinivas Ramasubramanian and Daman Arora and Fahim Tajwar and Guanning Zeng and Qingyang Wu and Zhongzhu Zhou and Chenfeng Xu and Haiwen Feng and Yuda Song and Aarti Singh and Ruslan Salakhutdinov and J. Andrew Bagnell and Jeff Schneider and Andrea Zanette},
+      year = {2026},
+      eprint = {2609.02987},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2609.02987}
+    }
 - title: 'Seed1.8 Model Card: Towards Generalized Real-World Agency'
   link: https://arxiv.org/abs/2603.20633
   authors:
