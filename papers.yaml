@@ -2,6 +2,41 @@
 # Edit this file to add or correct papers. `bibtex` is auto-generated;
 # set `bibtex_confirmed: true` after verifying against the official source.
 
+- title: 'TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters'
+  link: https://arxiv.org/abs/2612.44286
+  authors:
+  - Sungguk Cha
+  institutions:
+  - Unknown
+  date: '2026-12-28'
+  publisher: arXiv
+  envs:
+  - Web
+  keywords:
+  - TickCUA
+  - model
+  - dataset
+  - memory
+  - visual grounding
+  - real-time interaction
+  tldr: |-
+    TickCUA watches a fixed-column job list, stores a visual key when a requested alert appears and uses it to click the matching report after the rows move. Reversing the alerts preserves every frame but changes the correct click. The 0.2M-parameter policy solves both orders within 600 ms in 97.51% of pairs on 512 new lists.
+  arxiv_id: '2612.44286'
+  sources:
+    arxiv: https://arxiv.org/abs/2612.44286
+    homepage: https://sunggukcha.github.io/tickcua/
+    code: https://huggingface.co/sungguk/TickCUA-0.2M
+    dataset: https://huggingface.co/datasets/sungguk/TickCUA-Boards
+  bibtex_confirmed: false
+  bibtex: |-
+    @misc{cha2026tickcua,
+      title = {TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters},
+      author = {Sungguk Cha},
+      year = {2026},
+      eprint = {2612.44286},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.44286}
+    }
 - title: 'OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World'
   link: https://arxiv.org/abs/2612.29976
   authors:
